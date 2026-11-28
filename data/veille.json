@@ -1,5 +1,5 @@
 {
- "miseAJour": "2026-11-28T07:56:14+00:00",
+ "miseAJour": "2026-11-28T20:12:10+00:00",
  "sources": [
   {
    "id": "nvidia",
@@ -82,6 +82,30 @@
   }
  ],
  "articles": [
+  {
+   "titre": "Petite histoire du Cambodge",
+   "lien": "https://korben.info/cambodge-histoire-protectorat-khmers-rouges.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-11-28T16:17:40+00:00",
+   "resume": "Du protectorat français aux Khmers rouges qui ont aboli la monnaie et dynamité la Banque nationale, l'histoire du Cambodge racontée à partir du musée Sosoro, d'Oudong et de la Pagode d'argent. Deuxième épisode de mon…",
+   "source": "korben",
+   "sujet": false
+  },
+  {
+   "titre": "Flock : Manhack Nettoyage",
+   "lien": "https://next.ink/270650/flock-manhack-nettoyage/",
+   "date": "2026-11-28T12:37:00+00:00",
+   "resume": "Connaissez-vous Manhack ? Loin d’être une pie, encore moins un perdreau, le bonhomme. Ses articles fleuves ne sont qu’une couverture et derrière sa prose se cache un homme de l’ombre à l’efficacité redoutable. À lui…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "usb-rea - Pour faire du reverse engineering d'appareils USB en quelques clics",
+   "lien": "https://korben.info/usb-rea-pilote-linux-gadget-usb.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-11-28T07:59:21+00:00",
+   "resume": "Votre gadget USB n'a qu'une appli Windows ? usb-rea capture ce qu'elle lui envoie pendant que vous cliquez, en déduit le protocole et génère un pilote Python pour Linux. Comment ça marche, et ce qui a vraiment été…",
+   "source": "korben",
+   "sujet": false
+  },
   {
    "titre": "VMware ESXi et Proxmox VE : des ransomwares déployés avec des identifiants mal protégés",
    "lien": "https://www.it-connect.fr/blacknevas-ransomware-vmware-esxi-vcenter/",
@@ -571,14 +595,6 @@
    "sujet": false
   },
   {
-   "titre": "ASML en Chine : les Pays-Bas haussent le ton face à Washington",
-   "lien": "https://next.ink/270335/asml-en-chine-les-pays-bas-haussent-le-ton-face-a-washington/",
-   "date": "2026-11-26T15:46:00+00:00",
-   "resume": "Les Pays-Bas pressent le Congrès américain de ne pas intégrer le MATCH Act à son texte annuel sur la défense. Le projet de loi durcit les restrictions sur les ventes de machines d’ASML à la Chine, mais aussi sur…",
-   "source": "next",
-   "sujet": false
-  },
-  {
    "titre": "La FIFA confirme une cyberattaque : le Handsome Boy Hacking Club revendique le vol de données",
    "lien": "https://www.it-connect.fr/fifa-cyberattaque-handsome-boy-hacking-club-fuite-donnees/",
    "date": "2026-11-26T15:22:58+00:00",
@@ -691,27 +707,11 @@
    "sujet": false
   },
   {
-   "titre": "Votre vieux clavier Logitech G15 a encore des choses à afficher",
-   "lien": "https://korben.info/g15-retro-hud.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-11-25T08:42:17+00:00",
-   "resume": "G15-Retro-HUD rallume l'écran LCD du Logitech G15 sous Windows 10 et 11 en lui parlant directement en USB, sans les vieux pilotes Logitech qui bloquent l'intégrité de la mémoire. Monitoring, Spotify, météo, visualiseurs…",
-   "source": "korben",
-   "sujet": false
-  },
-  {
    "titre": "CHU de Bordeaux et SIG Sauer ciblés par ScarlettGroup",
    "lien": "https://www.zataz.com/chu-de-bordeaux-et-sig-sauer-cibles-par-scarlettgroup/",
    "date": "2026-11-25T07:40:26+00:00",
    "resume": "Le CHU de Bordeaux confirme une intrusion. ScarlettGroup menace de publier des données et revendique aussi SIG Sauer.",
    "source": "zataz",
-   "sujet": false
-  },
-  {
-   "titre": "Ubuntu - Le nouveau lanceur sera boosté à l'IA",
-   "lien": "https://korben.info/ubuntu-lanceur-ia-local.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-11-25T06:42:17+00:00",
-   "resume": "Canonical montre son futur lanceur Ubuntu en train de tourner : un point d'entrée pour les applis et les fichiers, avec une IA en opt-in et locale d'abord. Ce qui est promis, ce qui ne l'est pas, et pourquoi il faudra…",
-   "source": "korben",
    "sujet": false
   },
   {
