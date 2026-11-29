@@ -1,5 +1,5 @@
 {
- "miseAJour": "2026-11-29T07:36:12+00:00",
+ "miseAJour": "2026-11-29T20:37:22+00:00",
  "sources": [
   {
    "id": "nvidia",
@@ -82,6 +82,14 @@
   }
  ],
  "articles": [
+  {
+   "titre": "Azure API Management : une faille exploitée a exposé des secrets, Have I Been Pwned est concerné !",
+   "lien": "https://www.it-connect.fr/azure-api-management-classic-faille-secrets-hibp/",
+   "date": "2026-11-29T13:15:25+00:00",
+   "resume": "Une faille exploitée dans Azure API Management Classic a exposé des secrets, et Have I Been Pwned prévient ses abonnés. Voici ce qu'il faut savoir.",
+   "source": "itconnect",
+   "sujet": false
+  },
   {
    "titre": "Petite histoire du Cambodge",
    "lien": "https://korben.info/cambodge-histoire-protectorat-khmers-rouges.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
@@ -631,14 +639,6 @@
    "lien": "https://www.it-connect.fr/cyberattaque-1password-novembre-2026/",
    "date": "2026-11-26T05:51:00+00:00",
    "resume": "1Password confirme une cyberattaque : des données clients volées sur des serveurs suite à la compromission du compte GitHub d'un salarié.",
-   "source": "itconnect",
-   "sujet": false
-  },
-  {
-   "titre": "Signature NTLM : les mises à jour de novembre 2026 perturbent l’authentification sur Windows",
-   "lien": "https://www.it-connect.fr/windows-novembre-2026-echec-authentification-ntlm-proxy-sso/",
-   "date": "2026-11-26T05:17:49+00:00",
-   "resume": "Depuis les mises à jour Windows de novembre 2026, l'authentification NTLM peut échouer dans certains cas, notamment avec les proxys et certains SSO.",
    "source": "itconnect",
    "sujet": false
   },
