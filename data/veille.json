@@ -1,5 +1,5 @@
 {
- "miseAJour": "2026-11-29T20:37:22+00:00",
+ "miseAJour": "2026-11-30T08:34:22+00:00",
  "sources": [
   {
    "id": "nvidia",
@@ -82,6 +82,118 @@
   }
  ],
  "articles": [
+  {
+   "titre": "OpenAI accuse Apple de freiner ses projets de terminaux IA",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/openai-accuse-apple-de-freiner-ses-projets-de-terminaux-ia",
+   "date": "2026-11-30T08:15:00+00:00",
+   "resume": "Poursuivi par Apple pour détournement présumé de secrets industriels, OpenAI contre-attaque en justice. L'éditeur de ChatGPT accuse le fabricant de l'iPhone de faire pression sur ses fournisseurs, d'entraver le…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "La RAM hors de prix pourrait durer jusqu’en 2028",
+   "lien": "https://next.ink/270739/la-ram-hors-de-prix-pourrait-durer-jusquen-2028/",
+   "date": "2026-11-30T08:04:16+00:00",
+   "resume": "C’est la question à 1 000 milliards de dollars : quand va-t-on pouvoir acheter des appareils électroniques à des prix décents ? La crise de la mémoire fait flamber les prix des smartphones, ordinateurs, consoles, de…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "Cybersecurity Act : l’UE renoncerait à classer la Chine parmi les pays à risque",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurity-act-l-ue-renoncerait-a-classer-la-chine-parmi-les-pays-a-risque",
+   "date": "2026-11-30T08:00:00+00:00",
+   "resume": "Les États membres de l’Union européenne auraient renoncé à désigner des pays tiers présentant un risque pour la cybersécurité dans le cadre de la révision du Cybersecurity Act. Les équipementiers chinois, dont Huawei,…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "Dans l'UE, les ventes de voitures électriques ont dépassé celles de l'essence et du diesel réunies en octobre",
+   "lien": "https://www.lemondeinformatique.fr/applications-developpement/dans-l-ue-les-ventes-de-voitures-electriques-ont-depasse-celles-de-l-essence-et-du-diesel-reunies-en-octobre",
+   "date": "2026-11-30T07:45:00+00:00",
+   "resume": "Les immatriculations de voitures 100 % électriques ont bondi de 61,4 % dans l'Union européenne en octobre 2026. Portée par les marchés français et allemand, cette accélération place les constructeurs et leurs…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "Cryptographie vs IA : 21 experts s’organisent face à d’éventuelles attaques contre le chiffrement",
+   "lien": "https://www.it-connect.fr/rsa-casse-ia-rumeurs-cirg-cryptographie/",
+   "date": "2026-11-30T07:44:14+00:00",
+   "resume": "RSA cassé par l'IA ? 21 cryptographes lancent un groupe chargé de conseiller sur la divulgation d'informations en cas de cassage d'un algorithme de chiffrement.",
+   "source": "itconnect",
+   "sujet": false
+  },
+  {
+   "titre": "Kapitsa - Le moteur LLM local super rapide pour Apple Silicon",
+   "lien": "https://korben.info/kapitsa-inference-llm-apple-silicon.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-11-30T07:41:09+00:00",
+   "resume": "Kapitsa lance Claude Code, Codex ou opencode sur un modèle local de votre Mac et décode plus vite que les autres moteurs dans la plupart de ses propres mesures. Lancez-le en --private : par défaut, son serveur écoute…",
+   "source": "korben",
+   "sujet": false
+  },
+  {
+   "titre": "Artex : 8 choses à savoir sur l'IA agentique qui accélère les cyberattaques",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/artex-8-choses-a-savoir-sur-l-ia-agentique-qui-accelere-les-cyberattaques",
+   "date": "2026-11-30T07:30:00+00:00",
+   "resume": "Moins de trois heures pour obtenir des privilèges élevés, jusqu'à 1 500 dollars de frais d'IA pour certaines campagnes : le framework open source Artex accélère les opérations offensives. Initialement conçu pour les…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "DeepSeek V4 Pro : les garde-fous des modèles à poids ouverts mis à l'épreuve",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/deepseek-v4-pro-les-garde-fous-des-modeles-a-poids-ouverts-mis-a-l-epreuve",
+   "date": "2026-11-30T07:30:00+00:00",
+   "resume": "Une évaluation menée par Concordia AI révèle la fragilité des protections de DeepSeek V4 Pro 0813 face aux tentatives de contournement. Malgré des progrès en matière de sûreté par rapport à sa version précédente, le…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "4HTTP2SHELL : une faille zero-day dans Cacti permet d’exécuter des commandes sans authentification",
+   "lien": "https://www.it-connect.fr/4http2shell-cacti-faille-zero-day/",
+   "date": "2026-11-30T07:20:04+00:00",
+   "resume": "Une faille zero-day surnommée 4HTTP2SHELL permet d'exécuter des commandes sur un serveur Cacti via le compte invité, sans authentification. Voici l'essentiel.",
+   "source": "itconnect",
+   "sujet": false
+  },
+  {
+   "titre": "Dans la zone euro, une adoption plus rapide de l’IA qu’aux États-Unis",
+   "lien": "https://next.ink/270729/dans-la-zone-euro-une-adoption-plus-rapide-de-lia-quaux-etats-unis/",
+   "date": "2026-11-30T07:12:13+00:00",
+   "resume": "Plus de 4 actifs de la zone euro sur 10 se servent de l’IA au moins une fois par semaine pour le travail, selon la Banque centrale européenne. Une adoption rapide, mais qui ne se traduit pas nécessairement par un gain…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "Bae - Pour vraiment piloter à distance le Monsieur Cuisine de Lidl",
+   "lien": "https://korben.info/monsieur-cuisine-connect-bae-cuisine.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-11-30T07:11:58+00:00",
+   "resume": "Bae, un fork open source de Toque, remplace l'appli du Monsieur Cuisine Connect de Lidl et en fait un serveur web : n'importe quel téléphone, iPhone compris, lance une recette que le robot enchaîne seul. Ce que ça fait,…",
+   "source": "korben",
+   "sujet": false
+  },
+  {
+   "titre": "unkernel - 4 vrais usages pour un Linux en WebAssembly",
+   "lien": "https://korben.info/unkernel-linux-webassembly.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-11-30T06:56:01+00:00",
+   "resume": "unkernel fait tourner le vrai noyau Linux en WebAssembly, dans un onglet ou dans Node, sans hyperviseur ni droits admin. Quatre usages testés sur Mac : le Linux jetable, un outil Linux sur vos fichiers, un serveur joint…",
+   "source": "korben",
+   "sujet": false
+  },
+  {
+   "titre": "WP Rocket : cette faille critique (CVE-2026-125812) est exploitée pour pirater des sites WordPress",
+   "lien": "https://www.it-connect.fr/wp-rocket-cve-2026-125812-faille-rce-exploitee/",
+   "date": "2026-11-30T06:27:00+00:00",
+   "resume": "CVE-2026-125812 : une faille critique dans WP Rocket permet d'exécuter du code PHP sans authentification. Elle est déjà exploitée, voici ce qu'il faut savoir.",
+   "source": "itconnect",
+   "sujet": false
+  },
+  {
+   "titre": "Le gestionnaire de mots de passe pCloud Pass victime d’une cyberattaque",
+   "lien": "https://www.it-connect.fr/pcloud-pass-cyberattaque-gestionnaire-mots-de-passe/",
+   "date": "2026-11-30T06:02:58+00:00",
+   "resume": "pCloud confirme une cyberattaque contre pCloud Pass : des adresses e-mail exposées et des alertes de connexion suspectes, même avec la 2FA. Voici l'essentiel.",
+   "source": "itconnect",
+   "sujet": false
+  },
   {
    "titre": "Azure API Management : une faille exploitée a exposé des secrets, Have I Been Pwned est concerné !",
    "lien": "https://www.it-connect.fr/azure-api-management-classic-faille-secrets-hibp/",
@@ -355,14 +467,6 @@
    "sujet": false
   },
   {
-   "titre": "Cyberattaque contre l'AFP : la plateforme AFP Forum mise hors ligne",
-   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-contre-l-afp-la-plateforme-afp-forum-mise-hors-ligne",
-   "date": "2026-11-27T08:27:48+00:00",
-   "resume": "L'Agence France-Presse (AFP) a été victime d'une cyberattaque dans la nuit du 25 au 26 novembre 2026. L'intrusion a conduit l'agence à suspendre temporairement l'accès à AFP Forum, une plateforme utilisée par ses…",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
    "titre": "Windows 11 au régime - Merci le prix de la RAM",
    "lien": "https://korben.info/windows-11-moins-de-ram.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
    "date": "2026-11-27T08:27:26+00:00",
@@ -387,22 +491,6 @@
    "sujet": false
   },
   {
-   "titre": "IA : de 5 milliards de tokens par seconde en 2026 à 317 milliards en 2030, selon Sandisk",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/ia-de-5-milliards-de-tokens-par-seconde-en-2026-a-317-milliards-en-2030-selon-sandisk",
-   "date": "2026-11-27T08:00:00+00:00",
-   "resume": "Selon une étude prospective publiée par Sandisk, les infrastructures mondiales d'intelligence artificielle pourraient produire jusqu'à 317 milliards de tokens par seconde en 2030, contre environ 5 milliards en 2026.…",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
-   "titre": "MiniMax visé par des soupçons d'exposition de données, Apple retire Talkie de l'App Store",
-   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/minimax-vise-par-des-soupcons-d-exposition-de-donnees-apple-retire-talkie-de-l-app-store",
-   "date": "2026-11-27T08:00:00+00:00",
-   "resume": "Le groupe chinois MiniMax fait face à deux affaires distinctes. Selon une enquête de Dragos révélée par Reuters le 26 novembre 2026, des liens confidentiels transmis à ses modèles d'intelligence artificielle auraient…",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
    "titre": "Drupal : après Fail2Install, une nouvelle faille critique déjà exploitée (CVE-2026-136716)",
    "lien": "https://www.it-connect.fr/drupal-fail2install-cve-2026-136716-faille-exploitee/",
    "date": "2026-11-27T07:52:44+00:00",
@@ -424,22 +512,6 @@
    "date": "2026-11-27T07:45:00+00:00",
    "resume": "Apple a retiré Talkie de l’App Store après une enquête révélant des échanges à caractère sexuel ou abusif entre ses chatbots et des mineurs. Les documents de MiniMax, l’entreprise qui développe l’application, montrent…",
    "source": "next",
-   "sujet": false
-  },
-  {
-   "titre": "OpenAI fusionne Chat et Work, avec des quotas partagés dès décembre",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/openai-fusionne-chat-et-work-avec-des-quotas-partages-des-decembre",
-   "date": "2026-11-27T07:30:00+00:00",
-   "resume": "OpenAI commence à réunir les fonctions conversationnelles de ChatGPT et les capacités agentiques de Work dans une même interface. À partir de décembre 2026, les conversations avec les modèles avancés partageront leurs…",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
-   "titre": "Perplexity lance Time Machine pour faire explorer le Web passé aux agents IA",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/perplexity-lance-time-machine-pour-faire-explorer-le-web-passe-aux-agents-ia",
-   "date": "2026-11-27T07:30:00+00:00",
-   "resume": "Perplexity a lancé le 25 novembre 2026 Time Machine, une fonction de ses API Search et Context permettant aux agents d'intelligence artificielle d'interroger le Web tel qu'il existait à une date donnée. Le service vise…",
-   "source": "lmi",
    "sujet": false
   },
   {
@@ -472,14 +544,6 @@
    "date": "2026-11-27T06:15:00+00:00",
    "resume": "Jakkuh a remplacé le récepteur d'une tondeuse radiocommandée par un contrôleur de vol de drone sous ArduPilot, avec un GPS RTK et une appli de tonte vibe-codée. Ce qu'il y a dedans, et ce qu'il faut pour s'en inspirer.",
    "source": "korben",
-   "sujet": false
-  },
-  {
-   "titre": "☕️ WhatsApp va vendre des forfaits de données pour les voyages à l’étranger",
-   "lien": "https://next.ink/brief-article/whatsapp-va-vendre-des-forfaits-de-donnees-pour-les-voyages-a-letranger/",
-   "date": "2026-11-27T06:09:00+00:00",
-   "resume": "Kunal Shah, responsable de WhatsApp depuis le mois de juin, a de la suite dans les idées. L’entrepreneur indien a fondé la société de services financiers CRED, pour laquelle Meta a procédé à une levée de fonds. Son…",
-   "source": "next",
    "sujet": false
   },
   {
@@ -571,14 +635,6 @@
    "sujet": false
   },
   {
-   "titre": "Données de santé : la Cour des comptes déplore l’absence de stratégie nationale",
-   "lien": "https://next.ink/270315/donnees-de-sante-la-cour-des-comptes-deplore-labsence-de-strategie-nationale/",
-   "date": "2026-11-26T19:00:00+00:00",
-   "resume": "La Cour des comptes constate dans un rapport la multiplication des entrepôts de données de santé hospitaliers « sans véritable cohérence territoriale ». Elle pousse le ministère de la Santé et sa nouvelle direction…",
-   "source": "next",
-   "sujet": false
-  },
-  {
    "titre": "Black Friday TerraMaster : jusqu’à 30 % de remise sur les NAS et boîtiers de stockage sur Amazon",
    "lien": "https://www.it-connect.fr/bon-plan-terramaster-black-friday-2026/",
    "date": "2026-11-26T17:08:59+00:00",
@@ -595,51 +651,11 @@
    "sujet": false
   },
   {
-   "titre": "Jusqu’à 50 navires piratés via des failles FortiGate : l’Iran soupçonné par les États-Unis",
-   "lien": "https://www.it-connect.fr/navires-pirates-iran-fortigate/",
-   "date": "2026-11-26T16:14:00+00:00",
-   "resume": "Pétroliers, méthanier : jusqu'à 50 navires auraient subi une cyberattaque via des pare-feu FortiGate non patchés. Washington soupçonne l'Iran.",
-   "source": "itconnect",
-   "sujet": false
-  },
-  {
-   "titre": "La FIFA confirme une cyberattaque : le Handsome Boy Hacking Club revendique le vol de données",
-   "lien": "https://www.it-connect.fr/fifa-cyberattaque-handsome-boy-hacking-club-fuite-donnees/",
-   "date": "2026-11-26T15:22:58+00:00",
-   "resume": "La FIFA confirme un vol de données personnelles et professionnelles, revendiqué par le Handsome Boy Hacking Club : voici ce que l'on sait.",
-   "source": "itconnect",
-   "sujet": false
-  },
-  {
    "titre": "Come for the Games, Stay for the Community With GeForce NOW",
    "lien": "https://blogs.nvidia.com/blog/geforce-now-thursday-community-war-thunder-reward/",
    "date": "2026-11-26T14:00:22+00:00",
    "resume": "Good games bring people together. This GFN Thursday, GeForce NOW is celebrating the members, creators and community moderators who turn every session into something worth sharing. From friendships formed in online…",
    "source": "nvidia",
-   "sujet": false
-  },
-  {
-   "titre": "GB Museum - Une cartouche Game Boy qui n'est pas jouable",
-   "lien": "https://korben.info/game-boy-musee-cartouche.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-11-26T12:26:15+00:00",
-   "resume": "Un collectionneur zurichois a rangé plus de 350 objets de son musée du Game Boy et un petit wiki dans une ROM gratuite, à lancer dans le navigateur ou sur une vraie DMG-01, avec des QR codes qui renvoient vers les…",
-   "source": "korben",
-   "sujet": false
-  },
-  {
-   "titre": "Claude : les artefacts peuvent désormais être installés comme des applications sur Windows et Mac",
-   "lien": "https://www.it-connect.fr/claude-artefacts-applications-mac-windows/",
-   "date": "2026-11-26T08:29:23+00:00",
-   "resume": "Anthropic lance Install as app : les artefacts de Claude s'installent comme des applications Mac et Windows, avec un accès complet possible à l'ordinateur.",
-   "source": "itconnect",
-   "sujet": false
-  },
-  {
-   "titre": "Cyberattaque 1Password : devez-vous vous inquiéter pour vos mots de passe ?",
-   "lien": "https://www.it-connect.fr/cyberattaque-1password-novembre-2026/",
-   "date": "2026-11-26T05:51:00+00:00",
-   "resume": "1Password confirme une cyberattaque : des données clients volées sur des serveurs suite à la compromission du compte GitHub d'un salarié.",
-   "source": "itconnect",
    "sujet": false
   },
   {
@@ -675,14 +691,6 @@
    "sujet": false
   },
   {
-   "titre": "Test du mini PC VZMORE iX9 Max sous Ubuntu Server",
-   "lien": "https://korben.info/test-du-mini-pc-vzmore-ix9-max-sous-ubuntu-server.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-11-25T14:12:02+00:00",
-   "resume": "Le mini PC VZMORE iX9 Max reprend, sous Ubuntu Server, une installation Plex qui tournait sur un Mac mini M4, avec un Core Ultra 9 185H, 24 Go de RAM soudée et un SSD de 1 To. Le ventilateur reste discret, même avec…",
-   "source": "korben",
-   "sujet": false
-  },
-  {
    "titre": "Skimming en Alsace, des cartes bancaires piégées à la pompe",
    "lien": "https://www.zataz.com/skimming-en-alsace-des-cartes-bancaires-piegees-a-la-pompe/",
    "date": "2026-11-25T11:40:44+00:00",
@@ -696,14 +704,6 @@
    "date": "2026-11-25T10:46:52+00:00",
    "resume": "ZATAZ retrace le faux jeu Ducros sur TikTok, du coffret d’épices de Noël au formulaire de carte bancaire.",
    "source": "zataz",
-   "sujet": false
-  },
-  {
-   "titre": "LinuxPDF - Quand Linux se lance dans un PDF",
-   "lien": "https://korben.info/linuxpdf-linux-dans-un-pdf.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-11-25T09:25:14+00:00",
-   "resume": "LinuxPDF fait démarrer un vrai Linux RISC-V dans un fichier PDF ouvert dans Chrome, avec le JavaScript prévu par la norme PDF. Ça marche encore, mais comptez une bonne quarantaine de secondes de boot, et voici pourquoi.",
-   "source": "korben",
    "sujet": false
   },
   {
