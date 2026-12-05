@@ -1,5 +1,5 @@
 {
- "miseAJour": "2026-12-05T07:55:59+00:00",
+ "miseAJour": "2026-12-05T20:36:06+00:00",
  "sources": [
   {
    "id": "nvidia",
@@ -82,6 +82,46 @@
   }
  ],
  "articles": [
+  {
+   "titre": "Les résultats de notre concours et la liste des 15 gagnants… alors heureux ?",
+   "lien": "https://next.ink/266061/les-resultats-de-notre-concours-et-la-liste-des-15-gagnants-alors-heureux/",
+   "date": "2026-12-05T15:49:00+00:00",
+   "resume": "Les résultats de notre concours sont là, avec 15 gagnants, et une sélection des « mauvaises » réponses proposées par certains. Cet été nous vous avons proposé des petits jeux basés sur des idées et des réalisations…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "Chrome bloquera les autorités en P-256",
+   "lien": "https://korben.info/chrome-certificats-p256.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-12-05T14:09:25+00:00",
+   "resume": "Le 15 mars 2027, Chrome refusera les sites dont la chaîne de certificats passe par une autorité à clé ECDSA P-256. Qui est concerné, comment tester votre site en une commande ou avec p256.fr, et ce que valent l'alerte…",
+   "source": "korben",
+   "sujet": false
+  },
+  {
+   "titre": "Flock : Buzz cut !",
+   "lien": "https://next.ink/272422/flock-buzz-cut/",
+   "date": "2026-12-05T12:37:00+00:00",
+   "resume": "Ce récit sera court comme la nuque de Huang. Ce « pauvre » Jensen se fait tailler un short proprement, il a les oreilles qui chauffent et la coupe est franche. Allez, ce n’est qu’un mauvais moment à passer. Un conseil :…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "Opération Lotus, anatomie d’une fausse fuite de données",
+   "lien": "https://www.zataz.com/operation-lotus-anatomie-dune-fausse-fuite-de-donnees/",
+   "date": "2026-12-05T12:28:06+00:00",
+   "resume": "Opération Lotus de ZATAZ révèle comment une fausse fuite de données passe des forums pirates aux alertes sur X.",
+   "source": "zataz",
+   "sujet": false
+  },
+  {
+   "titre": "BrixHub, trois mises en examen pour des données volées",
+   "lien": "https://www.zataz.com/brixhub-trois-mises-en-examen-pour-des-donnees-volees/",
+   "date": "2026-12-05T08:56:13+00:00",
+   "resume": "Affaire BrixHub : trois mises en examen. Les enquêtes de ZATAZ éclairent les usages des lookups et le risque de doxxing.",
+   "source": "zataz",
+   "sujet": false
+  },
   {
    "titre": "Explorateur de fichiers lent sous Windows 11 : Microsoft met en cause des vérifications réseau et OneDrive",
    "lien": "https://www.it-connect.fr/windows-11-explorateur-fichiers-lent-explication-microsoft/",
@@ -547,22 +587,6 @@
    "sujet": false
   },
   {
-   "titre": "En Moldavie, l’ingérence russe passe aussi par les IPTV et les VPN",
-   "lien": "https://next.ink/270680/en-moldavie-lingerence-russe-passe-aussi-par-les-iptv-et-les-vpn/",
-   "date": "2026-12-03T16:29:00+00:00",
-   "resume": "Au-delà des réseaux sociaux, l’ingérence russe peut passer par d’autres outils numériques. En Moldavie, les chercheurs Kevin Limonier et Maxime Audinet ont pu constater l’utilisation de boîtiers IPTV pour contourner le…",
-   "source": "next",
-   "sujet": false
-  },
-  {
-   "titre": "☕️ [MàJ] Retour à la normale pour Shadow après plusieurs jours de panne",
-   "lien": "https://next.ink/brief-article/shadow-toujours-a-larret-apres-des-attaques/",
-   "date": "2026-12-03T16:02:42+00:00",
-   "resume": "Mise à jour 3 décembre, 17h : l’incident, qui a commencé dimanche 29 novembre, est terminé selon la page de statut des services. Les 6 centres de données ont redémarré et tous les utilisateurs ont accès à leur compte.…",
-   "source": "next",
-   "sujet": false
-  },
-  {
    "titre": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
    "lien": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
    "date": "2026-12-03T16:00:33+00:00",
@@ -723,22 +747,6 @@
    "sujet": true
   },
   {
-   "titre": "Paramount : des pirates pakistanais revendiquent un vol de données",
-   "lien": "https://www.zataz.com/paramount-des-pirates-pakistanais-revendiquent-un-vol-de-donnees/",
-   "date": "2026-12-02T17:58:25+00:00",
-   "resume": "Des pirates pakistanais revendiquent le vol de 20 Go de données de Paramount et ciblent des entreprises françaises.",
-   "source": "zataz",
-   "sujet": false
-  },
-  {
-   "titre": "Supermarchés : les pirates s’entraînent sur les frigos ?",
-   "lien": "https://www.zataz.com/supermarches-les-pirates-sentrainent-sur-les-frigos/",
-   "date": "2026-12-02T17:48:38+00:00",
-   "resume": "Des pirates communiquent sur des équipements connectés des supermarchés. Faut-il craindre de nouveaux sabotages ?",
-   "source": "zataz",
-   "sujet": false
-  },
-  {
    "titre": "USB2Shell (CVE-2026-98232) : une clé USB piégée suffit pour devenir root sur Linux",
    "lien": "https://www.it-connect.fr/usb2shell-cve-2026-98232-faille-noyau-linux-usb-root/",
    "date": "2026-12-02T12:26:47+00:00",
@@ -833,14 +841,6 @@
    "resume": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model…",
    "source": "nvidia",
    "sujet": true
-  },
-  {
-   "titre": "Test de l'improbable coussin chauffant Mellow de chez Duux",
-   "lien": "https://korben.info/test-de-limprobable-coussin-chauffant-mellow-de-chez-duux.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-12-01T15:32:52+00:00",
-   "resume": "Le coussin chauffant Mellow de Duux fonctionne sur une batterie de 10 000 mAh et chauffe grâce à un élément en graphène, avec trois niveaux et six à neuf heures d'autonomie. Il coûte environ 100 euros en 60 x 40 cm et…",
-   "source": "korben",
-   "sujet": false
   },
   {
    "titre": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
