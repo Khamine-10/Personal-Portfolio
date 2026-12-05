@@ -1,5 +1,5 @@
 {
- "miseAJour": "2026-12-04T20:55:45+00:00",
+ "miseAJour": "2026-12-05T07:55:59+00:00",
  "sources": [
   {
    "id": "nvidia",
@@ -82,6 +82,14 @@
   }
  ],
  "articles": [
+  {
+   "titre": "Explorateur de fichiers lent sous Windows 11 : Microsoft met en cause des vérifications réseau et OneDrive",
+   "lien": "https://www.it-connect.fr/windows-11-explorateur-fichiers-lent-explication-microsoft/",
+   "date": "2026-12-05T07:00:00+00:00",
+   "resume": "Microsoft explique pourquoi l'Explorateur de fichiers de Windows 11 se fige et dit avoir éliminé environ 80 % des causes de blocage. Voici l'essentiel à savoir.",
+   "source": "itconnect",
+   "sujet": false
+  },
   {
    "titre": "☕️ [MàJ] 4 millions de patients concernés par une fuite de données au CHU de Bordeaux",
    "lien": "https://next.ink/brief-article/fuites-de-donnees-au-tour-du-chu-de-bordeaux/",
@@ -767,14 +775,6 @@
    "lien": "https://www.it-connect.fr/sync-in-2-7-envoi-par-blocs/",
    "date": "2026-12-02T08:23:20+00:00",
    "resume": "Sync-in 2.7 découpe les gros fichiers en blocs pour passer sous la limite des reverse proxy et de Cloudflare, et corrige trois failles : voici l'essentiel.",
-   "source": "itconnect",
-   "sujet": false
-  },
-  {
-   "titre": "WAPT 2.7 : du ProxyCache à la prise en charge du RBAC, découvrez les nouveautés",
-   "lien": "https://www.it-connect.fr/wapt-2-7-nouveautes-rbac-entra-id-proxycache/",
-   "date": "2026-12-02T08:00:00+00:00",
-   "resume": "Tranquil IT a publié WAPT 2.7 : console revue, rôles RBAC, connexion Entra ID et ProxyCache. Voici l'essentiel à savoir à propos de ces nouveautés.",
    "source": "itconnect",
    "sujet": false
   },
