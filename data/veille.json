@@ -1,5 +1,5 @@
 {
- "miseAJour": "2026-12-06T07:41:50+00:00",
+ "miseAJour": "2026-12-06T20:37:28+00:00",
  "sources": [
   {
    "id": "nvidia",
@@ -82,6 +82,30 @@
   }
  ],
  "articles": [
+  {
+   "titre": "OpenD2K - Jouez à Dune 2000 comme en 1998, sur Mac, Linux et mobile",
+   "lien": "https://korben.info/opend2k-dune-2000.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-12-06T10:25:25+00:00",
+   "resume": "OpenD2K refait tourner Dune 2000 nativement sur Windows, Mac, Linux, Android et iPhone, avec les règles d'origine, un 2D modernisé, un mode 3D et du multi en coop. Il faut juste apporter les fichiers du jeu.",
+   "source": "korben",
+   "sujet": false
+  },
+  {
+   "titre": "Il achète un routeur 5G d'occasion qui ouvre son réseau sur le Tailscale d'un inconnu",
+   "lien": "https://korben.info/routeur-5g-occasion-porte-derobee-tailscale.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-12-06T09:36:48+00:00",
+   "resume": "Un Telstra 5G Modem 2 revendu « débloqué » est arrivé déjà inscrit au réseau Tailscale d'un inconnu, nommé d'après son acheteur, avec un shell root sans mot de passe dans le firmware. Ce qu'il permettait, ce qu'on…",
+   "source": "korben",
+   "sujet": false
+  },
+  {
+   "titre": "Le code de Left 4 Dead 2 fuite, et son ancêtre avec",
+   "lien": "https://korben.info/left-4-dead-2-code-source-fuite.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-12-06T08:46:42+00:00",
+   "resume": "Le code source de Left 4 Dead 2 a fuité, moins d'une semaine après Portal 2, avec des fichiers présentés comme ceux du tout premier Terror Strike. Ce que montrent vraiment les captures, pourquoi Terror Strike n'est pas…",
+   "source": "korben",
+   "sujet": false
+  },
   {
    "titre": "Les résultats de notre concours et la liste des 15 gagnants… alors heureux ?",
    "lien": "https://next.ink/266061/les-resultats-de-notre-concours-et-la-liste-des-15-gagnants-alors-heureux/",
@@ -763,14 +787,6 @@
    "sujet": false
   },
   {
-   "titre": "Comix.to va-t-il survivre ? C'est à Cloudflare d'en décider",
-   "lien": "https://korben.info/webtoon-comix-cloudflare-dmca.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-12-02T09:32:00+00:00",
-   "resume": "WEBTOON a obtenu une assignation DMCA qui donne à Cloudflare jusqu'au 14 décembre pour identifier les opérateurs de 138 sites de scans, Comix.to en tête et des sites francophones dedans. Ce qu'il peut vraiment obtenir,…",
-   "source": "korben",
-   "sujet": false
-  },
-  {
    "titre": "Fuite de données ARTE : 577 000 adresses e-mail exposées, vérifiez si vous êtes concerné",
    "lien": "https://www.it-connect.fr/arte-fuite-donnees-educarte-have-i-been-pwned/",
    "date": "2026-12-02T08:54:00+00:00",
@@ -784,22 +800,6 @@
    "date": "2026-12-02T08:23:20+00:00",
    "resume": "Sync-in 2.7 découpe les gros fichiers en blocs pour passer sous la limite des reverse proxy et de Cloudflare, et corrige trois failles : voici l'essentiel.",
    "source": "itconnect",
-   "sujet": false
-  },
-  {
-   "titre": "Metrolist - YouTube Music sans pub même sur PC et iPhone",
-   "lien": "https://korben.info/metrolist-client-libre-youtube-music.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-12-02T08:00:00+00:00",
-   "resume": "Le client YouTube Music libre Metrolist quitte Android pour Windows, macOS, Linux et l'iPhone : sans pub, écran éteint et hors ligne, sans compte. Ce qui reste payant, le risque pour votre compte, et comment l'installer.",
-   "source": "korben",
-   "sujet": false
-  },
-  {
-   "titre": "Advent of CVE - Le calendrier de l'Avent des hackers",
-   "lien": "https://korben.info/advent-of-cve.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-12-02T06:00:00+00:00",
-   "resume": "Du 1er au 24 décembre, Advent of CVE ouvre chaque jour une porte avec un défi de sécurité en deux parties tiré de CVE réelles, sans compte ni backend. Une seule porte est écrite pour l'instant, le reste arrive pendant…",
-   "source": "korben",
    "sujet": false
   },
   {
