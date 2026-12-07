@@ -1,5 +1,5 @@
 {
- "miseAJour": "2026-12-06T20:37:28+00:00",
+ "miseAJour": "2026-12-07T08:24:17+00:00",
  "sources": [
   {
    "id": "nvidia",
@@ -82,6 +82,94 @@
   }
  ],
  "articles": [
+  {
+   "titre": "Google et Mozilla accélèrent l'abandon de P-256 après l'alerte de la NSA",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/google-et-mozilla-accelerent-l-abandon-de-p-256-apres-l-alerte-de-la-nsa",
+   "date": "2026-12-07T08:15:00+00:00",
+   "resume": "Google et Mozilla accélèrent leur transition cryptographique après les avertissements de la NSA sur de récentes avancées en cryptanalyse. À partir du 15 mars 2027, Chrome prévoit de ne plus reconnaître les chaînes de…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "DeepSeek pourrait restreindre l'ouverture de ses modèles d'IA les plus puissants",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/deepseek-pourrait-restreindre-l-ouverture-de-ses-modeles-d-ia-les-plus-puissants",
+   "date": "2026-12-07T08:10:01+00:00",
+   "resume": "Le laboratoire chinois DeepSeek a présenté une politique de gestion des risques susceptible de limiter la diffusion des poids de ses futurs modèles d'intelligence artificielle. Le dispositif prévoit trois niveaux…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "Anthropic et OpenAI accélèrent leur migration post-quantique après des découvertes cryptographiques",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-et-openai-accelerent-leur-migration-post-quantique-apres-des-decouvertes-cryptographiques",
+   "date": "2026-12-07T08:00:00+00:00",
+   "resume": "Grâce à des modèles d'IA encore inédits, Anthropic et OpenAI affirment avoir découvert, indépendamment, des faiblesses dans les fondements mathématiques de certains mécanismes cryptographiques. Sans dévoiler les…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "Standard Chartered suspend ses services bancaires en ligne pour renforcer sa cybersécurité",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/standard-chartered-suspend-ses-services-bancaires-en-ligne-pour-renforcer-sa-cybersecurite",
+   "date": "2026-12-07T07:45:00+00:00",
+   "resume": "La banque britannique Standard Chartered a temporairement interrompu ses services bancaires numériques dans plusieurs pays d'Asie, d'Afrique et du Moyen-Orient afin de déployer des mesures de sécurité supplémentaires.…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "☕️ Bruxelles pourrait enquêter sur OpenAI et Anthropic après les attaques de leurs agents IA",
+   "lien": "https://next.ink/brief-article/bruxelles-pourrait-enqueter-sur-openai-et-anthropic-apres-les-attaques-de-leurs-agents-ia/",
+   "date": "2026-12-07T07:42:33+00:00",
+   "resume": "Les incidents ayant agité le petit monde de l’IA cet été, durant lesquels des agents IA ont attaqué des plateformes et des organisations, n’ont pas laissé la Commission européenne indifférente. Bruxelles pourrait ainsi…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "Après l’alerte de la NSA, Let’s Encrypt veut proposer des certificats post-quantiques dès février 2027",
+   "lien": "https://www.it-connect.fr/lets-encrypt-certificats-post-quantiques-mtc/",
+   "date": "2026-12-07T07:40:30+00:00",
+   "resume": "Let's Encrypt accélère sur le post-quantique : des certificats Merkle Tree (MTC) visés dès février 2027 et des clés RSA et ECDSA plus longues recommandées.",
+   "source": "itconnect",
+   "sujet": false
+  },
+  {
+   "titre": "Microsoft 365 : une campagne de phishing compromet 305 organisations",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-365-une-campagne-de-phishing-compromet-305-organisations",
+   "date": "2026-12-07T07:30:00+00:00",
+   "resume": "Une campagne de phishing ciblant Microsoft 365 a conduit à 468 enregistrements frauduleux d'appareils dans Microsoft Entra ID en novembre 2026. Selon les chercheurs de Huntress, 326 identités ont été compromises au sein…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "Artex aurait été utilisé pour pirater des systèmes de la CIA et du FBI",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/artex-aurait-ete-utilise-pour-pirater-des-systemes-de-la-cia-et-du-fbi",
+   "date": "2026-12-07T07:20:00+00:00",
+   "resume": "Des cyberattaquants liés à la Chine auraient exploité le framework d'IA agentique Artex pour compromettre plusieurs systèmes informatiques gouvernementaux américains, notamment ceux utilisés par la CIA, le FBI et le…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "AMD décline la puce du Steam Deck pour les PC portables",
+   "lien": "https://next.ink/272428/amd-decline-la-puce-du-steam-deck-pour-les-pc-portables/",
+   "date": "2026-12-07T07:18:00+00:00",
+   "resume": "La puce du Steam Deck a de l’avenir en dehors des consoles portables. Le constructeur chinois Firebat a lancé un PC portable équipé d’une variante du SoC d’AMD. D’autres appareils sont aussi dans les tuyaux. Le Steam…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "Binance engage 10 M$ pour préparer les cryptomonnaies au risque quantique",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/binance-engage-10-m-pour-preparer-les-cryptomonnaies-au-risque-quantique",
+   "date": "2026-12-07T07:00:01+00:00",
+   "resume": "Binance lance un programme d'au moins 10 M$ pour financer la recherche et les outils nécessaires à la migration des blockchains vers la cryptographie post-quantique. La plateforme prévoit également de renforcer la…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "☕️ WhatsApp active les discussions de groupe avec les messageries tierces dans l’UE",
+   "lien": "https://next.ink/brief-article/whatsapp-active-les-discussions-de-groupe-avec-les-messageries-tierces-dans-lue/",
+   "date": "2026-12-07T06:46:17+00:00",
+   "resume": "Depuis fin 2025, WhatsApp s’est ouvert aux autres messageries en Europe. Cela fait partie des obligations réglementaires liées au règlement sur les marchés numériques (DMA) ; Meta fait bien sûr partie du club des…",
+   "source": "next",
+   "sujet": false
+  },
   {
    "titre": "OpenD2K - Jouez à Dune 2000 comme en 1998, sur Mac, Linux et mobile",
    "lien": "https://korben.info/opend2k-dune-2000.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
@@ -307,14 +395,6 @@
    "sujet": false
   },
   {
-   "titre": "IA agentique : Salesforce veut garder la main sur les processus métiers",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/ia-agentique-salesforce-veut-garder-la-main-sur-les-processus-metiers",
-   "date": "2026-12-04T14:40:12+00:00",
-   "resume": "Six mois après l’annonce d’un investissement de 2 milliards de dollars en France à l’horizon 2030, Salesforce accélère dans l’IA agentique. L’éditeur américain, qui revendique plus de 30 000 clients Agentforce, a…",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
    "titre": "Pourquoi Next se dote d’une charte sur l’IA générative",
    "lien": "https://next.ink/271836/pourquoi-next-se-dote-dune-charte-sur-lia-generative/",
    "date": "2026-12-04T14:35:00+00:00",
@@ -329,14 +409,6 @@
    "resume": "Sur beaucoup de projets, l’acceptation est un sujet sensible. Centrale nucléaire, déchetterie, centre de traitement des eaux, usines chimiques et datacenters sont des exemples que l’on peut résumer à une expression : «…",
    "source": "next",
    "sujet": true
-  },
-  {
-   "titre": "Un agent autonome a tenté de pirater Perplexity pour dérober des identifiants cloud",
-   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/un-agent-autonome-a-tente-de-pirater-perplexity-pour-derober-des-identifiants-cloud",
-   "date": "2026-12-04T13:44:00+00:00",
-   "resume": "Entre fin octobre et début novembre, Perplexity a été la cible d'une campagne de cyberattaque orchestrée par un agent autonome utilisant l’IA. L'objectif était de récupérer des identifiants cloud donnant accès à des…",
-   "source": "lmi",
-   "sujet": false
   },
   {
    "titre": "Fuite de données : le champagne piraté avant Noël ?",
@@ -379,60 +451,12 @@
    "sujet": false
   },
   {
-   "titre": "Adopt AI : IBM et S3NS renforcent leur partenariat autour du cloud de confiance",
-   "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/adopt-ai-ibm-et-s3ns-renforcent-leur-partenariat-autour-du-cloud-de-confiance",
-   "date": "2026-12-04T11:27:00+00:00",
-   "resume": "IBM approfondit sa collaboration avec S3NS en portant sa solution de gestion des actifs et de maintenance prédictive Maximo Application Suite sur PREMI3NS, une offre cloud qualifiée SecNumCloud 3.2. Annoncé le 4…",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
    "titre": "CVE-2026-139281 : cette faille du noyau Linux vieille de 21 ans permet de contourner le pare-feu en IPv6",
    "lien": "https://www.it-connect.fr/cve-2026-139281-faille-noyau-linux-netfilter-ipv6/",
    "date": "2026-12-04T10:31:45+00:00",
    "resume": "CVE-2026-139281 : une faille critique du noyau Linux, vieille de 21 ans, permet de contourner le pare-feu avec des paquets IPv6. Voici ce qu'il faut savoir.",
    "source": "itconnect",
    "sujet": false
-  },
-  {
-   "titre": "Bouygues Telecom et Ericsson dopent les débits 5G grâce à l'IA",
-   "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/bouygues-telecom-et-ericsson-dopent-les-debits-5g-grace-a-l-ia",
-   "date": "2026-12-04T10:06:30+00:00",
-   "resume": "Bouygues Telecom et Ericsson ont testé une fonctionnalité d'intelligence artificielle sur un réseau 5G commercial en Île-de-France. Activée par une simple mise à jour logicielle, elle a permis d'augmenter les débits…",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
-   "titre": "Qwen4-35B-A3B : 35 milliards de paramètres et une architecture hybride à poids ouverts",
-   "lien": "https://next.ink/272175/qwen4-35b-a3b-35-milliards-de-parametres-et-une-architecture-hybride-a-poids-ouverts/",
-   "date": "2026-12-04T10:01:54+00:00",
-   "resume": "Après avoir inauguré sa nouvelle famille Qwen4 avec un énorme modèle Max mi-novembre, Alibaba vient de mettre à disposition un LLM beaucoup plus réduit, Qwen4-35B-A3B, avec ses poids. Il repose sur une architecture…",
-   "source": "next",
-   "sujet": false
-  },
-  {
-   "titre": "Tesla se tourne vers Intel pour sécuriser sa production de puces IA",
-   "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/tesla-se-tourne-vers-intel-pour-securiser-sa-production-de-puces-ia",
-   "date": "2026-12-04T09:52:40+00:00",
-   "resume": "Face aux retards potentiels de son projet d'usine Terafab, Tesla aurait engagé des discussions avec Intel pour lui confier la fabrication de certains de ses processeurs dédiés à l'IA.",
-   "source": "lmi",
-   "sujet": true
-  },
-  {
-   "titre": "Les craintes d'une IA capable de casser le chiffrement secouent les marchés financiers",
-   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/les-craintes-d-une-ia-capable-de-casser-le-chiffrement-secouent-les-marches-financiers",
-   "date": "2026-12-04T09:43:39+00:00",
-   "resume": "Les récentes découvertes en cryptographie et les avertissements des autorités américaines ébranlent les marchés des cryptoactifs et profitent aux valeurs de la cybersécurité. Alors que les autorités américaines et…",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
-   "titre": "Nvidia : Jensen Huang sous pression du Sénat américain sur les transferts de puces IA vers la Chine",
-   "lien": "https://www.lemondeinformatique.fr/poste-travail/nvidia-jensen-huang-sous-pression-du-senat-americain-sur-les-transferts-de-puces-ia-vers-la-chine",
-   "date": "2026-12-04T09:18:57+00:00",
-   "resume": "Lors de sa première audition publique devant le Sénat américain, le 3 décembre, Jensen Huang, PDG de Nvidia, a été interrogé par des élus républicains et démocrates sur les risques de détournement de ses puces IA vers…",
-   "source": "lmi",
-   "sujet": true
   },
   {
    "titre": "La NSA pousse le post-quantique, c'est le moment de vérifier vos serveurs",
@@ -451,28 +475,12 @@
    "sujet": false
   },
   {
-   "titre": "Bruxelles reproche à Meta de laisser passer trop de pubs frauduleuses",
-   "lien": "https://next.ink/272134/bruxelles-reproche-a-meta-de-laisser-passer-trop-de-pubs-frauduleuses/",
-   "date": "2026-12-04T07:45:02+00:00",
-   "resume": "Des millions de publicités frauduleuses ont cumulé des milliards d’affichages sur Facebook et Instagram dans l’Union européenne. Dans ses conclusions préliminaires, la Commission estime que Meta a mal évalué les risques…",
-   "source": "next",
-   "sujet": false
-  },
-  {
    "titre": "PeerTube 9.0 : la plateforme vidéo open source peut désormais s’appuyer sur plusieurs serveurs",
    "lien": "https://www.it-connect.fr/peertube-9-0-multi-noeuds-nouveautes/",
    "date": "2026-12-04T06:29:00+00:00",
    "resume": "PeerTube 9.0 est disponible : la plateforme vidéo libre de Framasoft peut désormais répartir une partie de sa charge sur plusieurs nœuds.",
    "source": "itconnect",
    "sujet": false
-  },
-  {
-   "titre": "NVIDIA : jeu de massacre au Sénat pour Jensen Huang",
-   "lien": "https://next.ink/272131/nvidia-jeu-de-massacre-au-senat-pour-jensen-huang/",
-   "date": "2026-12-04T06:08:00+00:00",
-   "resume": "Rude semaine pour Jensen Huang. Le patron de NVIDIA a été auditionné par deux fois à Washington, d’abord mardi 1er décembre à huis clos par la commission des affaires étrangères et la commission de la Chine de la…",
-   "source": "next",
-   "sujet": true
   },
   {
    "titre": "Proxmox Datacenter Manager 1.2 : dossiers, actions groupées, consoles… Découvrez les nouveautés !",
@@ -791,14 +799,6 @@
    "lien": "https://www.it-connect.fr/arte-fuite-donnees-educarte-have-i-been-pwned/",
    "date": "2026-12-02T08:54:00+00:00",
    "resume": "Près de 577 000 adresses e-mail d'Educ'ARTE, ARTE VOD et de la Médiathèque Numérique figurent désormais dans Have I Been Pwned. Voici ce que l'on sait.",
-   "source": "itconnect",
-   "sujet": false
-  },
-  {
-   "titre": "Sync-in 2.7 : l’envoi par blocs règle le problème des gros fichiers derrière un reverse proxy ou Cloudflare",
-   "lien": "https://www.it-connect.fr/sync-in-2-7-envoi-par-blocs/",
-   "date": "2026-12-02T08:23:20+00:00",
-   "resume": "Sync-in 2.7 découpe les gros fichiers en blocs pour passer sous la limite des reverse proxy et de Cloudflare, et corrige trois failles : voici l'essentiel.",
    "source": "itconnect",
    "sujet": false
   },
