@@ -1,5 +1,5 @@
 {
- "miseAJour": "2026-12-08T18:39:19+00:00",
+ "miseAJour": "2026-12-09T11:34:23+00:00",
  "sources": [
   {
    "id": "nvidia",
@@ -82,6 +82,182 @@
   }
  ],
  "articles": [
+  {
+   "titre": "Cloudflare et Nebius associent leurs infrastructures pour sécuriser l'IA en production",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/cloudflare-et-nebius-associent-leurs-infrastructures-pour-securiser-l-ia-en-production",
+   "date": "2026-12-09T11:30:23+00:00",
+   "resume": "L'accord prévoit d'intégrer les services de sécurité et de gestion du trafic de Cloudflare directement dans la plateforme cloud dédiée à l'IA de Nebius. L'objectif est de simplifier l'exploitation des applications tout…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "FRITZ!Box 4690 - Le routeur qui donne des ailes à votre box #sponso",
+   "lien": "https://korben.info/fritz-box-4690-test.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-12-09T11:12:08+00:00",
+   "resume": "J'ai branché le pack FRITZ! (FRITZ!Box 4690, deux répéteurs Repeater 2700 et deux prises Smart Energy 200) derrière ma box opérateur. Mesh, prises qui mesurent, filtre DNS, sauvegarde : voilà ce que j'ai vérifié en une…",
+   "source": "korben",
+   "sujet": false
+  },
+  {
+   "titre": "IA au travail : la BCE souligne les limites des gains de productivité",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/ia-au-travail-la-bce-souligne-les-limites-des-gains-de-productivite",
+   "date": "2026-12-09T10:50:17+00:00",
+   "resume": "Selon une étude publiée le 9 décembre par la Banque centrale européenne, 56 % des actifs utilisant l'intelligence artificielle au travail déclarent accroître leur production, tandis que 47 % constatent une amélioration…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "Nextcloud intègre Tchap et Visio à sa plateforme collaborative",
+   "lien": "https://www.lemondeinformatique.fr/poste-travail/nextcloud-integre-tchap-et-visio-a-sa-plateforme-collaborative",
+   "date": "2026-12-09T10:19:33+00:00",
+   "resume": "L'éditeur allemand Nextcloud va intégrer les outils de messagerie et de visioconférence de l'État français à sa suite collaborative Nextcloud Hub. Les premières fonctionnalités sont attendues en février 2027.",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "Nextcloud va intégrer Tchap et Visio d’Ariane dans sa suite",
+   "lien": "https://next.ink/273020/nextcloud-va-integrer-tchap-et-visio-dariane-dans-sa-suite/",
+   "date": "2026-12-09T10:00:58+00:00",
+   "resume": "Nextcloud propose aux services publics français une alternative libre à la Suite Numérique d’Ariane (ex DINUM) intégrant les outils Tchap et Visio. Cette intégration, poussée par le ministère de l’Intérieur, se fait en…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "Avec Chopper, Mollie affine la détection des fraudes aux paiements",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/avec-chopper-mollie-affine-la-detection-des-fraudes-aux-paiements",
+   "date": "2026-12-09T09:30:01+00:00",
+   "resume": "Le spécialiste européen des paiements Mollie a développé, avec Nvidia, un modèle d'intelligence artificielle capable d'analyser les transactions à l'échelle des marchands plutôt que des seuls acheteurs. Baptisé Chopper,…",
+   "source": "lmi",
+   "sujet": true
+  },
+  {
+   "titre": "La Maison de l’IA de La Défense dévoile ses six premières startups lauréates",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/la-maison-de-l-ia-de-la-defense-devoile-ses-six-premieres-startups-laureates",
+   "date": "2026-12-09T09:23:20+00:00",
+   "resume": "À l’issue de son Startup Challenge lancé à VivaTech en juin 2026, la Maison de l’IA de La Défense a sélectionné six jeunes pousses parmi près de 200 candidatures. Elles bénéficieront de six mois d’adhésion offerts à ce…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "Patch Tuesday : plus de 1 300 failles corrigées par Microsoft le 8 décembre",
+   "lien": "https://next.ink/273006/patch-tuesday-plus-de-1-300-failles-corrigees-par-microsoft-le-8-decembre/",
+   "date": "2026-12-09T08:46:20+00:00",
+   "resume": "Sans battre son record, Microsoft a publié ce 8 décembre une déferlante de nouveaux correctifs pour ses produits, dont une grande partie pour Windows. Plusieurs failles sont activement exploitées ou révélées…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "L’Observatoire Numeum-Xerfi : productivité, marges et emploi à l’heure de l’IA",
+   "lien": "https://www.lemondeinformatique.fr/it-direction/l-observatoire-numeum-xerfi-productivite-marges-et-emploi-a-l-heure-de-l-ia",
+   "date": "2026-12-09T08:30:28+00:00",
+   "resume": "Numeum et Xerfi ont relevé à 3,5 % leur estimation de croissance du marché numérique français en 2026, à 73,7 Md€. Si le cloud reste le principal moteur de l’activité, les ESN et les sociétés de conseil en technologies…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "Google lance Nano Banana 3 pour éditer vos images IA : calques, SVG, fonds transparents…",
+   "lien": "https://www.it-connect.fr/nano-banana-3-google-modele-image/",
+   "date": "2026-12-09T08:28:38+00:00",
+   "resume": "Nano Banana 3 est disponible dans Gemini : le modèle d'images de Google peut retoucher un seul objet, séparer une image en calques et exporter en SVG.",
+   "source": "itconnect",
+   "sujet": false
+  },
+  {
+   "titre": "[Récap] Le chiffrement dans tous ses états : nos articles à (re)lire",
+   "lien": "https://next.ink/272821/recap-le-chiffrement-dans-tous-ses-etats-nos-articles-a-relire/",
+   "date": "2026-12-09T08:09:00+00:00",
+   "resume": "Le chiffrement, les risques liés à l’informatique quantique, les algorithmes post-quantiques et hybrides, les attaques des chercheurs et des IA… Ces sujets, nous les connaissons parfaitement bien sur Next, nous en…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "Thunderbird 162 : les boîtes partagées Microsoft 365 via Microsoft Graph sont prises en charge",
+   "lien": "https://www.it-connect.fr/thunderbird-162-boites-partagees-microsoft-365/",
+   "date": "2026-12-09T08:07:35+00:00",
+   "resume": "Thunderbird 162 ouvre l'accès aux boîtes aux lettres partagées Microsoft 365 via Graph et corrige 121 failles de sécurité. Voici l'essentiel à retenir.",
+   "source": "itconnect",
+   "sujet": false
+  },
+  {
+   "titre": "BunkerWeb en production : protéger un serveur Nextcloud avec un WAF open source",
+   "lien": "https://www.it-connect.fr/bunkerweb-proteger-serveur-nextcloud-waf-open-source/",
+   "date": "2026-12-09T08:00:00+00:00",
+   "resume": "Protégez Nextcloud avec le WAF open source BunkerWeb : template dédié, mode detect, faux positifs, mode block et bannissement automatique des IP suspectes.",
+   "source": "itconnect",
+   "sujet": false
+  },
+  {
+   "titre": "NFS III - Les courses-poursuites de 1998 sur PS3, Vita et PC récent",
+   "lien": "https://korben.info/nfs3-hot-pursuit-recompile-natif.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-12-09T08:00:00+00:00",
+   "resume": "Need for Speed III: Hot Pursuit, version PC, tourne en natif sur PS3, PS Vita et Windows grâce à une recompilation en C. Il faut son CD, le Modern Patch 1.6.1 et une console déverrouillée, et le jeu en ligne ne passe…",
+   "source": "korben",
+   "sujet": false
+  },
+  {
+   "titre": "Les oreilles de l’Apple Watch intéressent les régulateurs",
+   "lien": "https://next.ink/272993/les-oreilles-de-lapple-watch-interessent-les-regulateurs/",
+   "date": "2026-12-09T07:47:00+00:00",
+   "resume": "Avec la prochaine mise à jour de leur système d’exploitation, les nouvelles Apple Watch lancées cet automne intègrent des fonctions qui leur donneront la capacité de capter les conversations autour de l’utilisateur pour…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "Bruxelles donne six mois à AWS et Azure pour se conformer au DMA",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/bruxelles-donne-six-mois-a-aws-et-azure-pour-se-conformer-au-dma",
+   "date": "2026-12-09T07:44:36+00:00",
+   "resume": "La Commission européenne impose à Amazon et Microsoft de se conformer au Digital Markets Act sous six mois. L’objectif est de faciliter la migration des entreprises vers d'autres fournisseurs cloud.",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "Le VPN gratuit de Firefox arrive sur iPhone",
+   "lien": "https://korben.info/firefox-vpn-gratuit-ios.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-12-09T07:12:00+00:00",
+   "resume": "Firefox déploie son VPN gratuit sur iPhone, sans compte et avec 5 Go par mois. Seul le trafic du navigateur est protégé, et à cause de WebKit, Firefox coupe la visio WebRTC et certaines passkeys tant qu'il est allumé.",
+   "source": "korben",
+   "sujet": false
+  },
+  {
+   "titre": "La contrebande de puces NVIDIA vers la Chine passe de plus en plus par l’Europe",
+   "lien": "https://next.ink/272989/la-contrebande-de-puces-nvidia-vers-la-chine-passe-de-plus-en-plus-par-leurope/",
+   "date": "2026-12-09T07:07:32+00:00",
+   "resume": "La demande chinoise en puces IA est toujours aussi forte, mais le durcissement des restrictions américaines sur les exportations de GPU haut de gamme oblige les contrebandiers à passer par d’autres routes que celles de…",
+   "source": "next",
+   "sujet": true
+  },
+  {
+   "titre": "Rockstar a confié à la BnF les archives de création de GTA VI",
+   "lien": "https://next.ink/272996/rockstar-a-confie-a-la-bnf-les-archives-de-creation-de-gta-vi/",
+   "date": "2026-12-09T06:31:49+00:00",
+   "resume": "À jeu phénomène, dispositif inédit. Rockstar a fait don à la Bibliothèque nationale de France d’un ensemble d’archives qui retracent la création de GTA VI. De quoi permettre aux chercheurs d’étudier comment le jeu a été…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "Windows 10 – KB5134642 : voici la mise à jour de sécurité de décembre 2026",
+   "lien": "https://www.it-connect.fr/windows-10-kb5134642-mise-a-jour-esu/",
+   "date": "2026-12-09T06:13:08+00:00",
+   "resume": "KB5134642 pour Windows 10 : Secure Boot et impression corrigés, PowerShell durcit les sessions JEA. Voici l'essentiel de la mise à jour ESU de décembre 2026.",
+   "source": "itconnect",
+   "sujet": false
+  },
+  {
+   "titre": "Windows 11 KB5135566 : voici l’essentiel à savoir sur la mise à jour de décembre 2026",
+   "lien": "https://www.it-connect.fr/windows-11-kb5135566-kb5135564-nouveautes-correctifs/",
+   "date": "2026-12-09T05:58:10+00:00",
+   "resume": "KB5135566 : nouvelle recherche, PowerShell durci pour JEA, builds à cinq chiffres... Voici l'essentiel de la mise à jour Windows 11 de décembre 2026.",
+   "source": "itconnect",
+   "sujet": false
+  },
+  {
+   "titre": "Patch Tuesday – Décembre 2026 : 1 327 failles corrigées, mais pas la zero-day d’Exchange",
+   "lien": "https://www.it-connect.fr/patch-tuesday-decembre-2026-recapitulatif/",
+   "date": "2026-12-08T21:23:11+00:00",
+   "resume": "Microsoft a corrigé 1 327 failles avec le Patch Tuesday de décembre 2026, dont 105 critiques. La zero-day d'Exchange reste sans correctif : voici le récap.",
+   "source": "itconnect",
+   "sujet": false
+  },
   {
    "titre": "Test du HOTO SNAPBLOQ I-A06, le fer à souder sans fil portable qui chauffe vraiment vite",
    "lien": "https://korben.info/test-du-hoto-snapbloq-i-a06-le-fer-a-souder-sans-fil-portable-qui-chauffe-vraiment-vite.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
@@ -235,14 +411,6 @@
    "sujet": false
   },
   {
-   "titre": "☕️ Selon l’EFF, les apps de détection de caméras cachées sont peu efficaces",
-   "lien": "https://next.ink/brief-article/selon-leff-les-apps-de-detection-de-cameras-cachees-sont-peu-efficaces/",
-   "date": "2026-12-08T09:48:00+00:00",
-   "resume": "Alors que de plus en plus de cas de caméras cachées ont été signalés ces dernières années, l’Electronic Frontier Foundation (EFF) a voulu tester des différentes applications qui prétendent les signaler. L’association de…",
-   "source": "next",
-   "sujet": false
-  },
-  {
    "titre": "Cybersécurité : 130 M€ fléchés vers l’IA défensive dans le plan de 200 millions de l’État",
    "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-130-m-fleches-vers-l-ia-defensive-dans-le-plan-de-200-millions-de-l-etat",
    "date": "2026-12-08T09:43:14+00:00",
@@ -264,14 +432,6 @@
    "date": "2026-12-08T09:35:00+00:00",
    "resume": "2FAuth range vos comptes 2FA sur votre propre serveur et vous sert les codes dans le navigateur, extension comprise. Activez le chiffrement de la base, désactivé par défaut, et sauvegardez la clé APP_KEY avec elle.",
    "source": "korben",
-   "sujet": false
-  },
-  {
-   "titre": "À son tour, Reddit déploie sa vérification d’âge automatisée",
-   "lien": "https://next.ink/272746/a-son-tour-reddit-deploie-sa-verification-dage-automatisee/",
-   "date": "2026-12-08T09:23:00+00:00",
-   "resume": "Reddit se prépare à déployer une mécanique de vérification d’âge automatique de ses utilisateurs, avec des protections activées par défaut pour les comptes associés à des profils détectés comme ayant moins de 18 ans. En…",
-   "source": "next",
    "sujet": false
   },
   {
@@ -320,14 +480,6 @@
    "date": "2026-12-08T08:58:00+00:00",
    "resume": "Le site officiel de G.SKILL a distribué une version piégée de Trident Z Lighting Control, avec une porte dérobée pour Windows. Voici ce qu'il faut savoir.",
    "source": "itconnect",
-   "sujet": false
-  },
-  {
-   "titre": "Chiffrement : faut-il paniquer maintenant ou plus tard ?",
-   "lien": "https://next.ink/272581/chiffrement-faut-il-paniquer-maintenant-ou-plus-tard/",
-   "date": "2026-12-08T08:52:55+00:00",
-   "resume": "Après l’annonce coordonnée des États-Unis la semaine dernière sur le chiffrement, les réactions sont nombreuses. Next fait le tour du sujet, avec un passage par le Bitcoin. Nous revenons aussi sur les recommandations de…",
-   "source": "next",
    "sujet": false
   },
   {
@@ -387,51 +539,11 @@
    "sujet": false
   },
   {
-   "titre": "Adopt AI : selon IBM, la souveraineté passe par la maîtrise des risques, des opérations et des dépendances",
-   "lien": "https://www.lemondeinformatique.fr/it-direction/adopt-ai-selon-ibm-la-souverainete-passe-par-la-maitrise-des-risques-des-operations-et-des-dependances",
-   "date": "2026-12-08T08:00:00+00:00",
-   "resume": "À l'occasion d'Adopt AI au Grand Palais à Paris, Christophe Sorré, CTO pour les services financiers chez IBM France, détaille la stratégie du groupe américain face aux exigences de souveraineté numérique des entreprises…",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
-   "titre": "Nvidia : un actionnaire poursuit le conseil pour avoir réintégré Jensen Huang",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/nvidia-un-actionnaire-poursuit-le-conseil-pour-avoir-reintegre-jensen-huang",
-   "date": "2026-12-08T07:45:00+00:00",
-   "resume": "Un actionnaire de Nvidia a engagé une procédure judiciaire contre Jensen Huang et le conseil d'administration du fabricant de puces, accusés d'avoir manqué à leurs obligations en réinstallant le dirigeant après sa…",
-   "source": "lmi",
-   "sujet": true
-  },
-  {
-   "titre": "Microsoft ouvre Copilot Code aux testeurs Windows aux États-Unis et au Canada",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/microsoft-ouvre-copilot-code-aux-testeurs-windows-aux-etats-unis-et-au-canada",
-   "date": "2026-12-08T07:45:00+00:00",
-   "resume": "Microsoft étend les capacités de son assistant Copilot avec un environnement capable de créer des applications et des scripts à partir d'instructions en langage naturel. Accessible en préversion aux membres du programme…",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
    "titre": "Godfather Tech, la fraude bancaire sur Android",
    "lien": "https://www.zataz.com/godfather-tech-la-fraude-bancaire-sur-android/",
    "date": "2026-12-08T07:43:39+00:00",
    "resume": "Godfather Tech, un kit Android qui imite 182 banques et 38 services crypto ou de paiement... et piégé par l'auteur !",
    "source": "zataz",
-   "sujet": false
-  },
-  {
-   "titre": "Micron délaisse le stockage des smartphones pour les SSD de l’IA",
-   "lien": "https://next.ink/272695/micron-delaisse-le-stockage-des-smartphones-pour-les-ssd-de-lia/",
-   "date": "2026-12-08T07:37:00+00:00",
-   "resume": "Micron va là où les marges sont les plus juteuses. Et à l’heure actuelle, ce n’est pas du tout sur celui du marché grand public. Après avoir abandonné sa marque Crucial, le géant mondial de la mémoire a arrêté de…",
-   "source": "next",
-   "sujet": false
-  },
-  {
-   "titre": "Meta lance Muse en France et accélère dans l’IA agentique",
-   "lien": "https://www.lemondeinformatique.fr/applications-developpement/meta-lance-muse-en-france-et-accelere-dans-l-ia-agentique",
-   "date": "2026-12-08T07:30:00+00:00",
-   "resume": "Trois mois après ses débuts en Amérique du Nord, Meta déploie son agent IA personnel Muse en France et dans l’Union européenne. Accessible sur iOS, Android, muse.ai et WhatsApp, il dispose de son propre environnement…",
-   "source": "lmi",
    "sujet": false
   },
   {
@@ -451,35 +563,11 @@
    "sujet": false
   },
   {
-   "titre": "☕️ Des malwares à la place des pilotes sur le site de G.Skill",
-   "lien": "https://next.ink/brief-article/des-malwares-a-la-place-des-pilotes-sur-le-site-de-g-skill/",
-   "date": "2026-12-08T06:47:43+00:00",
-   "resume": "Il est déjà bien difficile de se procurer de la mémoire, mais si en plus celle que l’on peut acheter à prix d’or vient avec des malwares sous le bras, c’est la cata. G. Skill, fabricant de barrettes et de mémoire vive…",
-   "source": "next",
-   "sujet": false
-  },
-  {
-   "titre": "Apple réfléchit à un App Store pour les agents IA afin de préserver son modèle économique",
-   "lien": "https://www.lemondeinformatique.fr/applications-developpement/apple-reflechit-a-un-app-store-pour-les-agents-ia-afin-de-preserver-son-modele-economique",
-   "date": "2026-12-08T06:30:00+00:00",
-   "resume": "Apple étudierait la création d'un App Store consacré aux agents d'intelligence artificielle. Selon Bloomberg, ces assistants pourraient être installés en même temps que les applications iPhone pour exécuter des tâches à…",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
    "titre": "Microsoft Ignite 2026 : les agents IA débarquent sur les postes de travail Windows",
    "lien": "https://www.it-connect.fr/microsoft-ignite-2026-agents-ia-windows/",
    "date": "2026-12-08T06:00:00+00:00",
    "resume": "À Ignite 2026, Microsoft a détaillé comment isoler, identifier et surveiller les agents IA locaux sur Windows avec MXC, Agent 365, Intune et Defender.",
    "source": "itconnect",
-   "sujet": false
-  },
-  {
-   "titre": "☕️ TeamViewer corrige une faille très sérieuse et appelle à une mise à jour immédiate",
-   "lien": "https://next.ink/brief-article/teamviewer-corrige-une-faille-tres-serieuse-et-appelle-a-une-mise-a-jour-immediate/",
-   "date": "2026-12-08T05:55:42+00:00",
-   "resume": "Les utilisateurs de TeamViewer doivent séance tenante mettre à jour les logiciels Windows x86 et ARM, macOS, iOS et Android. La dernière version livrée ce lundi 7 décembre contient un correctif pour la vulnérabilité…",
-   "source": "next",
    "sujet": false
   },
   {
@@ -571,54 +659,6 @@
    "sujet": false
   },
   {
-   "titre": "Jonction au domaine hors ligne avec djoin : intégrer un PC Windows 11 à l’Active Directory",
-   "lien": "https://www.it-connect.fr/djoin-jonction-domaine-active-directory-hors-ligne-windows/",
-   "date": "2026-12-07T17:00:00+00:00",
-   "resume": "Utilisez djoin.exe pour joindre un PC Windows 11 à un domaine Active Directory hors ligne, sans exposer de compte de jonction. Guide pas à pas et sécurité.",
-   "source": "itconnect",
-   "sujet": false
-  },
-  {
-   "titre": "Arlequin AI mise sur les GPU B300 de Scaleway pour entraîner ses modèles d'IA",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/arlequin-ai-mise-sur-les-gpu-b300-de-scaleway-pour-entrainer-ses-modeles-d-ia",
-   "date": "2026-12-07T16:36:52+00:00",
-   "resume": "Après avoir levé 28 M€ en septembre et conclu un partenariat de recherche avec Inria, Arlequin AI se rapproche de Scaleway pour accroître ses capacités de calcul. La jeune entreprise française veut accélérer…",
-   "source": "lmi",
-   "sujet": true
-  },
-  {
-   "titre": "Accenture licencie son patron des Amériques pour une relation non déclarée",
-   "lien": "https://www.lemondeinformatique.fr/it-direction/accenture-licencie-son-patron-des-ameriques-pour-une-relation-non-declaree",
-   "date": "2026-12-07T16:16:04+00:00",
-   "resume": "Accenture a licencié John Walsh, directeur général de la région Amériques, après une enquête indépendante ayant révélé une relation personnelle non déclarée avec une salariée, contraire aux règles internes du groupe.…",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
-   "titre": "TeamViewer bloque les nouvelles connexions vers ses clients vulnérables, à cause d’une faille critique",
-   "lien": "https://www.it-connect.fr/teamviewer-faille-cve-2026-125690/",
-   "date": "2026-12-07T15:49:26+00:00",
-   "resume": "TeamViewer a corrigé une vulnérabilité critique (CVE-2026-125690) et filtré les connexions vers les clients vulnérables par précaution.",
-   "source": "itconnect",
-   "sujet": false
-  },
-  {
-   "titre": "L’IA qui répond au téléphone et appelle vos clients fonctionne désormais dans le standard",
-   "lien": "https://www.it-connect.fr/lia-qui-repond-au-telephone-et-appelle-vos-clients-fonctionne-desormais-dans-le-standard/",
-   "date": "2026-12-07T15:17:33+00:00",
-   "resume": "L'agent vocal IA de Zadarma répond aux appels 24h/24, passe désormais des appels sortants depuis le CRM Teamsale et peut fonctionner avec Gemini en Europe.",
-   "source": "itconnect",
-   "sujet": false
-  },
-  {
-   "titre": "Wireshark 5.0 affiche enfin quel processus a envoyé ou reçu chaque paquet",
-   "lien": "https://www.it-connect.fr/wireshark-5-0-nouveautes-capture-processus/",
-   "date": "2026-12-07T13:44:08+00:00",
-   "resume": "Wireshark 5.0 est disponible et c'est la première version majeure depuis 2022. Nouveauté phare : associer chaque paquet au processus qui l'a envoyé ou reçu.",
-   "source": "itconnect",
-   "sujet": false
-  },
-  {
    "titre": "Football : une nouvelle fausse billetterie imite la FFF",
    "lien": "https://www.zataz.com/football-une-nouvelle-fausse-billetterie-imite-la-fff/",
    "date": "2026-12-07T13:27:23+00:00",
@@ -664,22 +704,6 @@
    "date": "2026-12-07T12:45:03+00:00",
    "resume": "DoorDash a révélé le 3 décembre 2026 une fuite de données touchant des clients de sa plateforme de livraison. Selon l’entreprise, les pirates ont utilisé des outils automatisés d’intelligence artificielle pour accéder à…",
    "source": "zataz",
-   "sujet": false
-  },
-  {
-   "titre": "OutsideIn : la protection cachée de Windows 11 qui bloque même les admins a déjà été contournée",
-   "lien": "https://www.it-connect.fr/outsidein-windows-11-protection-processus/",
-   "date": "2026-12-07T12:36:00+00:00",
-   "resume": "OutsideIn, une protection non documentée de Windows 11, empêche même les administrateurs de lire la mémoire d'un processus. Un chercheur l'a déjà contournée.",
-   "source": "itconnect",
-   "sujet": false
-  },
-  {
-   "titre": "ARTEX : le honeypot ArtexPot pirate les agents IA qui l’attaquent !",
-   "lien": "https://www.it-connect.fr/artexpot-honeypot-artex-agents-ia/",
-   "date": "2026-12-07T10:20:00+00:00",
-   "resume": "ArtexPot, le honeypot de NebuSec, retourne ARTEX contre les pirates : l'agent IA s'est fait piéger 33 fois sur 36. Voici ce qu'il faut savoir.",
-   "source": "itconnect",
    "sujet": false
   },
   {
@@ -744,30 +768,6 @@
    "date": "2026-12-07T00:00:00+00:00",
    "resume": "Le 06 décembre 2026, Microsoft a publié un avis de sécurité concernant la vulnérabilité CVE-2026-145693 affectant Exchange Server Subscription Edition RTM. Elle permet à un attaquant non authentifié de provoquer une…",
    "source": "certfr",
-   "sujet": false
-  },
-  {
-   "titre": "OpenD2K - Jouez à Dune 2000 comme en 1998, sur Mac, Linux et mobile",
-   "lien": "https://korben.info/opend2k-dune-2000.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-12-06T10:25:25+00:00",
-   "resume": "OpenD2K refait tourner Dune 2000 nativement sur Windows, Mac, Linux, Android et iPhone, avec les règles d'origine, un 2D modernisé, un mode 3D et du multi en coop. Il faut juste apporter les fichiers du jeu.",
-   "source": "korben",
-   "sujet": false
-  },
-  {
-   "titre": "Il achète un routeur 5G d'occasion qui ouvre son réseau sur le Tailscale d'un inconnu",
-   "lien": "https://korben.info/routeur-5g-occasion-porte-derobee-tailscale.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-12-06T09:36:48+00:00",
-   "resume": "Un Telstra 5G Modem 2 revendu « débloqué » est arrivé déjà inscrit au réseau Tailscale d'un inconnu, nommé d'après son acheteur, avec un shell root sans mot de passe dans le firmware. Ce qu'il permettait, ce qu'on…",
-   "source": "korben",
-   "sujet": false
-  },
-  {
-   "titre": "Le code de Left 4 Dead 2 fuite, et son ancêtre avec",
-   "lien": "https://korben.info/left-4-dead-2-code-source-fuite.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-12-06T08:46:42+00:00",
-   "resume": "Le code source de Left 4 Dead 2 a fuité, moins d'une semaine après Portal 2, avec des fichiers présentés comme ceux du tout premier Terror Strike. Ce que montrent vraiment les captures, pourquoi Terror Strike n'est pas…",
-   "source": "korben",
    "sujet": false
   },
   {
