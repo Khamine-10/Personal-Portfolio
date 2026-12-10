@@ -1,5 +1,5 @@
 {
- "miseAJour": "2026-12-09T11:34:23+00:00",
+ "miseAJour": "2026-12-10T03:12:54+00:00",
  "sources": [
   {
    "id": "nvidia",
@@ -83,11 +83,131 @@
  ],
  "articles": [
   {
+   "titre": "Microsoft .NET : l'Anssi alerte sur une faille critique déjà exploitée",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-net-l-anssi-alerte-sur-une-faille-critique-deja-exploitee",
+   "date": "2026-12-09T17:38:45+00:00",
+   "resume": "Baptisée NemesIIS, une vulnérabilité critique dans Microsoft .NET Framework permet l'exécution de code à distance sans authentification sur les serveurs Windows exécutant ASP.NET. L'Anssi indique avoir constaté des…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "Explorateur de Windows : 3 alternatives open source à découvrir",
+   "lien": "https://www.it-connect.fr/3-alternatives-explorateur-fichiers-windows/",
+   "date": "2026-12-09T17:05:35+00:00",
+   "resume": "Files, Arke ou rustyfiles ? Découvrez ces trois explorateurs de fichiers open source pour Windows et leurs fonctions phares, au-delà de leur vitesse.",
+   "source": "itconnect",
+   "sujet": false
+  },
+  {
+   "titre": "☕️ Flock : Thermostat Ikea tout feu tout flamme",
+   "lien": "https://next.ink/brief-article/thermostat-ikea-tout-feu-tout-flamme/",
+   "date": "2026-12-09T16:28:00+00:00",
+   "resume": "Ça ne résout pas tout, mais c’est chaud pour la concurrence !",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "On a testé le thermostat connecté d’Ikea à 20 euros, une bonne surprise !",
+   "lien": "https://next.ink/273008/on-a-teste-le-thermostat-connecte-dikea-a-20-euros-une-bonne-surprise/",
+   "date": "2026-12-09T16:05:33+00:00",
+   "resume": "À peine 20 euros pour une tête thermostatique connectée, c’est l’annonce de la semaine par Ikea. Nous l’avons achetée et installée afin de voir ce qu’elle propose. Elle remplit parfaitement son rôle, avec une…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "☕️ Les Pixel 6 et 6 Pro ont reçu leur dernier lot de correctifs",
+   "lien": "https://next.ink/brief-article/les-pixel-6-et-6-pro-ont-recu-leur-dernier-lot-de-correctifs/",
+   "date": "2026-12-09T16:00:53+00:00",
+   "resume": "Fin de partie pour les Pixel 6 et 6 Pro de Google. Les deux smartphones ont reçu il y a quelques jours leur dernière mise à jour. L’information a été repérée par Droid-Life, et on peut effectivement la vérifier sur la…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "NemesIIS et iis2bleed : deux failles exposent les serveurs Web IIS à une prise de contrôle à distance",
+   "lien": "https://www.it-connect.fr/nemesiis-iis2bleed-failles-iis-cve-2026-142748/",
+   "date": "2026-12-09T16:00:00+00:00",
+   "resume": "NemesIIS et iis2bleed : deux failles d'IIS peuvent mener à une exécution de code à distance sans authentification. Voici comment protéger vos serveurs.",
+   "source": "itconnect",
+   "sujet": false
+  },
+  {
+   "titre": "Choisir la meilleure entreprise de portage salarial pour un freelance IT au TJM élevé",
+   "lien": "https://www.lemondeinformatique.fr/publi_info/choisir-la-meilleure-entreprise-de-portage-salarial-pour-un-freelance-it-au-tjm-eleve",
+   "date": "2026-12-09T15:44:44+00:00",
+   "resume": "Les experts indépendants en prestations intellectuelles informatiques doivent structurer leur activité sur le plan juridique. Un statut sécurisé répond aux exigences contractuelles des grandes directions des systèmes…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "Affaire Spotify : Apple conteste son amende de 1,84 milliard d’euros",
+   "lien": "https://next.ink/273085/affaire-spotify-apple-conteste-son-amende-de-184-milliard-deuros/",
+   "date": "2026-12-09T15:32:00+00:00",
+   "resume": "Apple a demandé au Tribunal de l’Union européenne d’annuler l’amende de 1,84 milliard d’euros que lui a infligée Bruxelles en 2024. La Commission lui reproche d’avoir empêché Spotify et ses concurrents de signaler aux…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "Connecteur Microsoft 365 de Claude : Anthropic assouplit les règles le 9 décembre 2026",
+   "lien": "https://www.it-connect.fr/claude-connecteur-microsoft-365-outils-ecriture/",
+   "date": "2026-12-09T15:29:00+00:00",
+   "resume": "Le 9 décembre 2026, Anthropic assouplit les outils d'écriture du connecteur Microsoft 365 de Claude (e-mails, agenda, Teams). Voici comment garder la main.",
+   "source": "itconnect",
+   "sujet": false
+  },
+  {
+   "titre": "« L’IA échappe au contrôle humain » : Microsoft réclame un cadre juridique contraignant",
+   "lien": "https://next.ink/273065/lia-echappe-au-controle-humain-microsoft-reclame-un-cadre-juridique-contraignant/",
+   "date": "2026-12-09T15:05:40+00:00",
+   "resume": "Le 8 décembre 2026, Microsoft a demandé au Congrès des États-Unis une loi bipartisane sur la sécurité de l’IA. Brad Smith, président de l’entreprise, a publié le même jour une tribune accompagnée d’un livre blanc sur…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "Meta perd son bras de fer judiciaire contre l'Europe sur la publicité ciblée",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/meta-perd-son-bras-de-fer-judiciaire-contre-l-europe-sur-la-publicite-ciblee",
+   "date": "2026-12-09T14:33:38+00:00",
+   "resume": "Le Tribunal de l'Union européenne a rejeté le recours de Meta contre l'encadrement de la publicité ciblée. Le groupe ne peut pas s'appuyer sur ses intérêts commerciaux pour exploiter les données personnelles des…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "☕️ Spotify se porte bien et licencie 400 personnes",
+   "lien": "https://next.ink/brief-article/spotify-se-porte-bien-et-licencie-400-personnes/",
+   "date": "2026-12-09T14:09:23+00:00",
+   "resume": "Tout va bien, c’est donc le bon moment pour tailler dans les troupes. Spotify va se séparer de 400 salariés, soit 5 % de ses effectifs. 250 postes supplémentaires pourraient être supprimés en 2027, en fonction des…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "Accenture et HEC Paris s’allient pour former les futurs managers de l’IA",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/accenture-et-hec-paris-s-allient-pour-former-les-futurs-managers-de-l-ia",
+   "date": "2026-12-09T13:16:07+00:00",
+   "resume": "Accenture renforce son partenariat avec HEC Paris autour d’une chaire d’enseignement consacrée à l’IA. D’une durée de trois ans, cette collaboration vise à rapprocher les compétences académiques des besoins…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "Nano Banana 3 : Google affine la retouche d'images par IA avec les calques",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/nano-banana-3-google-affine-la-retouche-d-images-par-ia-avec-les-calques",
+   "date": "2026-12-09T12:08:35+00:00",
+   "resume": "Google enrichit son modèle de génération d'images par intelligence artificielle avec des fonctions d'édition ciblée, de décomposition des visuels en calques et d'export de fichiers SVG contenant du texte modifiable.…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
    "titre": "Cloudflare et Nebius associent leurs infrastructures pour sécuriser l'IA en production",
    "lien": "https://www.lemondeinformatique.fr/donnees-ia/cloudflare-et-nebius-associent-leurs-infrastructures-pour-securiser-l-ia-en-production",
    "date": "2026-12-09T11:30:23+00:00",
    "resume": "L'accord prévoit d'intégrer les services de sécurité et de gestion du trafic de Cloudflare directement dans la plateforme cloud dédiée à l'IA de Nebius. L'objectif est de simplifier l'exploitation des applications tout…",
    "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "Carte live - Où poser vos relais Meshtastic et MeshCore",
+   "lien": "https://korben.info/live-mesh-map-meshtastic-meshcore.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-12-09T11:21:09+00:00",
+   "resume": "Carte live affiche en direct ce que captent vos passerelles Meshtastic et MeshCore, puis recale un modèle de relief sur ces mesures pour choisir où poser un relais. Libre, auto-hébergé avec Docker en 64 bits, et tout…",
+   "source": "korben",
    "sujet": false
   },
   {
@@ -251,6 +371,126 @@
    "sujet": false
   },
   {
+   "titre": "Multiples vulnérabilités dans Microsoft Azure (09 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1701/",
+   "date": "2026-12-09T00:00:00+00:00",
+   "resume": "De multiples vulnérabilités ont été découvertes dans Microsoft Azure. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de…",
+   "source": "certfr",
+   "sujet": false
+  },
+  {
+   "titre": "Multiples vulnérabilités dans les produits Microsoft (09 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1702/",
+   "date": "2026-12-09T00:00:00+00:00",
+   "resume": "De multiples vulnérabilités ont été découvertes dans les produits Microsoft. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un…",
+   "source": "certfr",
+   "sujet": false
+  },
+  {
+   "titre": "Multiples vulnérabilités dans Google Chrome (09 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1696/",
+   "date": "2026-12-09T00:00:00+00:00",
+   "resume": "De multiples vulnérabilités ont été découvertes dans Google Chrome. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
+   "source": "certfr",
+   "sujet": false
+  },
+  {
+   "titre": "Vulnérabilité dans les produits Belden (09 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1706/",
+   "date": "2026-12-09T00:00:00+00:00",
+   "resume": "Une vulnérabilité a été découverte dans les produits Belden. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+   "source": "certfr",
+   "sujet": false
+  },
+  {
+   "titre": "Multiples vulnérabilités dans Node.js (09 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1705/",
+   "date": "2026-12-09T00:00:00+00:00",
+   "resume": "De multiples vulnérabilités ont été découvertes dans Node.js. Elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et un contournement de la politique…",
+   "source": "certfr",
+   "sujet": false
+  },
+  {
+   "titre": "Multiples vulnérabilités dans Curl (09 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1707/",
+   "date": "2026-12-09T00:00:00+00:00",
+   "resume": "De multiples vulnérabilités ont été découvertes dans Curl. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et un contournement…",
+   "source": "certfr",
+   "sujet": false
+  },
+  {
+   "titre": "Multiples vulnérabilités dans Laravel (09 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1708/",
+   "date": "2026-12-09T00:00:00+00:00",
+   "resume": "De multiples vulnérabilités ont été découvertes dans Laravel. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une injection…",
+   "source": "certfr",
+   "sujet": false
+  },
+  {
+   "titre": "Multiples vulnérabilités dans GitLab (09 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1695/",
+   "date": "2026-12-09T00:00:00+00:00",
+   "resume": "De multiples vulnérabilités ont été découvertes dans GitLab. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une injection…",
+   "source": "certfr",
+   "sujet": false
+  },
+  {
+   "titre": "Multiples vulnérabilités dans les produits F5 (09 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1712/",
+   "date": "2026-12-09T00:00:00+00:00",
+   "resume": "De multiples vulnérabilités ont été découvertes dans les produits F5. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une…",
+   "source": "certfr",
+   "sujet": false
+  },
+  {
+   "titre": "Vulnérabilité dans Microsoft Office (09 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1709/",
+   "date": "2026-12-09T00:00:00+00:00",
+   "resume": "Une vulnérabilité a été découverte dans Microsoft Office. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
+   "source": "certfr",
+   "sujet": false
+  },
+  {
+   "titre": "Multiples vulnérabilités dans Microsoft .Net (09 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1699/",
+   "date": "2026-12-09T00:00:00+00:00",
+   "resume": "De multiples vulnérabilités ont été découvertes dans Microsoft .Net. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de…",
+   "source": "certfr",
+   "sujet": false
+  },
+  {
+   "titre": "Multiples vulnérabilités dans les produits Mozilla (09 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1693/",
+   "date": "2026-12-09T00:00:00+00:00",
+   "resume": "De multiples vulnérabilités ont été découvertes dans les produits Mozilla. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un…",
+   "source": "certfr",
+   "sujet": false
+  },
+  {
+   "titre": "Multiples vulnérabilités dans les produits Adobe (09 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1703/",
+   "date": "2026-12-09T00:00:00+00:00",
+   "resume": "De multiples vulnérabilités ont été découvertes dans les produits Adobe. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni…",
+   "source": "certfr",
+   "sujet": false
+  },
+  {
+   "titre": "Multiples vulnérabilités dans les produits Mattermost (09 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1694/",
+   "date": "2026-12-09T00:00:00+00:00",
+   "resume": "De multiples vulnérabilités ont été découvertes dans les produits Mattermost. Elles permettent à un attaquant de provoquer une atteinte à la confidentialité des données et un problème de sécurité non spécifié par…",
+   "source": "certfr",
+   "sujet": false
+  },
+  {
+   "titre": "Multiples vulnérabilités dans Microsoft Office (09 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1698/",
+   "date": "2026-12-09T00:00:00+00:00",
+   "resume": "De multiples vulnérabilités ont été découvertes dans Microsoft Office. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et une…",
+   "source": "certfr",
+   "sujet": false
+  },
+  {
    "titre": "Patch Tuesday – Décembre 2026 : 1 327 failles corrigées, mais pas la zero-day d’Exchange",
    "lien": "https://www.it-connect.fr/patch-tuesday-decembre-2026-recapitulatif/",
    "date": "2026-12-08T21:23:11+00:00",
@@ -299,14 +539,6 @@
    "sujet": false
   },
   {
-   "titre": "Le gouvernement officialise huit nouveaux réacteurs nucléaires EPR2 et quatre sites",
-   "lien": "https://next.ink/272948/le-gouvernement-officialise-huit-nouveaux-reacteurs-nucleaires-epr2-et-quatre-sites/",
-   "date": "2026-12-08T15:28:36+00:00",
-   "resume": "Emmanuel Macron a annoncé la construction future de huit nouveaux réacteurs de type EPR2 et précisé les quatre sites choisis. Tous les voyants ne sont pas encore au vert pour autant, car EDF doit déjà construire les six…",
-   "source": "next",
-   "sujet": false
-  },
-  {
    "titre": "Data centers orbitaux : Alatyr teste son robot assembleur BYLD",
    "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/data-centers-orbitaux-alatyr-teste-son-robot-assembleur-byld",
    "date": "2026-12-08T15:02:28+00:00",
@@ -323,35 +555,11 @@
    "sujet": false
   },
   {
-   "titre": "Comment Next teste les IA qui génèrent du code : scripts, Rust piégé, assembleur, debug…",
-   "lien": "https://next.ink/272438/comment-next-teste-les-ia-qui-generent-du-code-script-rust-piege-assembleur-debug/",
-   "date": "2026-12-08T14:44:33+00:00",
-   "resume": "Les IA génératives ont une particularité : leurs réponses sont statistiques, et peuvent donc varier pour deux questions strictement identiques. Comment, dans ce cas, les tester et les comparer dans de bonnes conditions…",
-   "source": "next",
-   "sujet": false
-  },
-  {
-   "titre": "☕️ Suno veut étiqueter la musique IA contenant une dose de créativité humaine",
-   "lien": "https://next.ink/brief-article/suno-veut-etiqueter-la-musique-ia-contenant-une-dose-de-creativite-humaine/",
-   "date": "2026-12-08T14:22:47+00:00",
-   "resume": "Suno est d’accord avec les plateformes de streaming qui démonétisent les chansons entièrement générées par IA à l’image cette semaine de YouTube. La position affirmée ce mardi 8 décembre par Mikey Shulman, le directeur…",
-   "source": "next",
-   "sujet": false
-  },
-  {
    "titre": "Emploi : l’IA va transformer le marché du travail, 89 millions de postes supplémentaires attendus d’ici 2032",
    "lien": "https://www.lemondeinformatique.fr/poste-travail/emploi-l-ia-va-transformer-le-marche-du-travail-89-millions-de-postes-supplementaires-attendus-d-ici-2032",
    "date": "2026-12-08T14:13:21+00:00",
    "resume": "Le World Economic Forum anticipe une profonde recomposition du marché mondial de l’emploi à l’horizon 2032. Si 217 millions de postes devraient être créés, 128 millions pourraient disparaître.",
    "source": "lmi",
-   "sujet": false
-  },
-  {
-   "titre": "Royaume-Uni : le blocage des réseaux sociaux aux moins de 16 ans prévu pour mai 2027",
-   "lien": "https://next.ink/272797/royaume-uni-le-blocage-des-reseaux-sociaux-aux-moins-de-16-ans-prevu-pour-mai-2027/",
-   "date": "2026-12-08T13:44:18+00:00",
-   "resume": "Le Royaume-Uni a annoncé la mise en place de l’interdiction des réseaux sociaux pour les moins de 16 ans à partir du 26 mai 2027. La liste des plateformes concernées n’est pas encore définitive mais elle comprendra…",
-   "source": "next",
    "sujet": false
   },
   {
@@ -361,62 +569,6 @@
    "resume": "Cyberattaque : le fournisseur cloud NHN Cloud a été piraté via des failles des pilotes GPU NVIDIA, des conteneurs jusqu'aux hyperviseurs.",
    "source": "itconnect",
    "sujet": true
-  },
-  {
-   "titre": "Numeum : le numérique français repart, mais les marges restent sous pression",
-   "lien": "https://www.lemondeinformatique.fr/it-direction/numeum-le-numerique-francais-repart-mais-les-marges-restent-sous-pression",
-   "date": "2026-12-08T11:30:00+00:00",
-   "resume": "Le marché français du numérique devrait progresser de 3,5 % en 2026, à 73,7 milliards d'euros, selon les derniers résultats de l'Observatoire Numeum-Xerfi, obtenus en exclusivité par Le Monde Informatique. Portée par le…",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
-   "titre": "Amazon dévoile FAR-1, un modèle multimodal dédié à la robotique",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/amazon-devoile-far-1-un-modele-multimodal-dedie-a-la-robotique",
-   "date": "2026-12-08T11:22:19+00:00",
-   "resume": "Selon les évaluations publiées par ses équipes, le modèle dépasse plusieurs modèles généralistes et spécialisés sur certaines tâches visuelles, dont GPT-6 Astra et Claude Fable 5.2.",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
-   "titre": "Scality renforce son partenariat avec Core42 dans le cloud souverain aux Émirats",
-   "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/scality-renforce-son-partenariat-avec-core42-dans-le-cloud-souverain-aux-emirats",
-   "date": "2026-12-08T10:42:27+00:00",
-   "resume": "L'éditeur français Scality et Core42, filiale du groupe G42, approfondissent leur collaboration autour du stockage objet. Déjà intégré à l'offre Signature Private Cloud, le logiciel Scality RING équipe des…",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
-   "titre": "☕️ DMA : Amazon Web Services et Microsoft Azure sont désormais des contrôleurs d’accès",
-   "lien": "https://next.ink/brief-article/dma-amazon-web-services-et-microsoft-azure-sont-desormais-des-controleurs-dacces/",
-   "date": "2026-12-08T10:38:00+00:00",
-   "resume": "La Commission européenne vient de désigner, ce 8 décembre, AWS et Azure comme contrôleurs d’accès au titre du DMA. Les clouds d’Amazon et Microsoft sont les premiers services d’infrastructure à entrer dans la liste des…",
-   "source": "next",
-   "sujet": false
-  },
-  {
-   "titre": "Copilot Code : Microsoft souhaite que les utilisateurs créent leurs propres applications",
-   "lien": "https://next.ink/272787/copilot-code-microsoft-souhaite-que-les-utilisateurs-creent-leurs-propres-applications/",
-   "date": "2026-12-08T10:12:00+00:00",
-   "resume": "Microsoft a bien remarqué qu’un nombre croissant de personnes se servaient des IA génératives pour construire des solutions personnalisées à leurs problèmes du quotidien. L’entreprise veut donc participer à l’effort de…",
-   "source": "next",
-   "sujet": false
-  },
-  {
-   "titre": "Cybersécurité : Okta alerte sur la prolifération des agents IA en entreprise",
-   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-okta-alerte-sur-la-proliferation-des-agents-ia-en-entreprise",
-   "date": "2026-12-08T10:09:28+00:00",
-   "resume": "Dans ses prévisions pour 2027, Okta place la gestion des identités non humaines parmi les principaux défis des entreprises. Le spécialiste de la sécurité des identités anticipe également une multiplication des incidents…",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
-   "titre": "Cybersécurité : 130 M€ fléchés vers l’IA défensive dans le plan de 200 millions de l’État",
-   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-130-m-fleches-vers-l-ia-defensive-dans-le-plan-de-200-millions-de-l-etat",
-   "date": "2026-12-08T09:43:14+00:00",
-   "resume": "Sur les 200 M€ annoncés pour renforcer la cybersécurité française, près des deux tiers seront consacrés à l’IA appliquée à la défense numérique. Le reste financera notamment la cryptographie post-quantique,la sécurité…",
-   "source": "lmi",
-   "sujet": false
   },
   {
    "titre": "ibou : le moteur de recherche français et souverain ouvre à tous",
@@ -563,78 +715,6 @@
    "sujet": false
   },
   {
-   "titre": "Microsoft Ignite 2026 : les agents IA débarquent sur les postes de travail Windows",
-   "lien": "https://www.it-connect.fr/microsoft-ignite-2026-agents-ia-windows/",
-   "date": "2026-12-08T06:00:00+00:00",
-   "resume": "À Ignite 2026, Microsoft a détaillé comment isoler, identifier et surveiller les agents IA locaux sur Windows avec MXC, Agent 365, Intune et Defender.",
-   "source": "itconnect",
-   "sujet": false
-  },
-  {
-   "titre": "Telegram : un simple message vocal pouvait pirater votre appareil à cause de cette faille",
-   "lien": "https://www.it-connect.fr/telegram-faille-rce-message-vocal-ffmpeg/",
-   "date": "2026-12-08T05:20:00+00:00",
-   "resume": "Écouter un message vocal Telegram piégé suffisait pour exécuter du code sur votre appareil. Pavel Durov évoque une faille déjà patchée dans FFmpeg.",
-   "source": "itconnect",
-   "sujet": false
-  },
-  {
-   "titre": "Vulnérabilité dans Microsoft Windows (08 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1690/",
-   "date": "2026-12-08T00:00:00+00:00",
-   "resume": "Une vulnérabilité a été découverte dans Microsoft Windows. Elle permet à un attaquant de provoquer une élévation de privilèges.",
-   "source": "certfr",
-   "sujet": false
-  },
-  {
-   "titre": "Multiples vulnérabilités dans les produits Schneider Electric (08 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1689/",
-   "date": "2026-12-08T00:00:00+00:00",
-   "resume": "De multiples vulnérabilités ont été découvertes dans les produits Schneider Electric. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance.",
-   "source": "certfr",
-   "sujet": false
-  },
-  {
-   "titre": "Multiples vulnérabilités dans Apereo CAS (08 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1685/",
-   "date": "2026-12-08T00:00:00+00:00",
-   "resume": "De multiples vulnérabilités ont été découvertes dans Apereo CAS. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
-   "source": "certfr",
-   "sujet": false
-  },
-  {
-   "titre": "Multiples vulnérabilités dans les produits Siemens (08 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1688/",
-   "date": "2026-12-08T00:00:00+00:00",
-   "resume": "De multiples vulnérabilités ont été découvertes dans les produits Siemens. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un…",
-   "source": "certfr",
-   "sujet": false
-  },
-  {
-   "titre": "Multiples vulnérabilités dans les produits SAP (08 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1691/",
-   "date": "2026-12-08T00:00:00+00:00",
-   "resume": "De multiples vulnérabilités ont été découvertes dans les produits SAP. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des…",
-   "source": "certfr",
-   "sujet": false
-  },
-  {
-   "titre": "Multiples vulnérabilités dans Elastic Cloud sur Kubernetes (08 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1686/",
-   "date": "2026-12-08T00:00:00+00:00",
-   "resume": "De multiples vulnérabilités ont été découvertes dans Elastic Cloud sur Kubernetes. Elles permettent à un attaquant de provoquer une atteinte à la confidentialité des données et un contournement de la politique de…",
-   "source": "certfr",
-   "sujet": false
-  },
-  {
-   "titre": "Multiples vulnérabilités dans Google Android (08 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1687/",
-   "date": "2026-12-08T00:00:00+00:00",
-   "resume": "De multiples vulnérabilités ont été découvertes dans Google Android. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et une…",
-   "source": "certfr",
-   "sujet": false
-  },
-  {
    "titre": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
    "lien": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
    "date": "2026-12-07T23:05:46+00:00",
@@ -649,14 +729,6 @@
    "resume": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and…",
    "source": "nvidia",
    "sujet": true
-  },
-  {
-   "titre": "Exchange Server : cette faille zero-day dans Outlook Web Access permet de lire vos e-mails",
-   "lien": "https://www.it-connect.fr/cve-2026-145693-exchange-zero-day-owa/",
-   "date": "2026-12-07T20:45:00+00:00",
-   "resume": "La faille CVE-2026-145693 dans OWA d'Exchange Server SE est déjà exploitée et toujours sans correctif. Voici comment activer la mesure d'atténuation officielle.",
-   "source": "itconnect",
-   "sujet": false
   },
   {
    "titre": "Football : une nouvelle fausse billetterie imite la FFF",
@@ -712,78 +784,6 @@
    "date": "2026-12-07T08:34:30+00:00",
    "resume": "Sur une télé Hisense sous VIDAA, un module de la régie Nexxen relève l'empreinte du son toutes les 2,7 secondes, même pub perso coupée. La case à décocher.",
    "source": "korben",
-   "sujet": false
-  },
-  {
-   "titre": "Zimbra - Changer de mot de passe ne ferme pas la porte",
-   "lien": "https://korben.info/zimbra-failles-boites-mail.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-12-07T08:21:29+00:00",
-   "resume": "Rapid7 détaille neuf failles Zimbra, cinq sans correctif public listé, dont une délégation loginAs qui survit au changement de mot de passe. Son tracker documente aussi une faille OnlyOffice notée 9,8 que la 10.1.22 ne…",
-   "source": "korben",
-   "sujet": false
-  },
-  {
-   "titre": "Bulletin d'actualité CERTFR-2026-ACT-051 (07 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-051/",
-   "date": "2026-12-07T00:00:00+00:00",
-   "resume": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le…",
-   "source": "certfr",
-   "sujet": false
-  },
-  {
-   "titre": "Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM (07 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1684/",
-   "date": "2026-12-07T00:00:00+00:00",
-   "resume": "Une vulnérabilité a été découverte dans Microsoft Exchange Server Subscription Edition RTM. Elle permet à un attaquant de provoquer une injection de code indirecte à distance (XSS) et un contournement de la politique de…",
-   "source": "certfr",
-   "sujet": false
-  },
-  {
-   "titre": "Multiples vulnérabilités dans MongoDB (07 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1682/",
-   "date": "2026-12-07T00:00:00+00:00",
-   "resume": "De multiples vulnérabilités ont été découvertes dans MongoDB. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et…",
-   "source": "certfr",
-   "sujet": false
-  },
-  {
-   "titre": "Multiples vulnérabilités dans Tenable OT (07 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1683/",
-   "date": "2026-12-07T00:00:00+00:00",
-   "resume": "De multiples vulnérabilités ont été découvertes dans Tenable OT. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
-   "source": "certfr",
-   "sujet": false
-  },
-  {
-   "titre": "Multiples vulnérabilités dans HPE Aruba Networking Central On-Premises (COP) (07 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1681/",
-   "date": "2026-12-07T00:00:00+00:00",
-   "resume": "De multiples vulnérabilités ont été découvertes dans HPE Aruba Networking Central On-Premises (COP). Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une…",
-   "source": "certfr",
-   "sujet": false
-  },
-  {
-   "titre": "Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM (07 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-019/",
-   "date": "2026-12-07T00:00:00+00:00",
-   "resume": "Le 06 décembre 2026, Microsoft a publié un avis de sécurité concernant la vulnérabilité CVE-2026-145693 affectant Exchange Server Subscription Edition RTM. Elle permet à un attaquant non authentifié de provoquer une…",
-   "source": "certfr",
-   "sujet": false
-  },
-  {
-   "titre": "Multiples vulnérabilités dans le noyau Linux de SUSE (04 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1676/",
-   "date": "2026-12-04T00:00:00+00:00",
-   "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de SUSE. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et…",
-   "source": "certfr",
-   "sujet": false
-  },
-  {
-   "titre": "Multiples vulnérabilités dans le noyau Linux de Debian LTS (04 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1679/",
-   "date": "2026-12-04T00:00:00+00:00",
-   "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian LTS. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des…",
-   "source": "certfr",
    "sujet": false
   },
   {
