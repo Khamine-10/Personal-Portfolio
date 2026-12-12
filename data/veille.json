@@ -1,5 +1,5 @@
 {
- "miseAJour": "2026-12-11T15:16:13+00:00",
+ "miseAJour": "2026-12-12T09:40:50+00:00",
  "sources": [
   {
    "id": "nvidia",
@@ -82,6 +82,86 @@
   }
  ],
  "articles": [
+  {
+   "titre": "Olo - Le bureau BeOS revient sous Linux, en Rust",
+   "lien": "https://korben.info/olo-bureau-linux-beos-rust.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-12-12T08:31:50+00:00",
+   "resume": "Olo reprend les onglets jaunes, la Deskbar et le Tracker de BeOS dans un bureau Wayland en Rust pour Fedora, avec des outils pour piloter vos agents de code.",
+   "source": "korben",
+   "sujet": false
+  },
+  {
+   "titre": "Fuite Ryanair - Méfiez-vous des faux mails de réservation",
+   "lien": "https://korben.info/ryanair-fuite-donnees-apexx.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-12-12T08:12:42+00:00",
+   "resume": "Environ 500 000 passagers Ryanair ont vu fuiter nom, coordonnées et référence de réservation chez APEXX, son prestataire de paiement. Ce que Ryanair a bloqué et comment éviter le phishing qui va suivre.",
+   "source": "korben",
+   "sujet": false
+  },
+  {
+   "titre": "« Palestine libre » : le studio de Big Walk appelle au boycott de Xbox aux Game Awards",
+   "lien": "https://next.ink/273820/palestine-libre-le-studio-de-big-walk-appelle-au-boycott-de-xbox-aux-game-awards/",
+   "date": "2026-12-11T17:19:43+00:00",
+   "resume": "Les Game Awards, la grande cérémonie annuelle de l’industrie du jeu vidéo, a pris un tour politique au moment de récompenser le jeu Big Walk. Le cofondateur du studio House House a appelé à boycotter les jeux Xbox et à…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "Cryptographie : comprendre RSA, les courbes elliptiques et le post-quantique",
+   "lien": "https://www.it-connect.fr/cryptographie-rsa-courbes-elliptiques-post-quantique/",
+   "date": "2026-12-11T16:45:00+00:00",
+   "resume": "RSA, courbes elliptiques, post-quantique : comprenez les bases de la cryptographie et l'actualité du moment suite aux annonces de la NSA et des géants de l'IA.",
+   "source": "itconnect",
+   "sujet": false
+  },
+  {
+   "titre": "Printemps et Le Five : des données personnelles en vente, par un pirate informatique ?",
+   "lien": "https://www.zataz.com/printemps-et-le-five-des-donnees-personnelles-en-vente-par-un-pirate-informatique/",
+   "date": "2026-12-11T16:24:22+00:00",
+   "resume": "Printemps.com et LeFive.fr : un pirate informatique revendique la vente de centaines de milliers de données personnelles en France.",
+   "source": "zataz",
+   "sujet": false
+  },
+  {
+   "titre": "L’IA générative en entreprise : une utilisation pour des tâches superficielles",
+   "lien": "https://next.ink/273767/lia-generative-en-entreprise-une-utilisation-pour-des-taches-superficielles/",
+   "date": "2026-12-11T16:16:00+00:00",
+   "resume": "L’OCDE, en partenariat avec Google et Ipsos, a mené une vaste étude mondiale qui montre que, malgré son usage grand public massif, l’IA générative n’est pas si utilisée que ça dans les tâches quotidiennes au travail. La…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "OpenAI s’installe à Shanghai pour préparer ses appareils IA",
+   "lien": "https://next.ink/273797/openai-sinstalle-a-shanghai-pour-preparer-ses-appareils-ia/",
+   "date": "2026-12-11T15:51:07+00:00",
+   "resume": "Même si ChatGPT y est toujours indisponible, OpenAI a ouvert une première filiale en Chine. Installée à Shanghai, elle aidera l’entreprise à organiser l’approvisionnement pour ses futurs appareils IA. OpenAI continue…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "RuView détecte les mouvements par Wi-Fi, sans caméra",
+   "lien": "https://www.zataz.com/ruview-detecte-les-mouvements-par-wi-fi-sans-camera/",
+   "date": "2026-12-11T15:43:34+00:00",
+   "resume": "RuView détecte des mouvements par Wi-Fi sans caméra. Ce que montrent ses tests et ce que la domotique peut révéler.",
+   "source": "zataz",
+   "sujet": false
+  },
+  {
+   "titre": "Hiren’s BootCD PE 2.0.0 : Secure Boot, pilotes, 102 outils… Découvrez les nouveautés !",
+   "lien": "https://www.it-connect.fr/hirens-bootcd-pe-2-0-0-nouveautes/",
+   "date": "2026-12-11T15:41:49+00:00",
+   "resume": "Hiren's BootCD PE 2.0.0 est disponible : base Windows 11 PE à jour, démarrage avec Secure Boot, plus de pilotes et des outils revus. Voici l'essentiel à savoir.",
+   "source": "itconnect",
+   "sujet": false
+  },
+  {
+   "titre": "Cyberattaques assistées par l’IA : la piste Artex",
+   "lien": "https://www.zataz.com/cyberattaques-assistees-par-lia-la-piste-artex/",
+   "date": "2026-12-11T15:18:45+00:00",
+   "resume": "De DoorDash au Cyber Command, ZATAZ revient sur les cyberattaques assistées par l’IA et vérifie la piste Artex.",
+   "source": "zataz",
+   "sujet": false
+  },
   {
    "titre": "☕️ Apple lance un programme de crédit pour l’iPhone : un impayé peut bloquer des apps",
    "lien": "https://next.ink/brief-article/apple-lance-un-programme-de-credit-pour-liphone-un-impaye-peut-bloquer-des-apps/",
@@ -523,14 +603,6 @@
    "sujet": false
   },
   {
-   "titre": "2,9 Wh et 1 ml par requête ChatGPT : on plonge dans les eaux troubles d’OpenAI",
-   "lien": "https://next.ink/273514/29-wh-et-1-ml-par-requete-chatgpt-on-plonge-dans-les-eaux-troubles-dopenai/",
-   "date": "2026-12-10T17:09:20+00:00",
-   "resume": "OpenAI annonce une consommation moyenne de 2,9 Wh et 1 ml d’eau pour une requête à ChatGPT ou Codex, et 11 ml de plus en prenant en compte l’eau associée à la production d’électricité (aux USA). Les chiffres sont des…",
-   "source": "next",
-   "sujet": false
-  },
-  {
    "titre": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
    "lien": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
    "date": "2026-12-10T17:00:35+00:00",
@@ -552,22 +624,6 @@
    "date": "2026-12-10T16:48:06+00:00",
    "resume": "Le 2 janvier 2027, Cloudflare coupera son DNS 1.1.1.1 en Belgique plutôt que de bloquer des sites pirates, à la suite d'une décision obtenue par DAZN.",
    "source": "itconnect",
-   "sujet": false
-  },
-  {
-   "titre": "☕️ La Commission européenne ne veut pas d’une IA qui vire les travailleurs",
-   "lien": "https://next.ink/brief-article/la-commission-europeenne-ne-veut-pas-dune-ia-qui-vire-les-travailleurs/",
-   "date": "2026-12-10T15:48:00+00:00",
-   "resume": "Personne ne devrait être viré par une IA. C’est du moins une des propositions du règlement sur les emplois de qualité (Quality Jobs Act), actuellement élaboré au sein de la Commission européenne. Une communication…",
-   "source": "next",
-   "sujet": false
-  },
-  {
-   "titre": "Cloudflare annonce le retrait de son résolveur DNS 1.1.1.1 de Belgique",
-   "lien": "https://next.ink/273515/cloudflare-annonce-le-retrait-de-son-resolveur-dns-1-1-1-1-de-belgique/",
-   "date": "2026-12-10T15:30:48+00:00",
-   "resume": "Cloudflare cessera de proposer aux internautes belges son résolveur DNS public (1.1.1.1) à compter du 2 janvier 2027. L’entreprise dit n’avoir pas d’autre choix que d’interrompre le service en Belgique, en raison d’une…",
-   "source": "next",
    "sujet": false
   },
   {
@@ -659,14 +715,6 @@
    "sujet": false
   },
   {
-   "titre": "Un étudiant remet le GPS des vieilles voitures à la page",
-   "lien": "https://korben.info/novatlas-gps-volvo-carte-2026.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-12-10T08:30:36+00:00",
-   "resume": "NovAtlas, c'est une carte 2026 tirée d'OpenStreetMap et de la Base Adresse Nationale pour le GPS à DVD des Volvo de 2001 à 2009. Les mesures de son auteur, faites contre le disque Volvo de 2005, sont bonnes sur les…",
-   "source": "korben",
-   "sujet": false
-  },
-  {
    "titre": "Word, Excel et PowerPoint vont enregistrer vos nouveaux fichiers dans le cloud dès leur création",
    "lien": "https://www.it-connect.fr/office-enregistrement-automatique-cloud-nouveaux-fichiers/",
    "date": "2026-12-10T08:25:46+00:00",
@@ -679,30 +727,6 @@
    "lien": "https://www.it-connect.fr/nestle-cyberattaque-emperador-the-cabal/",
    "date": "2026-12-10T07:58:00+00:00",
    "resume": "Nestlé enquête sur une possible cyberattaque revendiquée par Emperador et The CABAL, qui affirment détenir près d'un million de comptes Entra ID.",
-   "source": "itconnect",
-   "sujet": false
-  },
-  {
-   "titre": "Signature électronique : ce que change le rachat de Signaturit par Namirial",
-   "lien": "https://www.it-connect.fr/signature-electronique-ce-que-change-le-rachat-de-signaturit-par-namirial/",
-   "date": "2026-12-10T07:49:55+00:00",
-   "resume": "Namirial et Signaturit ne forment plus qu'une marque : ce qui change, ou non, pour les contrats signés, les API et le choix d'une signature électronique.",
-   "source": "itconnect",
-   "sujet": false
-  },
-  {
-   "titre": "WSM - Le macOS caché qui fait tourner Xcode sur votre PC Windows",
-   "lien": "https://korben.info/windows-subsystem-for-macos.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-12-10T07:37:56+00:00",
-   "resume": "WSM fait tourner la version Intel de macOS 26 Tahoe dans une machine virtuelle cachée sous Windows et ouvre les applis Mac prises en charge, Xcode et le simulateur iOS compris, dans leurs propres fenêtres. Les applis…",
-   "source": "korben",
-   "sujet": false
-  },
-  {
-   "titre": "Linux : cette faille de glibc vieille de 26 ans pourrait permettre une élévation de privilèges (CVE-2026-136270)",
-   "lien": "https://www.it-connect.fr/faille-glibc-cve-2026-136270-output-charset/",
-   "date": "2026-12-10T06:00:37+00:00",
-   "resume": "Une faille vieille de 26 ans dans glibc (CVE-2026-136270) pourrait permettre une élévation de privilèges sur Linux via les programmes setuid. Voici l'essentiel.",
    "source": "itconnect",
    "sujet": false
   },
@@ -755,22 +779,6 @@
    "sujet": false
   },
   {
-   "titre": "Godfather Tech, la fraude bancaire sur Android",
-   "lien": "https://www.zataz.com/godfather-tech-la-fraude-bancaire-sur-android/",
-   "date": "2026-12-08T07:43:39+00:00",
-   "resume": "Godfather Tech, un kit Android qui imite 182 banques et 38 services crypto ou de paiement... et piégé par l'auteur !",
-   "source": "zataz",
-   "sujet": false
-  },
-  {
-   "titre": "Des domaines suspects imitent des sites éducatifs",
-   "lien": "https://www.zataz.com/des-domaines-suspects-imitent-des-sites-educatifs/",
-   "date": "2026-12-08T07:13:33+00:00",
-   "resume": "ZATAZ repère des domaines proches de sites éducatifs. Quels risques de phishing et comment vérifier un courriel ?",
-   "source": "zataz",
-   "sujet": false
-  },
-  {
    "titre": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
    "lien": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
    "date": "2026-12-07T23:05:46+00:00",
@@ -785,14 +793,6 @@
    "resume": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and…",
    "source": "nvidia",
    "sujet": true
-  },
-  {
-   "titre": "Football : une nouvelle fausse billetterie imite la FFF",
-   "lien": "https://www.zataz.com/football-une-nouvelle-fausse-billetterie-imite-la-fff/",
-   "date": "2026-12-07T13:27:23+00:00",
-   "resume": "Une fausse billetterie FFF propose des places pour les futurs matchs des équipes de France.",
-   "source": "zataz",
-   "sujet": false
   },
   {
    "titre": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
