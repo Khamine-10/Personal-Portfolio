@@ -1,5 +1,5 @@
 {
- "miseAJour": "2026-12-13T04:34:23+00:00",
+ "miseAJour": "2026-12-13T21:48:16+00:00",
  "sources": [
   {
    "id": "nvidia",
@@ -82,6 +82,22 @@
   }
  ],
  "articles": [
+  {
+   "titre": "Votre routeur MediaTek est-il une passoire Wi-Fi ?",
+   "lien": "https://korben.info/mediatek-mt-wifi-faille-wpa3.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-12-13T09:31:04+00:00",
+   "resume": "Un chercheur a ouvert une session WPA3 sans le mot de passe sur un routeur GL.iNet, à cause du pilote Wi-Fi fermé de MediaTek. Les firmwares qu'il a examinés ne corrigent pas cette faille : voici comment estimer si vous…",
+   "source": "korben",
+   "sujet": false
+  },
+  {
+   "titre": "Nouvelle cyber attaque au Ministére des Finances, l’IA accélère les intrusions",
+   "lien": "https://www.zataz.com/nouvelle-cyber-attaque-au-finistere-des-finances-lia-accelere-les-intrusions/",
+   "date": "2026-12-13T07:32:24+00:00",
+   "resume": "Bercy suspend ses services informatiques après une cyberattaque. Microsoft confirme l’usage d’ARTEX contre NemesIIS.",
+   "source": "zataz",
+   "sujet": false
+  },
   {
    "titre": "☕️ Cyberattaque à la direction générale du Trésor",
    "lien": "https://next.ink/brief-article/cyberattaque-a-la-direction-generale-du-tresor/",
@@ -707,14 +723,6 @@
    "sujet": false
   },
   {
-   "titre": "Trojan Simulator - Pour revivre les heures de gloire de SubSeven, BackOrifice et NetBus",
-   "lien": "https://korben.info/trojan-simulator-subseven-netbus-navigateur.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-12-10T09:51:50+00:00",
-   "resume": "Trojan Simulator reconstitue SubSeven 2.2 et NetBus 1.70 sur un bureau Windows XP simulé dans le navigateur : on fabrique le serveur, on le lance côté victime, puis on s'y connecte côté pirate, sans que les vrais…",
-   "source": "korben",
-   "sujet": false
-  },
-  {
    "titre": "HashiCorp suspend HCP Terraform après une intrusion, quatre jours après le piratage de sa CI",
    "lien": "https://www.it-connect.fr/hcp-terraform-suspendu-intrusion-hashicorp/",
    "date": "2026-12-10T08:54:00+00:00",
@@ -769,14 +777,6 @@
    "resume": "Après une cyberattaque, LG Energy Solution a arrêté ses usines de batteries et reprend sa production après contrôle.",
    "source": "zataz",
    "sujet": false
-  },
-  {
-   "titre": "Des failles dans des pilotes NVIDIA secondent des pirates",
-   "lien": "https://www.zataz.com/des-failles-dans-des-pilotes-nvidia-secondent-des-pirates/",
-   "date": "2026-12-08T08:14:16+00:00",
-   "resume": "NHN Cloud confirme une intrusion liée à des pilotes NVIDIA. L’hébergeur enquête sur les données exposées.",
-   "source": "zataz",
-   "sujet": true
   },
   {
    "titre": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
