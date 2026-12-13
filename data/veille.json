@@ -1,5 +1,5 @@
 {
- "miseAJour": "2026-12-12T09:40:50+00:00",
+ "miseAJour": "2026-12-13T04:34:23+00:00",
  "sources": [
   {
    "id": "nvidia",
@@ -82,6 +82,54 @@
   }
  ],
  "articles": [
+  {
+   "titre": "☕️ Cyberattaque à la direction générale du Trésor",
+   "lien": "https://next.ink/brief-article/cyberattaque-a-la-direction-generale-du-tresor/",
+   "date": "2026-12-12T18:04:59+00:00",
+   "resume": "La direction générale du Trésor est victime d’une cyberattaque. Un acteur malveillant a exploité une faille critique dans la nuit du 9 au 10 décembre ; cette vulnérabilité, liée à un logiciel Microsoft servant à accéder…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "Faille Ledger - Certains comptes Taproot doivent déménager",
+   "lien": "https://korben.info/ledger-faille-signature-applis-crypto.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-12-12T17:39:22+00:00",
+   "resume": "Un biais dans les signatures de Ledger peut exposer des clés privées. Compte Taproot ayant envoyé avec l'appli Bitcoin avant la 2.6.0 : mise à jour puis transfert, ou transfert immédiat vers bc1q sur Nano S.",
+   "source": "korben",
+   "sujet": false
+  },
+  {
+   "titre": "Reticulating Splines - Rejouer à SimCity 2000 sans le jeu",
+   "lien": "https://korben.info/reticulating-splines-simcity-2000.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-12-12T17:13:57+00:00",
+   "resume": "Ce remake gratuit de SimCity 2000, tiré d'OpenSC2K, livre ses propres graphismes et sons. Votre vieille copie du jeu devient facultative.",
+   "source": "korben",
+   "sujet": false
+  },
+  {
+   "titre": "Flock : en attendant l’iapocalypse",
+   "lien": "https://next.ink/273832/flock-en-attendant-liapocalypse/",
+   "date": "2026-12-12T12:37:00+00:00",
+   "resume": "Ah on l’attend avec fébrilité de partout cette iapocalypse, depuis le temps qu’on en parle, même James Cameron commence à trépigner de la patte. En tout cas, on s’y prépare, un peu comme les fêtes de Noël. La France est…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "Agence de communication piratée, journalistes ciblés",
+   "lien": "https://www.zataz.com/agence-de-communication-piratee-journalistes-cibles/",
+   "date": "2026-12-12T09:50:51+00:00",
+   "resume": "Le 8 décembre 2026, une agence de communication française piratée a servi de relais à un hameçonnage ciblant des journalistes.",
+   "source": "zataz",
+   "sujet": false
+  },
+  {
+   "titre": "Neuromancer - Le roman culte des hackers enfin adapté en série",
+   "lien": "https://korben.info/neuromancer-serie-apple-tv.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-12-12T09:30:24+00:00",
+   "resume": "Nouveau teaser pour Neuromancer, l'adaptation en série du roman culte de William Gibson : dix épisodes sur Apple TV à partir du 22 janvier 2027.",
+   "source": "korben",
+   "sujet": false
+  },
   {
    "titre": "Olo - Le bureau BeOS revient sous Linux, en Rust",
    "lien": "https://korben.info/olo-bureau-linux-beos-rust.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
@@ -451,28 +499,12 @@
    "sujet": false
   },
   {
-   "titre": "Six pays ont exposé les données de millions de passeports et visas",
-   "lien": "https://next.ink/273532/six-pays-ont-expose-les-donnees-de-millions-de-passeports-et-visa/",
-   "date": "2026-12-11T07:42:00+00:00",
-   "resume": "Selon le chercheur indépendant Eaton Zveare, les systèmes de gestion des passeports, visas ou d’immigration de six pays présentaient jusqu’à récemment des failles laissant accès aux données sensibles de millions de…",
-   "source": "next",
-   "sujet": false
-  },
-  {
    "titre": "Earth 64 - Votre quartier en niveau Mario 64, gore compris",
    "lien": "https://korben.info/earth-64-lieux-reels-mario-64.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
    "date": "2026-12-11T07:39:53+00:00",
    "resume": "Earth 64 transforme un coin de carte en niveau Super Mario 64 jouable. Mais depuis le 9 décembre, armes, passants tuables et un temple sur l'île d'Epstein s'invitent.",
    "source": "korben",
    "sujet": false
-  },
-  {
-   "titre": "NVIDIA reconnaît des failles dans ses contrôles et ramène le salaire de Jensen Huang à 1 $",
-   "lien": "https://next.ink/273648/nvidia-reconnait-des-failles-dans-ses-controles-et-ramene-le-salaire-de-jensen-huang-a-1/",
-   "date": "2026-12-11T07:18:20+00:00",
-   "resume": "Après deux premières auditions catastrophiques la semaine dernière, Jensen Huang était de retour à Washington pour un nouveau témoignage à huis clos. Le patron de NVIDIA reconnaît avoir manqué de prudence dans la…",
-   "source": "next",
-   "sujet": true
   },
   {
    "titre": "IIS : Microsoft corrige en urgence une faille zero-day identifiée dans la foulée de NemesIIS",
@@ -683,30 +715,6 @@
    "sujet": false
   },
   {
-   "titre": "Jouez à Call of Duty: Black Ops II en 60 fps sur Mac Silicon",
-   "lien": "https://korben.info/bo2-mac-black-ops-2-apple-silicon.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-12-10T09:34:07+00:00",
-   "resume": "bo2-mac traduit à l'avance les trois exécutables Windows de Black Ops II en code ARM64, avec un rendu Metal, et la campagne, Zombies et le multi contre des bots tournent le plus souvent entre 50 et 60 images par seconde…",
-   "source": "korben",
-   "sujet": false
-  },
-  {
-   "titre": "Claude Explore - Réservez vite votre pseudo !",
-   "lien": "https://korben.info/claude-profils-publics-explore-artefacts.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-12-10T09:18:37+00:00",
-   "resume": "Claude ouvre Explore, une vitrine d'artefacts dont on fait sa propre version sans coder, et des profils publics claude.ai/u/pseudo pour exposer jusqu'à 100 de ses créations. D'après Anthropic, c'est réservé à la formule…",
-   "source": "korben",
-   "sujet": false
-  },
-  {
-   "titre": "ibou - Le moteur de recherche français est enfin ouvert !",
-   "lien": "https://korben.info/ibou-moteur-recherche-ouvert-test.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-12-10T09:09:20+00:00",
-   "resume": "Le moteur de recherche français ibou est ouvert à tous depuis le 7 décembre. Je l'ai essayé : synthèse IA sourcée qu'on peut couper, filtres par date, mais surtout francophone et sans images pour l'instant.",
-   "source": "korben",
-   "sujet": false
-  },
-  {
    "titre": "HashiCorp suspend HCP Terraform après une intrusion, quatre jours après le piratage de sa CI",
    "lien": "https://www.it-connect.fr/hcp-terraform-suspendu-intrusion-hashicorp/",
    "date": "2026-12-10T08:54:00+00:00",
@@ -769,14 +777,6 @@
    "resume": "NHN Cloud confirme une intrusion liée à des pilotes NVIDIA. L’hébergeur enquête sur les données exposées.",
    "source": "zataz",
    "sujet": true
-  },
-  {
-   "titre": "Quand l’IA s’attaque aux retraités",
-   "lien": "https://www.zataz.com/quand-lia-sattaque-aux-retraites/",
-   "date": "2026-12-08T08:05:53+00:00",
-   "resume": "Une association de retraités suspend des services en ligne pour renforcer sa sécurité face à l’IA et alerte ses adhérents sur les fraudes.",
-   "source": "zataz",
-   "sujet": false
   },
   {
    "titre": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
