@@ -1,5 +1,5 @@
 {
- "miseAJour": "2026-12-13T21:48:16+00:00",
+ "miseAJour": "2026-12-14T14:19:28+00:00",
  "sources": [
   {
    "id": "nvidia",
@@ -82,6 +82,326 @@
   }
  ],
  "articles": [
+  {
+   "titre": "Cyberattaques : l’IA utilisée pour cibler près de 80 agences gouvernementales américaines",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-l-ia-utilisee-pour-cibler-pres-de-80-agences-gouvernementales-americaines",
+   "date": "2026-12-14T14:04:29+00:00",
+   "resume": "La NASA, le département américain de l’Énergie et l’Office des brevets figurent parmi les victimes d’une nouvelle vague de cyberattaques assistées par IA.",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "Main Square d’Arras, gare aux arnaques",
+   "lien": "https://www.zataz.com/main-square-darras-gare-aux-arnaques/",
+   "date": "2026-12-14T14:01:04+00:00",
+   "resume": "Main Square d’Arras, gare aux arnaques. ZATAZ vous décortique la conversation entre un escroc et une maman qui souhaite des billets.",
+   "source": "zataz",
+   "sujet": false
+  },
+  {
+   "titre": "EVE Online : une fuite de données pourrait démasquer les espions du jeu",
+   "lien": "https://next.ink/273977/eve-online-une-fuite-de-donnees-pourrait-demasquer-les-espions-du-jeu/",
+   "date": "2026-12-14T13:52:57+00:00",
+   "resume": "Une fuite de données a exposé les adresses e-mail et les noms des personnages de la plupart des comptes d’EVE Online. De quoi alimenter des tentatives de hameçonnage, ce qui est déjà embêtant… mais aussi démasquer les…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "Réseaux sociaux avant 15 ans : le projet français relancé",
+   "lien": "https://www.zataz.com/reseaux-sociaux-avant-15-ans-le-projet-francais-relance/",
+   "date": "2026-12-14T13:18:49+00:00",
+   "resume": "Bruxelles laisse la France poursuivre son projet de restriction des réseaux sociaux avant 15 ans.",
+   "source": "zataz",
+   "sujet": false
+  },
+  {
+   "titre": "OpenAI sort GPT-6.3 Astra pour essayer de relancer sa croissance",
+   "lien": "https://next.ink/273890/openai-sort-gpt-6-3-astra-pour-essayer-de-relancer-sa-croissance/",
+   "date": "2026-12-14T13:12:14+00:00",
+   "resume": "OpenAI a publié vendredi GPT-6.3 Astra, dernière mouture de son modèle haut de gamme, avec des capacités multimodales considérablement améliorées et une tarification inchangée par rapport à la version précédente.…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "Visa investit 500 M€ en Europe",
+   "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/visa-investit-500-m-en-europe",
+   "date": "2026-12-14T12:56:45+00:00",
+   "resume": "Le spécialiste américain des paiements électroniques va consacrer 500 M€ supplémentaires au développement de ses infrastructures européennes au cours des dix prochaines années. Parmi les projets annoncés figure un…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "Arc lâche Mac et Windows le 22 décembre - Ce qu'il faut sauver",
+   "lien": "https://korben.info/arc-fin-22-decembre.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-12-14T12:49:44+00:00",
+   "resume": "Arc pour macOS et Windows cesse de fonctionner le 22 décembre, et les demandes de copie des données de compte se ferment le 15. Dia récupère l'essentiel, mais ne tourne ni sur Mac Intel ni sous Windows 10.",
+   "source": "korben",
+   "sujet": false
+  },
+  {
+   "titre": "☕️ La fondation Wikimedia explique avoir triplé sa facture hardware",
+   "lien": "https://next.ink/brief-article/la-fondation-wikimedia-explique-avoir-triple-sa-facture-hardware/",
+   "date": "2026-12-14T12:37:00+00:00",
+   "resume": "Après les difficultés d’achats de matériel chez les universitaires, le budget de la fondation Wikimedia est un nouveau témoignage du surcoût que fait subir l’IA à d’autres domaines. Ainsi, en ce mois de décembre, la…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "En 2027, l'autonomie de l'IA mettra les entreprises à l'épreuve",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/en-2027-l-autonomie-de-l-ia-mettra-les-entreprises-a-l-epreuve",
+   "date": "2026-12-14T12:30:00+00:00",
+   "resume": "Dans ses prévisions TechnoVision pour 2027, Capgemini identifie cinq tendances technologiques dominées par l'essor de l'IA agentique. La multiplication des agents autonomes devrait notamment contraindre les entreprises…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "OpenAI crée une filiale en Chine pour préparer la fabrication de ses futurs appareils IA",
+   "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/openai-cree-une-filiale-en-chine-pour-preparer-la-fabrication-de-ses-futurs-appareils-ia",
+   "date": "2026-12-14T11:51:28+00:00",
+   "resume": "OpenAI vient d'implanter sa première filiale en Chine continentale, à Shanghai. Derrière cette opération, l'entreprise américaine cherche à structurer ses approvisionnements en composants électroniques, alors qu'elle…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "Des jeux vidéo pour ralentir les cyberattaques par agent IA",
+   "lien": "https://www.zataz.com/agent-ia-jeu-video/",
+   "date": "2026-12-14T11:14:17+00:00",
+   "resume": "Cyberattaque : un agent IA consacre 104 de ses 120 minutes à un jeu vidéo. Au fond du donjon l’attendait une fausse clé admin.",
+   "source": "zataz",
+   "sujet": false
+  },
+  {
+   "titre": "☕️ Discord Phoenix : la version native en Rust est en test chez les abonnés Nitro",
+   "lien": "https://next.ink/brief-article/discord-phoenix-la-version-native-en-rust-est-en-test-chez-les-abonnes-nitro/",
+   "date": "2026-12-14T11:08:06+00:00",
+   "resume": "Discord déploie depuis quelques jours une toute nouvelle version de son application pour Windows, macOS, Linux, Android et iOS. La nouveauté principale ? Elle est native. Malheureusement, elle n’est pour l’instant…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "L'Otan teste de nouvelles solutions d'IA avec Oracle et Palantir",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/l-otan-teste-de-nouvelles-solutions-d-ia-avec-oracle-et-palantir",
+   "date": "2026-12-14T11:01:17+00:00",
+   "resume": "Oracle, Palantir et l'accélérateur d'innovation de défense de l'Otan (DIANA) ont collaboré pour permettre à des entreprises spécialisées dans les technologies de défense de tester leurs solutions d'intelligence…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "L’armée de l’Air teste une IA embarquée à bord d’un Mirage 2000D",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/l-armee-de-l-air-teste-une-ia-embarquee-a-bord-d-un-mirage-2000d",
+   "date": "2026-12-14T10:33:20+00:00",
+   "resume": "L’armée de l’Air et de l’Espace a réalisé un premier vol expérimental d’un Mirage 2000D équipé d’un logiciel d’IA développé par Thales. L’expérimentation porte sur l’aide à la décision en vol, avec pour objectif de…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "La facture matérielle de Wikipédia triple sous la pression de l'IA",
+   "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/la-facture-materielle-de-wikipedia-triple-sous-la-pression-de-l-ia",
+   "date": "2026-12-14T10:31:26+00:00",
+   "resume": "Confrontée à la flambée des prix des composants informatiques, la Wikimedia Foundation voit son budget annuel d'achats matériels passer de 4 ou 5 millions de dollars à 13 millions. L'organisation, qui exploite environ 2…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "Inria veut réduire la dépendance technologique de l'Europe grâce à la R&D industrielle",
+   "lien": "https://www.lemondeinformatique.fr/it-direction/inria-veut-reduire-la-dependance-technologique-de-l-europe-grace-a-la-r-d-industrielle",
+   "date": "2026-12-14T10:30:00+00:00",
+   "resume": "À l'occasion du sommet Adopt AI à Paris, Shahin Hodjati, directeur des opérations au sein de la direction générale déléguée à l'innovation d'Inria, détaille la stratégie d’Inria pour rapprocher la recherche publique des…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "Panne Azure : une panne de 11 heures à cause d’un simple agent logiciel",
+   "lien": "https://www.it-connect.fr/panne-azure-storage-13-decembre-2026/",
+   "date": "2026-12-14T10:23:45+00:00",
+   "resume": "Le 13 décembre 2026, une panne d'Azure Storage liée à l'agent RDAgent a perturbé VM, bases SQL et Key Vault pendant plus de 11 heures. Voici ce que l'on sait.",
+   "source": "itconnect",
+   "sujet": false
+  },
+  {
+   "titre": "Portable Markdown - Un remplaçant au format PDF qui auto-vérifie son contenu",
+   "lien": "https://korben.info/portable-markdown-pmd.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-12-14T10:16:37+00:00",
+   "resume": "Portable Markdown range texte, polices et pagination dans un seul fichier qu'on corrige au clavier. Essai sur une facture : les totaux faux sont bloqués, mais le œ coince avec la police par défaut et ça ne remplace pas…",
+   "source": "korben",
+   "sujet": false
+  },
+  {
+   "titre": "Google étend mondialement son agent Gemini aux entreprises",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/google-etend-mondialement-son-agent-gemini-aux-entreprises",
+   "date": "2026-12-14T10:15:27+00:00",
+   "resume": "Intégré à Workspace et connecté aux principales applications métiers, il doit automatiser des processus complexes. Le groupe introduit également des agents spécialisés, baptisés minis, et prévoit d'intégrer des modèles…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "Sept mois après l’incident, GitHub confirme que des données clients ont été exfiltrées",
+   "lien": "https://next.ink/273864/sept-mois-apres-lincident-github-confirme-que-des-donnees-clients-ont-ete-exfiltrees/",
+   "date": "2026-12-14T10:05:00+00:00",
+   "resume": "Il aura fallu du temps, mais GitHub a finalement publié le post-mortem de l’incident de mai. L’entreprise confirme que des données clients ont bien été exfiltrées et explique ce temps d’attente par l’ampleur de…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "macOS tourne maintenant sur Raspberry Pi 5... d'après son auteur",
+   "lien": "https://korben.info/macos-raspberry-pi-5-malum.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-12-14T09:50:37+00:00",
+   "resume": "Project Malum affirme faire démarrer macOS 27.2.1 sur un Raspberry Pi 5. Les preuves publiées sont celles de l'auteur, aucun guide d'installation n'est encore publié et la licence d'Apple réserve macOS aux Mac.",
+   "source": "korben",
+   "sujet": false
+  },
+  {
+   "titre": "Le Royaume-Uni accuse la Russie d’avoir cyberattaqué son secteur énergétique",
+   "lien": "https://next.ink/273866/le-royaume-uni-accuse-la-russie-davoir-cyberattaque-son-secteur-energetique/",
+   "date": "2026-12-14T09:32:47+00:00",
+   "resume": "Alors que le G20 va réunir les dirigeants de ses membres à Miami, le Premier ministre britannique, Andy Burnham, a révélé que son pays avait été victime d’une cyberattaque russe contre son secteur énergétique. En route…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "Piratage de l’OM et du RN : le pirate était déjà en prison !",
+   "lien": "https://www.zataz.com/piratage-de-lom-et-du-rn-le-pirate-etait-deja-en-prison/",
+   "date": "2026-12-14T09:27:11+00:00",
+   "resume": "Affaire 84city : un suspect interpellé, un agent IA au cœur de l’enquête et des ventes de données revendiquées.",
+   "source": "zataz",
+   "sujet": false
+  },
+  {
+   "titre": "AI Hulud - Le ver qui attend votre prochain git pull",
+   "lien": "https://korben.info/ai-hulud-ver-agents-ia-depots.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-12-14T09:19:44+00:00",
+   "resume": "AI Hulud glisse des fichiers d'agents dans des dépôts déjà utilisés. Essai sur Claude Code : un hook arrivé après coup part sans question.",
+   "source": "korben",
+   "sujet": false
+  },
+  {
+   "titre": "WSL 3.1 : Azure Linux 4, redémarrage des conteneurs, sécurité… Découvrez les nouveautés !",
+   "lien": "https://www.it-connect.fr/wsl-3-1-azure-linux-4-nouveautes/",
+   "date": "2026-12-14T08:51:50+00:00",
+   "resume": "WSL 3.1 arrive en préversion : Azure Linux 4 rejoint le catalogue, les conteneurs wslc s'enrichissent et le service est durci. Voici l'essentiel à savoir.",
+   "source": "itconnect",
+   "sujet": false
+  },
+  {
+   "titre": "France / Algérie : un pirate revendique des vols de données",
+   "lien": "https://www.zataz.com/algerie-un-pirate-revendique-des-vols-de-donnees/",
+   "date": "2026-12-14T08:47:54+00:00",
+   "resume": "Un pirate revendique des vols de données d’entreprises, notamment en Algérie. ZATAZ analyse la piste des accès NumiditCloud.",
+   "source": "zataz",
+   "sujet": false
+  },
+  {
+   "titre": "IA en entreprise : pourquoi le socle de données précède le modèle",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/ia-en-entreprise-pourquoi-le-socle-de-donnees-precede-le-modele",
+   "date": "2026-12-14T08:45:00+00:00",
+   "resume": "Le 10 décembre 2026, Palantir et Thinking Machines Lab ont annoncé un partenariat permettant aux entreprises clientes de spécialiser des modèles d’intelligence artificielle à partir de leurs données opérationnelles.…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "OpenAI accuse un retard de 42 % sur ses objectifs de ventes aux entreprises",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/openai-accuse-un-retard-de-42-sur-ses-objectifs-de-ventes-aux-entreprises",
+   "date": "2026-12-14T08:30:00+00:00",
+   "resume": "OpenAI peine à tenir ses objectifs commerciaux, particulièrement sur le marché des entreprises. Selon des données financières internes révélées par le Wall Street Journal, ses revenus professionnels progressent moins…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "Panne mondiale chez Meta : WhatsApp Business et les outils publicitaires touchés",
+   "lien": "https://www.lemondeinformatique.fr/applications-developpement/panne-mondiale-chez-meta-whatsapp-business-et-les-outils-publicitaires-touches",
+   "date": "2026-12-14T08:26:25+00:00",
+   "resume": "Instagram, Facebook, WhatsApp et Messenger ont subi des perturbations dans la nuit du 13 au 14 décembre 2026, affectant des utilisateurs dans plusieurs pays, dont la France. La panne a également touché les services…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "EY France mobilise 600 experts dans un pôle Défense et Sécurité",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ey-france-mobilise-600-experts-dans-un-pole-defense-et-securite",
+   "date": "2026-12-14T08:15:01+00:00",
+   "resume": "EY France regroupe ses compétences en cybersécurité, cloud, intelligence artificielle et conseil stratégique au sein d'un pôle Défense et Sécurité. Dirigée par Dorothée Belle et implantée au Campus Cyber, cette…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "INESIA : des agents IA permettent des attaques pour des prix modiques",
+   "lien": "https://next.ink/273814/inesia-des-agents-ia-permettent-des-attaques-pour-des-prix-modiques/",
+   "date": "2026-12-14T08:11:00+00:00",
+   "resume": "Le nouvel Institut national pour l’évaluation et la sécurité de l’intelligence artificielle (INESIA) a publié pour la première fois des rapports sur ses recherches. Ils mettent en avant les capacités offensives des…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "Home Assistant : l’accès à distance coupé suite à des failles critiques dans orjson, patchez !",
+   "lien": "https://www.it-connect.fr/home-assistant-faille-orjson-mise-a-jour-2026-12-2/",
+   "date": "2026-12-14T08:05:03+00:00",
+   "resume": "Home Assistant 2026.12.2 corrige des failles critiques dans orjson, et Nabu Casa coupe l'accès à distance des versions plus anciennes. Patchez maintenant.",
+   "source": "itconnect",
+   "sujet": false
+  },
+  {
+   "titre": "Godefroy de Bentzmann (Devoteam) : « On n’est plus à améliorer les processus, on bouleverse les modèles »",
+   "lien": "https://www.lemondeinformatique.fr/it-direction/godefroy-de-bentzmann-devoteam-on-n-est-plus-a-ameliorer-les-processus-on-bouleverse-les-modeles",
+   "date": "2026-12-14T08:00:00+00:00",
+   "resume": "Devoteam ambitionne de constituer un effectif de 300 Forward Deployed Engineers (FDE), dont 200 spécialisés sur AWS, pour accompagner les entreprises dans l’industrialisation de l’IA. Dans un entretien accordé au Monde…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "Les SSD vont-ils enfin coûter moins cher ?",
+   "lien": "https://next.ink/273840/les-ssd-vont-ils-enfin-couter-moins-cher/",
+   "date": "2026-12-14T07:41:00+00:00",
+   "resume": "En plissant les yeux et avec un peu d’imagination, on pourrait presque voir un rayon de soleil percer dans la purée de pois du marché de la mémoire. Du côté de la RAM, l’éclaircie n’est pas pour tout de suite, mais on…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "Bill Gates réitère son soutien à OpenAI et Anthropic pour encadrer la puissance de l’IA",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/bill-gates-reitere-son-soutien-a-openai-et-anthropic-pour-encadrer-la-puissance-de-l-ia",
+   "date": "2026-12-14T07:35:00+00:00",
+   "resume": "Le cofondateur de Microsoft renouvelle son soutien aux propositions des dirigeants d’OpenAI et d’Anthropic visant à encadrer le développement des modèles d’intelligence artificielle les plus avancés. Ralentissement de…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "☕️ Une panne de la couche de stockage Azure a entraîné celle de nombreux services",
+   "lien": "https://next.ink/brief-article/une-panne-de-la-couche-de-stockage-azure-a-entraine-celle-de-nombreux-services/",
+   "date": "2026-12-14T07:18:22+00:00",
+   "resume": "De nombreux services liés à l’infrastructure Microsoft Azure ont connu des dysfonctionnements dimanche 13 décembre dans la soirée, avec pour certains des répercussions sensibles jusqu’à tard dans la nuit de dimanche à…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "☕️ Le Brésil taxe les géants du numérique",
+   "lien": "https://next.ink/brief-article/le-bresil-taxe-les-geants-du-numerique/",
+   "date": "2026-12-14T07:03:59+00:00",
+   "resume": "Au tour du Brésil d’instaurer une taxe sur le numérique. Le Congrès du pays a voté en faveur d’une nouvelle taxation des géants de la tech. Elle prélèvera 5 % des recettes réalisées au Brésil par les entreprises dont le…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "Korben Remote Desktop - Mon bureau à distance passe sur iPhone",
+   "lien": "https://korben.info/korben-remote-desktop-nouveautes.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-12-14T06:47:05+00:00",
+   "resume": "Présentée en octobre, mon app de prise de contrôle à distance est arrivée gratuitement sur iPhone et iPad le 29 novembre, et sa version Mac encaisse mieux les coupures, la veille et les plantages. À condition de mettre…",
+   "source": "korben",
+   "sujet": false
+  },
+  {
+   "titre": "Bulletin d'actualité CERTFR-2026-ACT-052 (14 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-052/",
+   "date": "2026-12-14T00:00:00+00:00",
+   "resume": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le…",
+   "source": "certfr",
+   "sujet": false
+  },
+  {
+   "titre": "Multiples vulnérabilités dans Xen (14 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1737/",
+   "date": "2026-12-14T00:00:00+00:00",
+   "resume": "De multiples vulnérabilités ont été découvertes dans Xen. Elles permettent à un attaquant de provoquer un déni de service à distance.",
+   "source": "certfr",
+   "sujet": false
+  },
   {
    "titre": "Votre routeur MediaTek est-il une passoire Wi-Fi ?",
    "lien": "https://korben.info/mediatek-mt-wifi-faille-wpa3.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
@@ -227,75 +547,11 @@
    "sujet": false
   },
   {
-   "titre": "☕️ Apple lance un programme de crédit pour l’iPhone : un impayé peut bloquer des apps",
-   "lien": "https://next.ink/brief-article/apple-lance-un-programme-de-credit-pour-liphone-un-impaye-peut-bloquer-des-apps/",
-   "date": "2026-12-11T15:00:00+00:00",
-   "resume": "L’iPhone est trop cher ? Apple propose plusieurs solutions pour étaler le paiement d’un smartphone, ce qui fait (en apparence) moins mal au portefeuille. Mais gare : les mauvais payeurs risquent de se retrouver avec des…",
-   "source": "next",
-   "sujet": false
-  },
-  {
-   "titre": "NIS 2 et DORA : un accord parlementaire débloque la transposition française",
-   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nis-2-et-dora-un-accord-parlementaire-debloque-la-transposition-francaise",
-   "date": "2026-12-11T14:58:19+00:00",
-   "resume": "Après plusieurs mois d'impasse, députés et sénateurs sont parvenus à un compromis sur le projet de loi relatif à la résilience des infrastructures critiques et à la cybersécurité. Plus de 15 000 organisations sont…",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
-   "titre": "Fuites à la DGFiP : six mois pour répondre à la CNIL",
-   "lien": "https://www.zataz.com/fuites-a-la-dgfip-six-mois-pour-repondre-a-la-cnil/",
-   "date": "2026-12-11T14:46:32+00:00",
-   "resume": "Fuites à la DGFiP : la CNIL impose six mois de mise en conformité. Décryptage des manquements et des priorités.",
-   "source": "zataz",
-   "sujet": false
-  },
-  {
-   "titre": "Deux systèmes du Cyber Command américain ont été infiltrés par des pirates étrangers",
-   "lien": "https://next.ink/273751/deux-systemes-du-cyber-command-americain-ont-ete-infiltres-par-des-pirates-etrangers/",
-   "date": "2026-12-11T14:39:00+00:00",
-   "resume": "Deux réseaux du Cyber Command des États-Unis ont été piratés récemment par « un adversaire étranger », sans qu’on sache les conséquences réelles. Dans la nouvelle ère cyber instaurée par l’arrivée des outils d’IA…",
-   "source": "next",
-   "sujet": false
-  },
-  {
    "titre": "h2oodwink : une faille critique dans HTTP/2 permet de prendre le contrôle des serveurs Apache",
    "lien": "https://www.it-connect.fr/h2oodwink-faille-apache-cve-2026-137827/",
    "date": "2026-12-11T14:27:05+00:00",
    "resume": "h2oodwink (CVE-2026-137827) : une faille critique dans le module HTTP/2 d'Apache permet d'exécuter du code à distance. Voici comment vous protéger.",
    "source": "itconnect",
-   "sujet": false
-  },
-  {
-   "titre": "Risques de l'IA : Dario Amodei critique les dirigeants de Meta et Nvidia",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/risques-de-l-ia-dario-amodei-critique-les-dirigeants-de-meta-et-nvidia",
-   "date": "2026-12-11T14:13:18+00:00",
-   "resume": "Anthropic revoit son évaluation des risques liés à l'automatisation de la recherche en intelligence artificielle. Alors que ses modèles participent de plus en plus à la conception de leurs successeurs, son CEO, Dario…",
-   "source": "lmi",
-   "sujet": true
-  },
-  {
-   "titre": "Microsoft publie un correctif d'urgence pour une faille exploitée dans IIS",
-   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-publie-un-correctif-d-urgence-pour-une-faille-exploitee-dans-iis",
-   "date": "2026-12-11T13:52:02+00:00",
-   "resume": "Microsoft a diffusé une mise à jour de sécurité hors cycle pour corriger une vulnérabilité critique dans Internet Information Services (IIS). Déjà exploitée, elle permet de contourner certaines restrictions d'accès aux…",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
-   "titre": "☕️ Le vol de données du FBI par ShinyHunters concernerait 100 000 personnes",
-   "lien": "https://next.ink/brief-article/le-vol-de-donnees-du-fbi-par-shinyhunters-concernerait-100-000-personnes/",
-   "date": "2026-12-11T13:24:54+00:00",
-   "resume": "En septembre, le groupe de pirates ShinyHunters avait revendiqué le vol de données de plusieurs milliers d’employés du FBI qu’il n’avait finalement pas publiées après pourtant avoir posé un ultimatum. Selon les…",
-   "source": "next",
-   "sujet": false
-  },
-  {
-   "titre": "Vshell, des serveurs pirates exposent leurs cibles",
-   "lien": "https://www.zataz.com/vshell-des-serveurs-pirates-exposent-leurs-cibles/",
-   "date": "2026-12-11T12:50:36+00:00",
-   "resume": "Des consoles Vshell révèlent des cibles en Afrique, en Asie et en Amérique latine.",
-   "source": "zataz",
    "sujet": false
   },
   {
@@ -315,54 +571,6 @@
    "sujet": false
   },
   {
-   "titre": "☕️ Cybersécurité : le projet de loi Résilience passe l’étape de la commission mixte paritaire",
-   "lien": "https://next.ink/brief-article/cybersecurite-le-projet-de-loi-resilience-passe-letape-de-la-commission-mixte-paritaire/",
-   "date": "2026-12-11T11:21:00+00:00",
-   "resume": "Après son passage à l’Assemblée en novembre et la suppression du fameux article 16bis, le projet de loi Résilience – qui transpose les directives européennes NIS2, DORA et REC liées à la cybersécurité – devait encore…",
-   "source": "next",
-   "sujet": false
-  },
-  {
-   "titre": "Cato Networks adapte son architecture de sécurité à l'essor des agents IA",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/cato-networks-adapte-son-architecture-de-securite-a-l-essor-des-agents-ia",
-   "date": "2026-12-11T11:12:38+00:00",
-   "resume": "Avec la multiplication des agents IA, les entreprises doivent faire face à de nouvelles menaces automatisées tout en sécurisant leurs propres agents. Pour Shlomo Kramer, CEO de Cato Networks, cette évolution impose de…",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
-   "titre": "☕️ Une bibliothèque Python vulnérable pousse Home Assistant à publier un correctif urgent",
-   "lien": "https://next.ink/brief-article/une-bibliotheque-python-vulnerable-pousse-home-assistant-a-publier-un-correctif-urgent/",
-   "date": "2026-12-11T10:59:58+00:00",
-   "resume": "L’alerte n’est pas fréquente : les utilisateurs de Home Assistant ont reçu cette nuit une notification invitant à l’installation urgente d’une mise à jour (2026.12.2), en raison de failles de sécurité détectées au…",
-   "source": "next",
-   "sujet": false
-  },
-  {
-   "titre": "Cloudflare suspend son DNS 1.1.1.1 en Belgique sur fond de blocage judiciaire",
-   "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/cloudflare-suspend-son-dns-1-1-1-1-en-belgique-sur-fond-de-blocage-judiciaire",
-   "date": "2026-12-11T10:48:57+00:00",
-   "resume": "Cloudflare cessera de fournir son résolveur DNS public 1.1.1.1 en Belgique à partir du 2 janvier 2027. Le fournisseur américain refuse d'appliquer une décision judiciaire lui imposant de bloquer des sites de diffusion…",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
-   "titre": "Samsung investit 14,5 Md$ dans le refroidissement des data centers",
-   "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/samsung-investit-14-5-md-dans-le-refroidissement-des-data-centers",
-   "date": "2026-12-11T10:34:22+00:00",
-   "resume": "Face à l'explosion des besoins en puissance de calcul liés à l'intelligence artificielle, Samsung accélère sa diversification dans les infrastructures numériques. Le groupe sud-coréen va acquérir l'américain Modexus…",
-   "source": "lmi",
-   "sujet": true
-  },
-  {
-   "titre": "Télémétrie industrielle : Flare révèle des milliers d'équipements exposés sur Internet",
-   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/telemetrie-industrielle-flare-revele-des-milliers-d-equipements-exposes-sur-internet",
-   "date": "2026-12-11T10:14:15+00:00",
-   "resume": "Une étude de Flare met en évidence les risques liés à l'exposition sur Internet de milliers de dispositifs de télémétrie utilisés dans la surveillance des crues, la gestion de l'eau et le positionnement de précision.…",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
    "titre": "Zorin OS 18.2 : Wine 11, polices compatibles Office, noyau Linux 7… Découvrez les nouveautés !",
    "lien": "https://www.it-connect.fr/zorin-os-18-2-nouveautes/",
    "date": "2026-12-11T10:06:00+00:00",
@@ -379,59 +587,11 @@
    "sujet": false
   },
   {
-   "titre": "Microsoft corrige en urgence une nouvelle faille critique dans IIS déjà exploitée",
-   "lien": "https://next.ink/273741/microsoft-corrige-en-urgence-une-nouvelle-faille-critique-dans-iis-deja-exploitee/",
-   "date": "2026-12-11T09:52:00+00:00",
-   "resume": "Le dernier Patch Tuesday n’aura pas suffi : le 10 décembre, Microsoft a publié un correctif en urgence pour colmater une nouvelle faille critique dans IIS, alors que les mises à jour du 8 décembre en ont corrigé déjà…",
-   "source": "next",
-   "sujet": false
-  },
-  {
-   "titre": "Google met fin au développement actif de TensorFlow après onze ans",
-   "lien": "https://www.lemondeinformatique.fr/applications-developpement/google-met-fin-au-developpement-actif-de-tensorflow-apres-onze-ans",
-   "date": "2026-12-11T09:46:22+00:00",
-   "resume": "Google réduit ses investissements dans TensorFlow à la maintenance et aux mises à jour de sécurité. Avec la version 2.22 de son framework open source, le groupe privilégie désormais Keras 3, JAX et TorchTPU pour les…",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
-   "titre": "Mattel : il n’y aura pas de Barbie IA sous le sapin",
-   "lien": "https://next.ink/273537/mattel-il-ny-aura-pas-de-barbie-ia-sous-le-sapin/",
-   "date": "2026-12-11T09:26:32+00:00",
-   "resume": "Il n’y aura aucun jouet Mattel propulsé à l’IA sous les sapins à Noël. Le géant du secteur a indiqué qu’aucun produit de ce type n’était en développement, malgré un accord avec OpenAI il y a 18 mois pour concevoir ce…",
-   "source": "next",
-   "sujet": false
-  },
-  {
    "titre": "Tuta Drive passe en bêta publique : le stockage en ligne chiffré et post-quantique de Tuta",
    "lien": "https://www.it-connect.fr/tuta-drive-beta-publique-stockage-chiffre-post-quantique/",
    "date": "2026-12-11T09:19:22+00:00",
    "resume": "Tuta Drive, le stockage chiffré de bout en bout de Tuta, passe en bêta publique avec un protocole conçu pour protéger les données des ordinateurs quantiques.",
    "source": "itconnect",
-   "sujet": false
-  },
-  {
-   "titre": "IA médicale : les brevets progressent de 22 % par an, la France se distingue",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/ia-medicale-les-brevets-progressent-de-22-par-an-la-france-se-distingue",
-   "date": "2026-12-11T09:06:22+00:00",
-   "resume": "Selon une étude de l'Office européen des brevets, les inventions associant intelligence artificielle et médecine ont connu une croissance annuelle moyenne de 22 % entre 2015 et 2024. Si les États-Unis dominent…",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
-   "titre": "Databricks décline Genie pour les métiers de la banque et de l’assurance",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/databricks-decline-genie-pour-les-metiers-de-la-banque-et-de-l-assurance",
-   "date": "2026-12-11T09:01:08+00:00",
-   "resume": "Avec Genie for Financial Services, Databricks entend faciliter l'exploitation des données dans les banques et les assurances grâce à cinq agents IA spécialisés dans les principaux métiers de la finance.",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
-   "titre": "On a démonté le thermostat connecté Ikea Liljebagge… et les choses ont dérapé",
-   "lien": "https://next.ink/273650/on-a-demonte-le-thermostat-connecte-ikea-liljebagge-et-les-choses-ont-derape/",
-   "date": "2026-12-11T08:54:00+00:00",
-   "resume": "Tout part d’un simple commentaire sur un « hack » pour passer les ampoules connectées Ikea de Thread à Zigbee. Forcément, on a testé sur le thermostat. Comme il résistait, nous l’avons démonté (avec des photos) et nous…",
-   "source": "next",
    "sujet": false
   },
   {
@@ -451,75 +611,11 @@
    "sujet": false
   },
   {
-   "titre": "Feu vert politique à l’euro numérique",
-   "lien": "https://next.ink/273643/feu-vert-politique-a-leuro-numerique/",
-   "date": "2026-12-11T08:26:00+00:00",
-   "resume": "L’euro numérique a franchi un obstacle majeur : le Conseil de l’UE et le Parlement européen sont parvenus à un accord politique sur la création de la devise. En revanche, son lancement à proprement parler pourrait ne…",
-   "source": "next",
-   "sujet": false
-  },
-  {
-   "titre": "IA, budgets, cybersécurité : Tech.Rocks décrypte les défis des CTO pour 2027",
-   "lien": "https://www.lemondeinformatique.fr/it-direction/ia-budgets-cybersecurite-tech-rocks-decrypte-les-defis-des-cto-pour-2027",
-   "date": "2026-12-11T08:20:58+00:00",
-   "resume": "Rachetée par Sfeir, la communauté Tech.Rocks prépare son expansion européenne à l'horizon 2028. Dans un entretien accordé au Monde Informatique, sa directrice générale, Noémie Coget, revient sur les préoccupations de…",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
-   "titre": "Tesla : sa conduite assistée divise les Européens avant un vote décisif",
-   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/tesla-sa-conduite-assistee-divise-les-europeens-avant-un-vote-decisif",
-   "date": "2026-12-11T08:12:30+00:00",
-   "resume": "Alors que l'Union européenne pourrait autoriser le déploiement du logiciel Tesla Assisted Driving le 15 décembre, seuls 52 % des Européens interrogés dans six pays soutiennent son arrivée. Une enquête du cabinet Caliber…",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
-   "titre": "Sankaigo Downhill - La montagne qui vous gagne sans quitter votre canapé",
-   "lien": "https://korben.info/sankaigo-downhill-ski-navigateur.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-12-11T08:11:12+00:00",
-   "resume": "Sankaigo Downhill fait dévaler 17 vraies pistes dans le navigateur, tracé OpenStreetMap et relief relevé à l'appui. Gratuit, sans compte, avec un mode reconnaissance.",
-   "source": "korben",
-   "sujet": false
-  },
-  {
-   "titre": "Faute de financement, Nscale suspend un mégaprojet de datacenter IA pour Anthropic",
-   "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/faute-de-financement-nscale-suspend-un-megaprojet-de-datacenter-ia-pour-anthropic",
-   "date": "2026-12-11T08:02:05+00:00",
-   "resume": "Le fournisseur britannique de cloud IA Nscale suspend progressivement les travaux de son campus de datacenters en Virginie-Occidentale, faute d'avoir bouclé son financement. Évalué à plus de 69 milliards de dollars…",
-   "source": "lmi",
-   "sujet": true
-  },
-  {
-   "titre": "☕️ La distribution Linux spécialisée dans les jeux vidéo, GLF OS, déploie sa version Rising",
-   "lien": "https://next.ink/brief-article/la-distribution-linux-specialisee-dans-les-jeux-video-glf-os-deploie-sa-version-rising/",
-   "date": "2026-12-11T08:02:00+00:00",
-   "resume": "GLF OS est une distribution Linux française qui a fait du jeu vidéo sa spécialité, à la manière d’autres systèmes comme Bazzite et CachyOS. Elle est basée sur NixOS et veut simplifier autant que possible l’installation…",
-   "source": "next",
-   "sujet": false
-  },
-  {
-   "titre": "HC - Vos vieilles piles HyperCard à nouveau fonctionnelles",
-   "lien": "https://korben.info/hc-hypercard-mac.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-12-11T08:00:00+00:00",
-   "resume": "HC, une app Mac gratuite sous licence MIT, rouvre les piles HyperCard de 1987 à 1998, et une bonne partie repartent sans retoucher leurs scripts HyperTalk. Les XCMD doivent avoir été refaits et les sons des ressources…",
-   "source": "korben",
-   "sujet": false
-  },
-  {
    "titre": "Piratage du FBI par ShinyHunters : au moins 100 000 personnes touchées, à cause d’un correctif oublié",
    "lien": "https://www.it-connect.fr/piratage-fbi-shinyhunters-100000-victimes/",
    "date": "2026-12-11T07:52:47+00:00",
    "resume": "Le piratage du FBI par ShinyHunters a exposé les données d'au moins 100 000 personnes, dont des dossiers de la Maison-Blanche. En cause, un correctif oublié.",
    "source": "itconnect",
-   "sujet": false
-  },
-  {
-   "titre": "Earth 64 - Votre quartier en niveau Mario 64, gore compris",
-   "lien": "https://korben.info/earth-64-lieux-reels-mario-64.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-12-11T07:39:53+00:00",
-   "resume": "Earth 64 transforme un coin de carte en niveau Super Mario 64 jouable. Mais depuis le 9 décembre, armes, passants tuables et un temple sur l'île d'Epstein s'invitent.",
-   "source": "korben",
    "sujet": false
   },
   {
@@ -635,22 +731,6 @@
    "sujet": false
   },
   {
-   "titre": "Vulnérabilité dans Stormshield Network Security (11 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1729/",
-   "date": "2026-12-11T00:00:00+00:00",
-   "resume": "Une vulnérabilité a été découverte dans Stormshield Network Security. Elle permet à un attaquant de provoquer une injection de code indirecte à distance (XSS).",
-   "source": "certfr",
-   "sujet": false
-  },
-  {
-   "titre": "Multiples vulnérabilités dans les produits Citrix (11 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1724/",
-   "date": "2026-12-11T00:00:00+00:00",
-   "resume": "De multiples vulnérabilités ont été découvertes dans les produits Citrix. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un…",
-   "source": "certfr",
-   "sujet": false
-  },
-  {
    "titre": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
    "lien": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
    "date": "2026-12-10T17:00:35+00:00",
@@ -675,38 +755,6 @@
    "sujet": false
   },
   {
-   "titre": "Cyberattaques contre le fisc : la CNIL dénonce les faiblesses de Bercy",
-   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-contre-le-fisc-la-cnil-denonce-les-faiblesses-de-bercy",
-   "date": "2026-12-10T15:18:32+00:00",
-   "resume": "L’autorité de protection des données met en demeure le ministère de l’Action et des Comptes publics après deux cyberattaques ayant exposé les informations de plus d'un million de personnes.",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
-   "titre": "Datacenters IA : le MIT mesure une pollution 19 fois supérieure aux niveaux attendus",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/datacenters-ia-le-mit-mesure-une-pollution-19-fois-superieure-aux-niveaux-attendus",
-   "date": "2026-12-10T14:41:46+00:00",
-   "resume": "À partir d'observations satellitaires, des chercheurs du MIT ont estimé les émissions d'oxydes d'azote de la centrale à gaz alimentant Colossus 2, le datacenter IA de SpaceXAI. Les rejets atteignent en moyenne 870 kg…",
-   "source": "lmi",
-   "sujet": true
-  },
-  {
-   "titre": "Korben News Tab - Ne ratez plus jamais un seul de mes articles",
-   "lien": "https://korben.info/extension-firefox-actualites-korben-nouvel-onglet.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-12-10T13:28:19+00:00",
-   "resume": "Korben News Tab remplace le nouvel onglet de Chrome et Firefox par mes derniers articles. La version 1.5 parle 8 langues, soigne la lisibilité et ne piste rien.",
-   "source": "korben",
-   "sujet": false
-  },
-  {
-   "titre": "Le foot pirate prive les Belges du DNS 1.1.1.1",
-   "lien": "https://korben.info/cloudflare-1111-belgique.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-12-10T13:02:54+00:00",
-   "resume": "Le 2 janvier, Cloudflare coupe 1.1.1.1 en Belgique plutôt que de filtrer le foot pirate pour DAZN. Voici comment savoir si vous êtes touché et quoi faire avant.",
-   "source": "korben",
-   "sujet": false
-  },
-  {
    "titre": "Lumo Code : Proton dégaine son agent IA open source face à Claude Code et Codex",
    "lien": "https://www.it-connect.fr/proton-lumo-code-agent-ia-open-source/",
    "date": "2026-12-10T12:40:43+00:00",
@@ -723,60 +771,12 @@
    "sujet": false
   },
   {
-   "titre": "HashiCorp suspend HCP Terraform après une intrusion, quatre jours après le piratage de sa CI",
-   "lien": "https://www.it-connect.fr/hcp-terraform-suspendu-intrusion-hashicorp/",
-   "date": "2026-12-10T08:54:00+00:00",
-   "resume": "HashiCorp a suspendu HCP Terraform (ex-Terraform Cloud) le 9 décembre 2026 après une intrusion, sur fond de vol de secrets dans sa CI. Voici ce que l'on sait.",
-   "source": "itconnect",
-   "sujet": false
-  },
-  {
-   "titre": "Word, Excel et PowerPoint vont enregistrer vos nouveaux fichiers dans le cloud dès leur création",
-   "lien": "https://www.it-connect.fr/office-enregistrement-automatique-cloud-nouveaux-fichiers/",
-   "date": "2026-12-10T08:25:46+00:00",
-   "resume": "Word, Excel et PowerPoint pour Windows vont créer vos nouveaux fichiers dans le cloud, et l'enregistrement automatique sera activé dès la première seconde.",
-   "source": "itconnect",
-   "sujet": false
-  },
-  {
-   "titre": "Cyberattaque Nestlé : deux groupes de pirates revendiquent le vol de son annuaire Entra ID",
-   "lien": "https://www.it-connect.fr/nestle-cyberattaque-emperador-the-cabal/",
-   "date": "2026-12-10T07:58:00+00:00",
-   "resume": "Nestlé enquête sur une possible cyberattaque revendiquée par Emperador et The CABAL, qui affirment détenir près d'un million de comptes Entra ID.",
-   "source": "itconnect",
-   "sujet": false
-  },
-  {
    "titre": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
    "lien": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
    "date": "2026-12-08T16:12:03+00:00",
    "resume": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps…",
    "source": "nvidia",
    "sujet": true
-  },
-  {
-   "titre": "Des identifiants Azure API Management dérobés",
-   "lien": "https://www.zataz.com/des-identifiants-azure-api-management-derobes/",
-   "date": "2026-12-08T09:15:09+00:00",
-   "resume": "Une faille exploitée dans Azure API Management a exposé des identifiants.",
-   "source": "zataz",
-   "sujet": false
-  },
-  {
-   "titre": "NRG Energy divulgue un vol de données clients",
-   "lien": "https://www.zataz.com/nrg-energy-divulgue-un-vol-de-donnees-clients/",
-   "date": "2026-12-08T09:00:10+00:00",
-   "resume": "NRG Energy signale un vol de données de clients et de prospects. Ses centrales électriques restent opérationnelles.",
-   "source": "zataz",
-   "sujet": false
-  },
-  {
-   "titre": "LG Energy Solution relance ses usines après une attaque",
-   "lien": "https://www.zataz.com/lg-energy-solution-relance-ses-usines-apres-une-attaque/",
-   "date": "2026-12-08T08:37:35+00:00",
-   "resume": "Après une cyberattaque, LG Energy Solution a arrêté ses usines de batteries et reprend sa production après contrôle.",
-   "source": "zataz",
-   "sujet": false
   },
   {
    "titre": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
