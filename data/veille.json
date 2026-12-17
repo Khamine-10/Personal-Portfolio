@@ -1,5 +1,5 @@
 {
- "miseAJour": "2026-12-17T05:59:31+00:00",
+ "miseAJour": "2026-12-17T13:17:15+00:00",
  "sources": [
   {
    "id": "nvidia",
@@ -83,6 +83,262 @@
  ],
  "articles": [
   {
+   "titre": "Pénurie de mémoire : 50 millions de smartphones pourraient intégrer des puces recyclées en 2027",
+   "lien": "https://www.lemondeinformatique.fr/it-direction/penurie-de-memoire-50-millions-de-smartphones-pourraient-integrer-des-puces-recyclees-en-2027",
+   "date": "2026-12-17T13:00:00+00:00",
+   "resume": "La flambée des prix des composants mémoire pousse certains fabricants de smartphones à réutiliser des puces récupérées sur d'anciens appareils. Selon Counterpoint Research, plus de 50 millions de terminaux pourraient…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "TikTok écope d'une amende de 1,91 Md€ pour sa conception jugée addictive",
+   "lien": "https://www.lemondeinformatique.fr/applications-developpement/tiktok-ecope-de-1-91-md-d-amende-pour-sa-conception-jugee-addictive",
+   "date": "2026-12-17T12:57:55+00:00",
+   "resume": "Bruxelles reproche au réseau social de ne pas avoir suffisamment évalué ni réduit les risques liés à plusieurs mécanismes de conception favorisant l’utilisation compulsive, notamment chez les mineurs.",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "AstroNav Nano - Le cerveau de fusée qui tient sur le bout du doigt",
+   "lien": "https://korben.info/astronav-nano.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-12-17T12:49:15+00:00",
+   "resume": "Plus petit qu'une pièce de 2 euros, l'AstroNav Nano enregistre le vol des petites fusées de modélisme et tient le parachute en laisse. Depuis la France, en avoir un reste compliqué.",
+   "source": "korben",
+   "sujet": false
+  },
+  {
+   "titre": "Batterie de nouveaux LLM chez Google, dont Gemini Titanium pour la cybersécurité",
+   "lien": "https://next.ink/274414/batterie-de-nouveaux-llm-chez-google-dont-gemini-titanium-pour-la-cybersecurite/",
+   "date": "2026-12-17T12:47:00+00:00",
+   "resume": "Google vient de lancer plusieurs nouveaux modèles, tous spécialisés. L’annonce principale est Titanium, qui permet à l’entreprise de venir jouer sur le terrain des LLM spécialisés dans la cybersécurité, à la manière de…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "Une faille critique dans les pare-feux Cisco activement exploitée",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/une-faille-critique-dans-les-pare-feux-cisco-activement-exploitee",
+   "date": "2026-12-17T12:30:00+00:00",
+   "resume": "Cisco alerte sur l'exploitation active d'une vulnérabilité critique dans ses pare-feux Secure Firewall ASA et FTD. Notée 10 sur 10 sur l'échelle CVSS, cette faille permet à un attaquant distant non authentifié…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "Bruxelles inflige 1,9 milliard d’euros d’amende à TikTok, l’entreprise conteste",
+   "lien": "https://next.ink/274443/bruxelles-inflige-19-milliard-deuros-damende-a-tiktok-lentreprise-conteste/",
+   "date": "2026-12-17T12:16:16+00:00",
+   "resume": "La Commission européenne a annoncé jeudi avoir infligé une amende de 1,91 milliard d’euros pour infraction au règlement sur les services numériques (DSA). Bruxelles invoque la conception addictive du réseau social,…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "IA : quatre États américains veulent suspendre le développement des modèles jugés à haut risque",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ia-quatre-etats-americains-veulent-suspendre-le-developpement-des-modeles-juges-a-haut-risque",
+   "date": "2026-12-17T12:08:37+00:00",
+   "resume": "Le Kentucky, le Nouveau-Mexique, le New Hampshire et le Rhode Island ont engagé des poursuites contre neuf entreprises spécialisées dans l'IA, dont OpenAI, Google, Meta et Anthropic. Ils demandent à la justice de…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "Drupal - Si votre JSON:API n'est pas à jour, il faut patcher",
+   "lien": "https://korben.info/drupal-jsonapi-faille-exploitee.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-12-17T11:58:11+00:00",
+   "resume": "Sur les versions non corrigées, une faille de JSON:API déjà exploitée laisse un visiteur anonyme lire des données non publiques. Voici quoi faire selon votre branche Drupal.",
+   "source": "korben",
+   "sujet": false
+  },
+  {
+   "titre": "GPT-6.3 Astra devine votre code de téléphone sans voir l'écran",
+   "lien": "https://korben.info/gpt-6-3-astra-devine-votre-code-de-telephone-sans-voir-lecran.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-12-17T11:18:39+00:00",
+   "resume": "GPT-6.3 Astra d'OpenAI aurait deviné le code à quatre chiffres d'un téléphone dans quatre vidéos sur cinq, sans voir l'écran, selon le labo Intelligence. Le bon code était classé 1er, 3e, 4e et 8e, contre un seul succès…",
+   "source": "korben",
+   "sujet": false
+  },
+  {
+   "titre": "PHP prépare de nouveaux correctifs pour des failles critiques",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/php-prepare-de-nouveaux-correctifs-pour-des-failles-critiques",
+   "date": "2026-12-17T10:55:11+00:00",
+   "resume": "Après les alertes d'octobre et de novembre, l'équipe de sécurité de PHP s'apprête à publier de nouveaux correctifs ce jeudi 17 décembre. Cette troisième vague de mises à jour en moins de deux mois concerne toutes les…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "Replit rachète Cline pour renforcer son offre de développement logiciel avec l'IA",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/replit-rachete-cline-pour-renforcer-son-offre-de-developpement-logiciel-avec-l-ia",
+   "date": "2026-12-17T10:49:26+00:00",
+   "resume": "Replit a annoncé le rachat de Cline, éditeur d'un agent de programmation open source utilisé par les développeurs. L'opération doit renforcer ses capacités de déploiement en entreprise, notamment grâce aux technologies…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "STMicroelectronics veut devenir le maitre de la lumière dans les datacenters IA",
+   "lien": "https://next.ink/274324/stmicroelectronics-veut-devenir-le-maitre-de-la-lumiere-dans-les-datacenters-ia/",
+   "date": "2026-12-17T10:27:05+00:00",
+   "resume": "STMicroelectronics vient de procéder à plusieurs annonces, dont l’obtention d’une licence spécifique pour des lasers auprès d’Almae et un nouvel accord avec AWS pour fournir des équipements laser. La société…",
+   "source": "next",
+   "sujet": true
+  },
+  {
+   "titre": "SpaceX préparerait sa propre puce IA avec Broadcom",
+   "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/spacex-preparerait-sa-propre-puce-ia-avec-broadcom",
+   "date": "2026-12-17T10:08:02+00:00",
+   "resume": "Selon Reuters, une fabrication pourrait être envisagée à partir de 2028, avec TSMC comme fondeur. Mais le projet reste incertain et Elon Musk a publiquement contesté l’information.",
+   "source": "lmi",
+   "sujet": true
+  },
+  {
+   "titre": "Ce que l’IA vocale doit entendre en français",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/ce-que-l-ia-vocale-doit-entendre-en-francais",
+   "date": "2026-12-17T10:00:00+00:00",
+   "resume": "Le français arrive en tête pour le débit d’information dans une étude portant sur 17 langues. Qu’en conclure pour l’IA vocale ? En entreprise, tout dépend de ce que l’assistant conserve des nuances qu’un salarié exprime…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "Oracle élargit ses Cloud Universal Credits pour regrouper les achats de cloud et d’IA",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/oracle-elargit-ses-cloud-universal-credits-pour-regrouper-les-achats-de-cloud-et-d-ia",
+   "date": "2026-12-17T09:58:05+00:00",
+   "resume": "Oracle dévoile Cloud Universal Credits, un nouveau dispositif contractuel destiné à simplifier l’accès à ses services cloud, à ses bases de données et à ses applications intégrant de l’IA. Grâce à cette offre, l'éditeur…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "Muse Video 2 / Muse Image 2 : Meta étend ses capacités de génération et de retouche multimédia",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/avec-muse-video-2-et-muse-image-2-meta-etend-ses-capacites-de-generation-et-de-retouche-multimedia",
+   "date": "2026-12-17T09:45:00+00:00",
+   "resume": "Meta lance deux modèles d'IA dédiés à la génération et à la retouche d'images et de vidéos. Accessibles par API, ils permettent notamment de produire des séquences vidéo sonorisées de 30 secondes et d'automatiser…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "Microsoft prolonge le support d'Outlook classique jusqu'en 2035",
+   "lien": "https://www.lemondeinformatique.fr/applications-developpement/microsoft-prolonge-le-support-d-outlook-classique-jusqu-en-2035",
+   "date": "2026-12-17T09:30:00+00:00",
+   "resume": "Microsoft revoit le calendrier de migration vers le nouvel Outlook sous Windows. L'éditeur prolonge d'au moins six ans le support de la version classique de son client de messagerie et renonce au basculement automatique…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "La 2G est éteinte, pas les problèmes",
+   "lien": "https://next.ink/274313/la-2g-est-eteinte-pas-les-problemes/",
+   "date": "2026-12-17T09:17:29+00:00",
+   "resume": "2026 était l’année de l’extinction de la 2G en France. Lancée dans les années 90, cette technologie est restée en place pendant plus de 30 ans. Elle était donc aux premières loges de certains changements technologiques…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "Apple réduit la voilure sur son casque Vision Pro",
+   "lien": "https://www.lemondeinformatique.fr/it-direction/apple-reduit-la-voilure-sur-son-casque-vision-pro",
+   "date": "2026-12-17T09:15:00+00:00",
+   "resume": "Moins de trois ans après sa commercialisation, le Vision Pro se fait rare dans les boutiques américaines d'Apple. Face à une demande limitée, le constructeur aurait réduit ses investissements dans les prochaines…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "Databricks lève 4 Md$ et atteint une valorisation de 236 Md$",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/databricks-leve-4-md-et-atteint-une-valorisation-de-236-md",
+   "date": "2026-12-17T09:10:38+00:00",
+   "resume": "L'éditeur entend notamment accélérer le développement de Genie, son agent autonome pour les entreprises, et d'Unity Ontology, une couche contextuelle ouverte destinée à fournir aux agents IA une compréhension des…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "Google Cloud balise le passage en production des agents IA multimodaux",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/google-cloud-balise-le-passage-en-production-des-agents-ia-multimodaux",
+   "date": "2026-12-17T09:00:00+00:00",
+   "resume": "Google Cloud a publié une architecture de référence pour industrialiser le déploiement d'agents vocaux et vidéo en temps réel. Fondée sur Gemini 3.8 Live, celle-ci apporte des réponses aux problématiques de latence,…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "SkillSpector : auditer la sécurité des skills de vos agents IA avant de les installer",
+   "lien": "https://www.it-connect.fr/skillspector-auditer-securite-skills-agents-ia/",
+   "date": "2026-12-17T08:15:00+00:00",
+   "resume": "Un skill peut-il voler vos identifiants ou exécuter du code sur votre poste ? Testez SkillSpector, le scanner open source de NVIDIA pour agents IA.",
+   "source": "itconnect",
+   "sujet": true
+  },
+  {
+   "titre": "Oracle24Shell : cette faille vieille de 24 ans permet de prendre le contrôle d’un serveur Oracle Database",
+   "lien": "https://www.it-connect.fr/oracle24shell-cve-2026-127507-oracle-database/",
+   "date": "2026-12-17T08:10:28+00:00",
+   "resume": "Oracle24Shell (CVE-2026-127507) permet d'exécuter des commandes sur un serveur Oracle Database sans identifiant. Elle a 24 ans : voici comment s'en protéger.",
+   "source": "itconnect",
+   "sujet": false
+  },
+  {
+   "titre": "Les géants de l'IA se disputent le contrôle agentique du PC",
+   "lien": "https://www.lemondeinformatique.fr/applications-developpement/les-geants-de-l-ia-se-disputent-le-controle-agentique-du-pc",
+   "date": "2026-12-17T08:06:47+00:00",
+   "resume": "Avec l'arrivée de Muse sur Windows, l'ouverture gratuite des fonctions d'automatisation de Gemini sur Mac et le lancement de Skydive par OpenAI, la concurrence s'intensifie autour du contrôle agentique du poste de…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "Quatre États US veulent faire suspendre le développement des IA les plus dangereuses",
+   "lien": "https://next.ink/274307/quatre-etats-us-veulent-faire-suspendre-le-developpement-des-ia-les-plus-dangereuses/",
+   "date": "2026-12-17T07:57:00+00:00",
+   "resume": "Les géants de l’IA passent leur temps à alerter sur les dangers de leurs technologies. Quatre États américains ont décidé de les prendre au mot en demandant à la justice de suspendre le développement des modèles à haut…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "☕️ Anna’s Archive annonce sa fermeture",
+   "lien": "https://next.ink/brief-article/annas-archive-annonce-sa-fermeture/",
+   "date": "2026-12-17T07:38:43+00:00",
+   "resume": "La librairie clandestine Anna’s Archive annonce, sur son domaine en .gl, être dans l’incapacité de continuer le projet. « En raison de ce qui semble être une mesure coercitive, nous n’avons plus accès à nos serveurs »,…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "Le cyberdeck Polly Pocket",
+   "lien": "https://korben.info/cyberdeck-polly-pocket.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-12-17T07:33:25+00:00",
+   "resume": "Chaos Theory a glissé un Raspberry Pi 4, un clavier mécanique et une trackball dans un sac Polly Pocket. Fichiers et tutoriel sont gratuits, mais il faudra imprimante 3D, fer à souder et patience.",
+   "source": "korben",
+   "sujet": false
+  },
+  {
+   "titre": "Windows 11 - La connexion VPN arrive dans la recherche",
+   "lien": "https://korben.info/windows-11-vpn-recherche.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-12-17T07:25:28+00:00",
+   "resume": "Microsoft teste dans le canal Insider Experimental une action qui connecte un VPN depuis la recherche de Windows 11. Reste à savoir quels VPN elle reconnaîtra.",
+   "source": "korben",
+   "sujet": false
+  },
+  {
+   "titre": "En 2027, votre sécurité sur Internet ne doit plus être une option #sponso",
+   "lien": "https://korben.info/votre-securite-ne-doit-plus-etre-une-option.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-12-17T07:04:53+00:00",
+   "resume": "Les fuites de données ne s'arrêteront pas en 2027. Ménage numérique, double authentification, mises à jour et VPN : de quoi limiter la casse, avec les nouveautés Surfshark.",
+   "source": "korben",
+   "sujet": false
+  },
+  {
+   "titre": "Anna's Archive, coupé de ses serveurs, annonce sa probable fin",
+   "lien": "https://korben.info/annas-archive-fermeture.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-12-17T07:04:27+00:00",
+   "resume": "Coupée de ses serveurs, la bibliothèque fantôme annonce sa fin probable. Les dons ne seront pas remboursés, et une clé PGP doit authentifier toute annonce officielle.",
+   "source": "korben",
+   "sujet": false
+  },
+  {
+   "titre": "La recherche sans IA pour les élèves, c’est finalement possible chez Google",
+   "lien": "https://next.ink/274300/la-recherche-sans-ia-pour-les-eleves-cest-finalement-possible-chez-google/",
+   "date": "2026-12-17T06:34:32+00:00",
+   "resume": "Chez Google, la recherche et l’IA sont profondément intégrées… sauf quand elles ne le sont pas. Le géant du web a procédé à un rétropédalage spectaculaire en acceptant de laisser les écoles américaines utiliser son…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "Prélèvement apple.com/bill Cork - Qu'avez-vous payé ?",
+   "lien": "https://korben.info/apple-com-bill-cork-prelevement-inconnu-iphone.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-12-17T06:30:00+00:00",
+   "resume": "Prélèvement apple.com/bill ou Apple Cork sur votre relevé ? Comment identifier l'achat exact, résilier un abonnement ou demander un remboursement.",
+   "source": "korben",
+   "sujet": false
+  },
+  {
    "titre": "GPT-6.3 Astra a deviné des codes d’iPhone sans voir l’écran, en suivant les mouvements du pouce",
    "lien": "https://www.it-connect.fr/gpt-6-3-astra-code-iphone-video/",
    "date": "2026-12-17T05:58:15+00:00",
@@ -147,14 +403,6 @@
    "sujet": false
   },
   {
-   "titre": "Apple sécurise la mémoire de ses modems avec un accord de 8,5 Md$ avec Micron",
-   "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/apple-securise-la-memoire-de-ses-modems-avec-un-accord-de-8-5-md-avec-micron",
-   "date": "2026-12-16T16:19:02+00:00",
-   "resume": "Apple et Micron ont conclu un accord de 8,5 Md$ pour développer et produire aux États-Unis des puces mémoire LPDDR5X destinées aux futurs modems 5G du fabricant d'iPhone. La production doit débuter en 2028 dans l'usine…",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
    "titre": "Donkey Kong Bananza recompilé pour PC",
    "lien": "https://korben.info/donkey-kong-bananza-portage-pc.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
    "date": "2026-12-16T16:09:01+00:00",
@@ -179,14 +427,6 @@
    "sujet": false
   },
   {
-   "titre": "Adobe lance un agent IA pour adapter le commerce en ligne aux assistants d'achat",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/adobe-lance-un-agent-ia-pour-adapter-le-commerce-en-ligne-aux-assistants-d-achat",
-   "date": "2026-12-16T15:51:49+00:00",
-   "resume": "Adobe a dévoilé le 16 décembre 2026 Commerce Business Agent, un nouvel outil intégré à sa suite CX Enterprise. Il doit permettre aux marques d'identifier les agents d'achat personnels des consommateurs, de leur proposer…",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
    "titre": "GPT-6.3 Astra devine les codes des iPhone et reconstitue les documents déchiquetés",
    "lien": "https://next.ink/274261/gpt-6-3-astra-devine-les-codes-des-iphone-et-reconstitue-les-documents-dechiquetes/",
    "date": "2026-12-16T15:23:27+00:00",
@@ -203,14 +443,6 @@
    "sujet": false
   },
   {
-   "titre": "Oracle corrige une faille critique vieille de 24 ans dans Oracle Database",
-   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/oracle-corrige-une-faille-critique-vieille-de-24-ans-dans-oracle-database",
-   "date": "2026-12-16T15:18:47+00:00",
-   "resume": "Présente dans Oracle Database depuis une version de 2002, la vulnérabilité Oracle24Shell permet d'exécuter du code à distance sans authentification. Notée 9,8 sur 10 sur l'échelle CVSS, elle a été corrigée par l'éditeur…",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
    "titre": "Sysmon : Microsoft réécrit son outil de journalisation en Rust avec l’aide de l’IA",
    "lien": "https://www.it-connect.fr/sysmon-15-3-rust-sysinternals/",
    "date": "2026-12-16T15:17:26+00:00",
@@ -219,35 +451,11 @@
    "sujet": false
   },
   {
-   "titre": "IA en entreprise : 95 % des organisations l'adoptent, mais seules 10 % sont suffisamment protégées",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/ia-en-entreprise-95-des-organisations-l-adoptent-mais-seules-10-sont-suffisamment-protegees",
-   "date": "2026-12-16T15:02:56+00:00",
-   "resume": "Selon une étude d'Accenture, seules 10 % des organisations disposent de l'ensemble des mesures nécessaires pour sécuriser leurs usages de l'IA.",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
    "titre": "The G-Lab Keyz Elite - trois claviers mécaniques hot-swap de 80 à 110 euros",
    "lien": "https://korben.info/the-g-lab-keyz-elite-trois-claviers-mecaniques-hot-swap-de-80-a-110-euros.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
    "date": "2026-12-16T15:00:53+00:00",
    "resume": "The G-Lab propose trois claviers mécaniques hot-swap sans fil Keyz Elite : le 200 BW (65 %, 69 touches, 79,99 €), le 300 GRW (75 %, 83 touches, 89,99 €) et le 450 WB (96 %, 98 touches, écran LCD, 109,99 €). Tous ont des…",
    "source": "korben",
-   "sujet": false
-  },
-  {
-   "titre": "Google ouvre gratuitement l'automatisation de Mac par Gemini",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/google-ouvre-gratuitement-l-automatisation-de-mac-par-gemini",
-   "date": "2026-12-16T14:47:56+00:00",
-   "resume": "Google étend aux utilisateurs gratuits de Gemini sur Mac sa fonction Computer Use, capable d'effectuer des opérations directement dans les applications de bureau. Annoncée le 15 décembre, cette ouverture concerne quatre…",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
-   "titre": "IA au travail : l'Europe veut interdire les licenciements décidés par les algorithmes",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/ia-au-travail-l-europe-veut-interdire-les-licenciements-decides-par-les-algorithmes",
-   "date": "2026-12-16T14:34:30+00:00",
-   "resume": "Avec son projet de Quality Jobs Act, la Commission européenne entend encadrer plus strictement l’utilisation de l'IA dans le monde du travail. Au programme, interdiction des licenciements décidés par des algorithmes,…",
-   "source": "lmi",
    "sujet": false
   },
   {
@@ -275,14 +483,6 @@
    "sujet": false
   },
   {
-   "titre": "Salesforce capitalise sur ses acquisitions pour refondre Marketing Cloud",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/salesforce-capitalise-sur-ses-acquisitions-pour-refondre-marketing-cloud",
-   "date": "2026-12-16T13:34:04+00:00",
-   "resume": "Salesforce dévoile une nouvelle génération de Marketing Cloud associant les technologies de Palmata, Listen Labs, Qualified et Cimulate à des agents IA. L'éditeur de CRM entend aider les marques à maîtriser leur image…",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
    "titre": "Geardox - L'émulateur DOS qui reconnaît les jeux pour utiliser la bonne config",
    "lien": "https://korben.info/geardox-emulateur-dos.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
    "date": "2026-12-16T13:14:59+00:00",
@@ -291,67 +491,11 @@
    "sujet": false
   },
   {
-   "titre": "Thales lance une plateforme cloud en Allemagne",
-   "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/thales-lance-une-plateforme-cloud-en-allemagne",
-   "date": "2026-12-16T13:10:05+00:00",
-   "resume": "Le groupe français prend le contrôle opérationnel de trois datacenters dans la région de Berlin-Brandebourg pour proposer une infrastructure cloud souveraine destinée aux administrations et aux entreprises soumises à de…",
-   "source": "lmi",
-   "sujet": true
-  },
-  {
-   "titre": "GTA 6 - Jason joue à la PS2 mais vous pas encore",
-   "lien": "https://korben.info/gta-6-ps2-tele.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-12-16T12:49:17+00:00",
-   "resume": "Selon son auteur, un émulateur PS2 fait tourner Vice City Stories sur la console du jeu, sur une PS5 Pro jailbreakée. Le mod est annoncé, mais pas encore disponible.",
-   "source": "korben",
-   "sujet": false
-  },
-  {
-   "titre": "Windows 11 : les mises à jour de novembre provoquent des pics de consommation CPU et des ralentissements",
-   "lien": "https://www.lemondeinformatique.fr/applications-developpement/windows-11-les-mises-a-jour-de-novembre-provoquent-des-pics-de-consommation-cpu-et-des-ralentissements",
-   "date": "2026-12-16T12:32:56+00:00",
-   "resume": "Microsoft a signalé des problèmes de performances sur certains postes Windows 11 après le déploiement des mises à jour de sécurité de novembre 2026. Les machines dépourvues de TPM 2.0, ainsi que certaines configurations…",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
-   "titre": "Votre TV est-elle réglée pour réussir ses tests ?",
-   "lien": "https://korben.info/rtings-firmware-tv-triche.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-12-16T12:07:34+00:00",
-   "resume": "Rtings a trouvé son nom dans le firmware de TV LG, Samsung, TCL et Hisense. Ses contre-tests séparent le vrai correctif des réglages qui ne tiennent que dans les conditions du test.",
-   "source": "korben",
-   "sujet": false
-  },
-  {
-   "titre": "STMicroelectronics renforce ses liens avec AWS autour des composants optiques pour l'IA",
-   "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/stmicroelectronics-renforce-ses-liens-avec-aws-autour-des-composants-optiques-pour-l-ia",
-   "date": "2026-12-16T11:40:59+00:00",
-   "resume": "Le fabricant franco-italien de semi-conducteurs étend son partenariat avec Amazon Web Services (AWS) avec un nouvel accord pluriannuel de plusieurs milliards de dollars. Il portera sur la fourniture de composants laser…",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
    "titre": "NIS 2 : la loi Résilience est définitivement adoptée, voici ce qui attend plus de 15 000 organisations",
    "lien": "https://www.it-connect.fr/nis-2-loi-resilience-adoptee/",
    "date": "2026-12-16T11:12:00+00:00",
    "resume": "Le Parlement a définitivement adopté la loi Résilience, qui transpose NIS 2 avec plus de deux ans de retard. Qui est concerné et que faire ? Voici l'essentiel.",
    "source": "itconnect",
-   "sujet": false
-  },
-  {
-   "titre": "Ransomwares et VMware Tools - Verrouillez d'abord l'ESXi",
-   "lien": "https://korben.info/vmware-faille-ransomware-cisa.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-12-16T11:09:34+00:00",
-   "resume": "La CISA range une faille VMware Tools de 2023 parmi celles utilisées par des ransomwares. Elle exige déjà un compte d'administration de l'ESXi, donc c'est l'hyperviseur qu'il faut verrouiller en priorité.",
-   "source": "korben",
-   "sujet": false
-  },
-  {
-   "titre": "OpenAI appelle les États-Unis à créer une agence fédérale dédiée à la supervision du développement des modèles IA les plus puissants.",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/openai-appelle-les-etats-unis-a-creer-une-agence-federale-dediee-a-la-supervision-du-developpement-des-modeles-d-intelligence-artificielle-les-plus-puissants",
-   "date": "2026-12-16T10:48:59+00:00",
-   "resume": "Cet organisme pourrait imposer des audits de sécurité et suspendre les travaux des entreprises qui ne respecteraient pas les exigences fixées. Une proposition qui soulève aussi des questions de concurrence et de…",
-   "source": "lmi",
    "sujet": false
   },
   {
@@ -371,98 +515,10 @@
    "sujet": false
   },
   {
-   "titre": "J'ai testé le TP-Link Archer 8 Ultra - Le Wi-Fi 8 à 700 €",
-   "lien": "https://korben.info/test-tp-link-archer-8-ultra-bn800-routeur-wifi-8.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-12-16T10:04:57+00:00",
-   "resume": "J'ai branché le TP-Link Archer 8 Ultra (BN800), l'un des premiers routeurs Wi-Fi 8, vendu 700 €, derrière une fibre 8 Gbit/s. Débits 10G, latence en 6 GHz, sécurité, pièges de configuration et perles de traduction.",
-   "source": "korben",
-   "sujet": false
-  },
-  {
-   "titre": "Google fait évoluer la création musicale par IA avec son modèle Lyria 4",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/google-fait-evoluer-la-creation-musicale-par-ia-avec-son-modele-lyria-4",
-   "date": "2026-12-16T09:51:07+00:00",
-   "resume": "Google fait évoluer son modèle de génération musicale avec Lyria 4, une IA capable de construire une composition complète à partir d'une courte séquence audio. Au-delà de la création, le groupe mise sur des fonctions…",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
-   "titre": "NIS 2 : la France adopte enfin son projet de loi sur la cybersécurité",
-   "lien": "https://www.lemondeinformatique.fr/it-direction/nis-2-la-france-adopte-enfin-son-projet-de-loi-sur-la-cybersecurite",
-   "date": "2026-12-16T09:37:23+00:00",
-   "resume": "Avec plus de deux ans de retard sur le calendrier européen, le Parlement français a définitivement adopté le projet de loi transposant la directive NIS 2. Près de 15 000 organisations devraient être soumises à des…",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
-   "titre": "Firefox propose enfin son propre script d'install pour Linux",
-   "lien": "https://korben.info/firefox-script-installation-linux.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-12-16T09:28:56+00:00",
-   "resume": "Le script signé de Mozilla installe Firefox sur Linux en une commande. Sur Ubuntu 24.04, le paquet de transition qui pose le Snap l'a fait échouer pendant l'essai : voici la parade.",
-   "source": "korben",
-   "sujet": false
-  },
-  {
    "titre": "L’Europe sanctionne les responsables iraniens des attaques contre les frigos de supermarchés",
    "lien": "https://next.ink/274186/leurope-sanctionne-les-responsables-iraniens-des-attaques-contre-les-frigos-de-supermarches/",
    "date": "2026-12-16T09:28:00+00:00",
    "resume": "Le Conseil de l’Union européenne a prononcé lundi des sanctions officielles contre l’entité iranienne Shahid Kaveh et trois de ses membres, déclarés responsables des attaques menées en octobre dernier contre les…",
-   "source": "next",
-   "sujet": false
-  },
-  {
-   "titre": "Frustré, un chercheur publie les détails d’une faille iOS qu’Apple n’a pas corrigée",
-   "lien": "https://next.ink/274201/frustre-un-chercheur-publie-les-details-dune-faille-ios-quapple-na-pas-corrigee/",
-   "date": "2026-12-16T09:00:33+00:00",
-   "resume": "Un chercheur, agacé d’une trop longue attente suite à un signalement, a fini par publier les détails d’une faille de sécurité, ainsi que son code d’exploitation. Il critique le programme de récompenses d’Apple et son…",
-   "source": "next",
-   "sujet": false
-  },
-  {
-   "titre": "Zoom veut accélérer en Europe au-delà de la visioconférence",
-   "lien": "https://www.lemondeinformatique.fr/it-direction/zoom-veut-accelerer-en-europe-au-dela-de-la-visioconference",
-   "date": "2026-12-16T08:00:00+00:00",
-   "resume": "L'éditeur américain entend renforcer sa présence sur le marché européen en élargissant son offre à la téléphonie, aux centres de contacts et à l'IA. Alex Shumway-Jones, directeur de la région EMEA, détaille ses…",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
-   "titre": "☕️ Copilot va beaucoup mieux, selon Microsoft",
-   "lien": "https://next.ink/brief-article/copilot-va-beaucoup-mieux-selon-microsoft/",
-   "date": "2026-12-16T07:49:00+00:00",
-   "resume": "Copilot compte plus de 80 millions d’utilisateurs professionnels actifs par semaine (versions gratuite et payante confondues), a révélé Jacob Andreou, vice-président de Microsoft, durant une réunion interne révélée par…",
-   "source": "next",
-   "sujet": false
-  },
-  {
-   "titre": "Oracle engloutit 30,8 Md$ dans ses infrastructures IA en un trimestre",
-   "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/oracle-engloutit-30-8-md-dans-ses-infrastructures-ia-en-un-trimestre",
-   "date": "2026-12-16T07:45:00+00:00",
-   "resume": "Porté par une croissance de 146 % de ses revenus dans les infrastructures cloud, Oracle accélère ses investissements dans les datacenters dédiés à l'intelligence artificielle. Le groupe a consacré 30,8 Md$ à ses…",
-   "source": "lmi",
-   "sujet": true
-  },
-  {
-   "titre": "VirtualBox - Bientôt la fin ?",
-   "lien": "https://korben.info/virtualbox-oracle-fin.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-12-16T07:30:00+00:00",
-   "resume": "VirtualBox 7.2.24 n'annonce que des correctifs de sécurité, alors que son architecte serait parti et qu'un seul nom signe les commits du dépôt depuis la mi-octobre.",
-   "source": "korben",
-   "sujet": false
-  },
-  {
-   "titre": "Proton VPN dénonce une décision « kafkaïenne » de la justice espagnole",
-   "lien": "https://next.ink/274166/proton-vpn-denonce-une-decision-kafkaienne-de-la-justice-espagnole/",
-   "date": "2026-12-16T07:22:15+00:00",
-   "resume": "La justice espagnole ordonne à Proton VPN de bloquer sans attendre les adresses communiquées par LaLiga, tout en reconnaissant que les listes peuvent contenir des erreurs. Le fournisseur suisse dénonce une décision «…",
-   "source": "next",
-   "sujet": false
-  },
-  {
-   "titre": "☕️ Des mots de passe saisis sur Cdiscount ont pu être captés par un tiers",
-   "lien": "https://next.ink/brief-article/des-mots-de-passe-saisis-sur-cdiscount-ont-pu-etre-captes-par-un-tiers/",
-   "date": "2026-12-16T07:03:40+00:00",
-   "resume": "Cdiscount a alerté lundi 15 décembre certains de ses clients au sujet d’un acte de malveillance externe susceptible d’avoir exposé les données qu’ils ont renseignées en consultant son site. Les données en question…",
    "source": "next",
    "sujet": false
   },
@@ -515,46 +571,6 @@
    "sujet": false
   },
   {
-   "titre": "s&box devient gratuit et revient aux sources de Garry's Mod",
-   "lien": "https://korben.info/sbox-gratuit.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-12-15T22:09:41+00:00",
-   "resume": "Facepunch rend s&box gratuit sur Steam, sous Windows et Linux, et le recentre sur le mode Sandbox et le Workshop. L'export de jeux autonomes, lui, passe toujours par Valve.",
-   "source": "korben",
-   "sujet": false
-  },
-  {
-   "titre": "Tesla - La conduite autonome a son feu vert mais faudra encore attendre un peu",
-   "lien": "https://korben.info/tesla-conduite-assistee-ue.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-12-15T22:02:19+00:00",
-   "resume": "Les États de l'UE ont voté pour la conduite assistée de Tesla. Pas d'autonomie pour autant : le conducteur reste responsable, il faut une Tesla HW4 ou plus récente et attendre la publication de la décision.",
-   "source": "korben",
-   "sujet": false
-  },
-  {
-   "titre": "Les OS 27.3 d’Apple sont là, Siri AI veut faire la preuve de son utilité",
-   "lien": "https://next.ink/274146/les-os-27-3-dapple-sont-la-siri-ai-veut-faire-la-preuve-de-son-utilite/",
-   "date": "2026-12-15T16:46:00+00:00",
-   "resume": "Apple a publié ce 14 décembre les versions 27.3 finales de ses plateformes iOS, iPadOS, macOS, watchOS et tvOS. On y trouve des centaines de correctifs de sécurité, des nouveautés pour l’iPhone Duo et des améliorations…",
-   "source": "next",
-   "sujet": false
-  },
-  {
-   "titre": "☕️ [MàJ] Cybersécurité (NIS2) : le projet de loi Résilience définitivement adopté au Parlement",
-   "lien": "https://next.ink/brief-article/cybersecurite-le-projet-de-loi-resilience-passe-letape-de-la-commission-mixte-paritaire/",
-   "date": "2026-12-15T16:45:00+00:00",
-   "resume": "Mise à jour, 15 décembre, 17h45 : le projet de loi « Résilience des infrastructures critiques et renforcement de la cybersécurité » a finalement achevé son (long) parcours parlementaire. Le Sénat a en effet voté mardi…",
-   "source": "next",
-   "sujet": false
-  },
-  {
-   "titre": "Fujifilm et Ricoh mettent en garde contre les firmwares d’appareils photo bricolés à l’IA",
-   "lien": "https://next.ink/274141/fujifilm-et-ricoh-mettent-en-garde-contre-les-firmwares-dappareils-photo-bricoles-a-lia/",
-   "date": "2026-12-15T16:24:24+00:00",
-   "resume": "Les outils de vibe-coding ouvrent de nouvelles possibilités aux photographes bricoleurs pour faire sauter les limites de leurs appareils et ajouter de nouvelles fonctions. Mais gare, les constructeurs voient cette…",
-   "source": "next",
-   "sujet": false
-  },
-  {
    "titre": "Synology DP340 : comment sauvegarder Proxmox VE avec ActiveProtect ?",
    "lien": "https://www.it-connect.fr/synology-dp340-sauvegarde-proxmox-ve-activeprotect/",
    "date": "2026-12-15T16:00:00+00:00",
@@ -568,22 +584,6 @@
    "date": "2026-12-15T15:00:04+00:00",
    "resume": "Cybercriminalité 2026 : retour sur les piratages, fuites de données et sabotages qui ont marqué l’année.",
    "source": "zataz",
-   "sujet": false
-  },
-  {
-   "titre": "Hotd0g : cette faille zero-day permet à une app iPhone d’accéder aux données des autres applications",
-   "lien": "https://www.it-connect.fr/hotd0g-faille-zero-day-ios-iphone/",
-   "date": "2026-12-15T13:55:00+00:00",
-   "resume": "Hotd0g, une faille zero-day d'iOS publiée sur GitHub, permet à une app de lire et modifier les données des autres sur iPhone et iPad. Voici ce que l'on sait.",
-   "source": "itconnect",
-   "sujet": false
-  },
-  {
-   "titre": "Microsoft Teams : Rusty Teams, le client open source qui tourne même sous Linux",
-   "lien": "https://www.it-connect.fr/rusty-teams-client-teams-open-source-rust/",
-   "date": "2026-12-15T12:50:52+00:00",
-   "resume": "Rusty Teams est un client Microsoft Teams open source en Rust, pour Windows, Linux et macOS, qui se passe du consentement administrateur.",
-   "source": "itconnect",
    "sujet": false
   },
   {
@@ -684,7 +684,7 @@
   },
   {
    "titre": "Nouvelle cyber attaque au Ministére des Finances, l’IA accélère les intrusions",
-   "lien": "https://www.zataz.com/nouvelle-cyber-attaque-au-finistere-des-finances-lia-accelere-les-intrusions/",
+   "lien": "https://www.zataz.com/nouvelle-cyber-attaque-au-ministere-des-finances-lia-accelere-les-intrusions/",
    "date": "2026-12-13T07:32:24+00:00",
    "resume": "Bercy suspend ses services informatiques après une cyberattaque. Microsoft confirme l’usage d’ARTEX contre NemesIIS.",
    "source": "zataz",
