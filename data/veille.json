@@ -1,5 +1,5 @@
 {
- "miseAJour": "2026-12-16T21:09:04+00:00",
+ "miseAJour": "2026-12-17T05:59:31+00:00",
  "sources": [
   {
    "id": "nvidia",
@@ -82,6 +82,14 @@
   }
  ],
  "articles": [
+  {
+   "titre": "GPT-6.3 Astra a deviné des codes d’iPhone sans voir l’écran, en suivant les mouvements du pouce",
+   "lien": "https://www.it-connect.fr/gpt-6-3-astra-code-iphone-video/",
+   "date": "2026-12-17T05:58:15+00:00",
+   "resume": "D'après la startup Intelligence, GPT-6.3 Astra a deviné en dix essais le code d'un iPhone dans 4 vidéos sur 5, écran caché. Voici ce que l'on sait.",
+   "source": "itconnect",
+   "sujet": false
+  },
   {
    "titre": "☕️ Linxo et Floa victimes de deux fuites de données aux origines bien différentes",
    "lien": "https://next.ink/brief-article/linxo-et-floa-victimes-de-deux-fuites-de-donnees-aux-origines-bien-differentes/",
@@ -323,14 +331,6 @@
    "sujet": false
   },
   {
-   "titre": "Mistral AI emprunte 229 M€ pour renforcer ses infrastructures de calcul en France",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/mistral-ai-emprunte-229-m-pour-renforcer-ses-infrastructures-de-calcul-en-france",
-   "date": "2026-12-16T11:30:32+00:00",
-   "resume": "Mistral AI obtient un financement bancaire de 229 M€ pour développer ses capacités de calcul aux Ulis, en Essonne. L’État apporte une garantie de 114,5 M€ via Bpifrance Assurance Export.",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
    "titre": "NIS 2 : la loi Résilience est définitivement adoptée, voici ce qui attend plus de 15 000 organisations",
    "lien": "https://www.it-connect.fr/nis-2-loi-resilience-adoptee/",
    "date": "2026-12-16T11:12:00+00:00",
@@ -433,6 +433,14 @@
    "resume": "Copilot compte plus de 80 millions d’utilisateurs professionnels actifs par semaine (versions gratuite et payante confondues), a révélé Jacob Andreou, vice-président de Microsoft, durant une réunion interne révélée par…",
    "source": "next",
    "sujet": false
+  },
+  {
+   "titre": "Oracle engloutit 30,8 Md$ dans ses infrastructures IA en un trimestre",
+   "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/oracle-engloutit-30-8-md-dans-ses-infrastructures-ia-en-un-trimestre",
+   "date": "2026-12-16T07:45:00+00:00",
+   "resume": "Porté par une croissance de 146 % de ses revenus dans les infrastructures cloud, Oracle accélère ses investissements dans les datacenters dédiés à l'intelligence artificielle. Le groupe a consacré 30,8 Md$ à ses…",
+   "source": "lmi",
+   "sujet": true
   },
   {
    "titre": "VirtualBox - Bientôt la fin ?",
@@ -592,14 +600,6 @@
    "date": "2026-12-15T10:16:54+00:00",
    "resume": "Onze collégiens face à une vidéo porno sur la plateforme où ils consultent leurs devoirs. Bienvenue dans les 1ers outils pro des enfants !",
    "source": "zataz",
-   "sujet": false
-  },
-  {
-   "titre": "L’opération Dystopia frappe le ransomware Akira : plus de 300 serveurs saisis et un suspect arrêté",
-   "lien": "https://www.it-connect.fr/akira-ransomware-operation-dystopia/",
-   "date": "2026-12-15T06:49:00+00:00",
-   "resume": "Le 9 décembre 2026, l'opération Dystopia a visé le ransomware Akira : un suspect arrêté en Roumanie et plus de 300 serveurs saisis. Voici l'essentiel à retenir.",
-   "source": "itconnect",
    "sujet": false
   },
   {
