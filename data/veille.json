@@ -1,5 +1,5 @@
 {
- "miseAJour": "2026-12-18T12:54:24+00:00",
+ "miseAJour": "2026-12-18T22:05:39+00:00",
  "sources": [
   {
    "id": "nvidia",
@@ -82,6 +82,190 @@
   }
  ],
  "articles": [
+  {
+   "titre": "Google lance Gemini Helium, un modèle taillé pour les architectures multi-agents",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/google-lance-gemini-helium-un-modele-taille-pour-les-architectures-multi-agents",
+   "date": "2026-12-18T17:38:02+00:00",
+   "resume": "Avec Gemini Helium, Google enrichit son offre de modèles d’intelligence artificielle destinés à l’automatisation des processus métiers et au développement logiciel. Le fournisseur mise sur une consommation réduite de…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "Qualcomm confirme des suppressions de postes dans le monde et chez Alphawave",
+   "lien": "https://www.lemondeinformatique.fr/it-direction/qualcomm-confirme-des-suppressions-de-postes-dans-le-monde-et-chez-alphawave",
+   "date": "2026-12-18T16:51:24+00:00",
+   "resume": "Le fabricant américain de semi-conducteurs Qualcomm engage une réduction de ses effectifs à l'échelle mondiale. Environ 5 % des salariés issus d'Alphawave, société britannique acquise fin 2025, devraient également…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "Comparatif géant d’une centaine d’IA pour coder en local : les petits modèles jusqu’à 5B",
+   "lien": "https://next.ink/268951/comparatif-geant-de-100-ia-pour-coder-en-local-on-debute-avec-les-modeles-jusqua-5b/",
+   "date": "2026-12-18T16:24:37+00:00",
+   "resume": "Next vous propose un comparatif géant d’une centaine de modèles d’IA génératives pour coder en local. Nous avons développé notre protocole maison, sur des exercices qui ne sont pas publiés sur Internet afin d’éviter la…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "☕️ Mozilla permet d’installer la version que l’on souhaite de Firefox sur Linux",
+   "lien": "https://next.ink/brief-article/mozilla-permet-dinstaller-la-version-que-lon-souhaite-de-firefox-sur-linux/",
+   "date": "2026-12-18T16:17:00+00:00",
+   "resume": "Firefox est l’une des applications à avoir le plus rapidement mis en place un équivalent Snap sur Ubuntu. Au dam d’une partie des utilisateurs, qui reprochent à ce format de conteneur une lenteur au démarrage, une…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "☕️ Google lance un modèle à poids ouverts en biomédecine",
+   "lien": "https://next.ink/brief-article/google-lance-un-modele-a-poids-ouverts-en-biomedecine/",
+   "date": "2026-12-18T16:02:00+00:00",
+   "resume": "On a beaucoup parlé des avancées de détection en imagerie médicale grâce à l’IA générative, même si on a pu observer que le revers de la médaille pouvait être une baisse des capacités de détection par le personnel…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "Nvidia renforce la surveillance des utilisateurs de ses puces chez les fournisseurs cloud",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nvidia-renforce-la-surveillance-des-utilisateurs-de-ses-puces-chez-les-fournisseurs-cloud",
+   "date": "2026-12-18T15:54:19+00:00",
+   "resume": "Nvidia demande aux fournisseurs de cloud spécialisés dans l'IA de mieux contrôler l'identité des entreprises qui utilisent leurs infrastructures, y compris les clients de leurs propres clients. Cette évolution de ses…",
+   "source": "lmi",
+   "sujet": true
+  },
+  {
+   "titre": "Télécoms : le grand démantèlement de l’empire de Patrick Drahi",
+   "lien": "https://next.ink/274857/telecoms-le-grand-demantelement-de-lempire-de-patrick-drahi/",
+   "date": "2026-12-18T15:46:00+00:00",
+   "resume": "L’empire de Patrick Drahi se réduit comme peau de chagrin, aussi bien aux États-Unis qu’en France. Le milliardaire s’apprête à perdre le contrôle d’Optimum, son câblo-opérateur américain croulant sous les dettes, tandis…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "hotd0g - Une faille iPhone ouvre vos photos aux apps piégées",
+   "lien": "https://korben.info/hotd0g-faille-ios-siri-raccourcis.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-12-18T15:31:27+00:00",
+   "resume": "Déposée sur GitHub avec son code le 11 décembre, la faille hotd0g permet à une app installée puis lancée de lire vos photos et les données des autres apps. Aucun correctif identifié pour l'instant.",
+   "source": "korben",
+   "sujet": false
+  },
+  {
+   "titre": "Booking.com : alerte sur les données d’identité",
+   "lien": "https://www.zataz.com/booking-com-alerte-sur-les-donnees-didentite/",
+   "date": "2026-12-18T15:25:28+00:00",
+   "resume": "Booking.com alerte sur une fuite d’identités. Quels risques pour les voyageurs et comment se protéger ?",
+   "source": "zataz",
+   "sujet": false
+  },
+  {
+   "titre": "☕️ Le magazine Newsweek attaque en justice OpenAI pour violation du copyright",
+   "lien": "https://next.ink/brief-article/le-magazine-newsweek-attaque-en-justice-openai-pour-violation-du-copyright/",
+   "date": "2026-12-18T15:22:00+00:00",
+   "resume": "Encore une action en justice contre OpenAI concernant la violation du copyright. De nombreuses plaintes (ici, là ou encore ici) ont déjà été déposées contre diverses entreprises d’IA générative. Newsweek amène sa pierre…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "Alerte ZATAZ : attention à la fausse mise à jour Ledger",
+   "lien": "https://www.zataz.com/alerte-zataz-attention-a-la-fausse-mise-a-jour-ledger/",
+   "date": "2026-12-18T15:10:38+00:00",
+   "resume": "ZATAZ alerte sur une fausse mise à jour Ledger destinée à piéger les détenteurs de cryptomonnaies.",
+   "source": "zataz",
+   "sujet": false
+  },
+  {
+   "titre": "TableTop-Beamer - Pour animer vos jeux de plateau",
+   "lien": "https://korben.info/tabletop-beamer.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-12-18T15:04:25+00:00",
+   "resume": "TableTop-Beamer anime vos plateaux avec un projecteur courte focale au plafond, un Raspberry Pi et un PC sous Linux ou Windows. Caméra et adversaire IA sont réservés à Nemesis et Nemesis: Lockdown.",
+   "source": "korben",
+   "sujet": false
+  },
+  {
+   "titre": "Enshittification Index - Quand les services web empirent",
+   "lien": "https://korben.info/everything-is-shit-now-enshittification.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-12-18T14:49:21+00:00",
+   "resume": "Un site recense 477 dégradations de services en ligne, datées et sourcées avec des liens d'archives. Six fiches tirées au hasard tiennent face à leurs sources.",
+   "source": "korben",
+   "sujet": false
+  },
+  {
+   "titre": "Affaire NVIDIA : le ministre américain du Commerce sur le grill du Sénat",
+   "lien": "https://next.ink/274836/affaire-nvidia-le-ministre-americain-du-commerce-sur-le-grill-du-senat/",
+   "date": "2026-12-18T14:41:37+00:00",
+   "resume": "Après les auditions intenses du CEO de NVIDIA Jensen Huang, c’était au tour du ministre du Commerce, Howard Lutnick, de répondre aux questions des sénateurs américains. Pendant trois heures, il a nié avoir failli à sa…",
+   "source": "next",
+   "sujet": true
+  },
+  {
+   "titre": "Vsora, la puce IA française qui veut bousculer Nvidia sur le marché de l'inférence",
+   "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/vsora-la-puce-ia-francaise-qui-veut-bousculer-nvidia-sur-le-marche-de-l-inference",
+   "date": "2026-12-18T14:37:28+00:00",
+   "resume": "Basée à Meudon, la jeune pousse française Vsora prépare la commercialisation de Jotunn8, un processeur conçu pour accélérer l'inférence IA dans les data centers. Soutenue par plusieurs investisseurs et désormais…",
+   "source": "lmi",
+   "sujet": true
+  },
+  {
+   "titre": "Just the Links - L'extension de l'EFF qui vire les résumés IA",
+   "lien": "https://korben.info/eff-just-the-links-resumes-ia.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-12-18T14:24:19+00:00",
+   "resume": "L'EFF sort une extension libre qui retire les résumés IA de Google et Bing en modifiant l'adresse de recherche. Côté Google, l'astuce n'a rien d'officiel.",
+   "source": "korben",
+   "sujet": false
+  },
+  {
+   "titre": "Anthropic promet des millions aux biologistes pour prouver les hypothèses de Claude",
+   "lien": "https://next.ink/274706/anthropic-promet-des-millions-aux-biologistes-pour-prouver-les-hypotheses-de-claude/",
+   "date": "2026-12-18T14:18:35+00:00",
+   "resume": "L’entreprise de Dario et Daniela Amodei vient de mettre en ligne une liste d’hypothèses de recherche biologique créées avec l’aide de Claude, une manière d’influencer la recherche en biologie. Elle espère attirer les…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "Test du SanDisk Extreme PRO V3, 2 To en USB4 pour les gros transferts",
+   "lien": "https://korben.info/test-du-sandisk-extreme-pro-v3-2-to-en-usb4-pour-les-gros-transferts.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-12-18T13:58:06+00:00",
+   "resume": "Le SanDisk Extreme PRO Portable SSD V3 en 2 To fonctionne en USB4 à 40 Gbit/s, avec des débits annoncés jusqu'à 4 000 Mo/s en lecture et 3 800 Mo/s en écriture, et environ 2 500 Mo/s constatés. Il pèse 65 g, est…",
+   "source": "korben",
+   "sujet": false
+  },
+  {
+   "titre": "[MàJ] Linux Mint 27 disponible : nouvelles applications, Cinnamon 6.8 et Ubuntu 26.04",
+   "lien": "https://next.ink/270777/linux-mint-27-beta-nouvelles-applications-cinnamon-6-8-et-ubuntu-26-04/",
+   "date": "2026-12-18T13:54:38+00:00",
+   "resume": "La version finale de Linux Mint 27 est disponible depuis peu, et avec elle une vaste modernisation de la base, qui passe à Ubuntu 26.04. Inaugurant une nouvelle convention de nommage, cette version 27, surnommée «…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "Régulation numérique : Meta débouté par la justice britannique face à Ofcom",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/regulation-numerique-meta-deboute-par-la-justice-britannique-face-a-ofcom",
+   "date": "2026-12-18T13:34:46+00:00",
+   "resume": "Le groupe de Mark Zuckerberg a perdu son recours devant la Haute Cour de Londres contre Ofcom, le régulateur britannique des médias et des télécommunications.",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "Data centers : l'explosion de la demande électrique menace la stabilité des réseaux",
+   "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/data-centers-l-explosion-de-la-demande-electrique-menace-la-stabilite-des-reseaux",
+   "date": "2026-12-18T13:33:24+00:00",
+   "resume": "L'essor des centres de données, alimenté par les besoins croissants de l’IA, met sous pression le réseau électrique américain. PJM, qui dessert près de 67 millions de personnes, envisage de pouvoir réduire…",
+   "source": "lmi",
+   "sujet": true
+  },
+  {
+   "titre": "Paiement en ligne : cloisonner pour mieux se protéger",
+   "lien": "https://www.zataz.com/paiement-en-ligne-cloisonner-pour-mieux-se-proteger/",
+   "date": "2026-12-18T13:31:00+00:00",
+   "resume": "Carte prépayée : cloisonnez vos paiements en ligne pour limiter votre exposition aux risques de fraude.",
+   "source": "zataz",
+   "sujet": false
+  },
+  {
+   "titre": "Meta prépare Muse for Enterprise pour conquérir les grands comptes",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/meta-prepare-muse-for-enterprise-pour-conquerir-les-grands-comptes",
+   "date": "2026-12-18T13:00:00+00:00",
+   "resume": "Meta prévoit de lancer une version de son assistant IA destinée aux grandes entreprises au premier semestre 2027. Pour commercialiser et déployer ses technologies auprès des grands comptes, le groupe envisage de…",
+   "source": "lmi",
+   "sujet": false
+  },
   {
    "titre": "Face aux progrès de l'IA, l'Anssi recommande de renforcer la cryptographie RSA et ECC",
    "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/face-aux-progres-de-l-ia-l-anssi-recommande-de-renforcer-la-cryptographie-rsa-et-ecc",
@@ -283,18 +467,34 @@
    "sujet": false
   },
   {
+   "titre": "Vulnérabilité dans le noyau Linux (DirtyWrap) (18 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1746/",
+   "date": "2026-12-18T00:00:00+00:00",
+   "resume": "Une vulnérabilité a été découverte dans le noyau Linux (DirtyWrap). Elle permet à un attaquant de provoquer une élévation de privilèges.",
+   "source": "certfr",
+   "sujet": false
+  },
+  {
+   "titre": "Vulnérabilité dans Node.js (18 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1745/",
+   "date": "2026-12-18T00:00:00+00:00",
+   "resume": "Une vulnérabilité a été découverte dans Node.js. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
+   "source": "certfr",
+   "sujet": false
+  },
+  {
+   "titre": "Vulnérabilité dans Sonicwall Secure Mobile Access 1000 (18 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-024/",
+   "date": "2026-12-18T00:00:00+00:00",
+   "resume": "Le 17 décembre 2026, SonicWall a publié un avis de sécurité concernant la vulnérabilité CVE-2026-152654. Celle-ci permet à un attaquant distant non authentifié de contourner le mécanisme d'authentification de…",
+   "source": "certfr",
+   "sujet": false
+  },
+  {
    "titre": "Booking.com - Les data des pièces d'identité vérifiées ont fuité",
    "lien": "https://korben.info/booking-com-fuite-prestataire-verification-identite.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
    "date": "2026-12-17T22:52:20+00:00",
    "resume": "Un prestataire de vérification d'identité utilisé par Booking.com a subi une fuite. Ni son nom ni le nombre de personnes touchées ne sont connus : voici quoi surveiller si vous recevez l'avis.",
-   "source": "korben",
-   "sujet": false
-  },
-  {
-   "titre": "Spotify va vous permettre de streamer en privé vos propres fichiers audio",
-   "lien": "https://korben.info/spotify-fichiers-audio-perso.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-12-17T20:18:06+00:00",
-   "resume": "Spotify teste un import qui fait suivre vos fichiers audio sur tous vos appareils, avec partage de la musique éligible à dix personnes. Mais la bêta plafonne à 10 h en gratuit et 100 h en Premium, et la France n'est pas…",
    "source": "korben",
    "sujet": false
   },
@@ -315,75 +515,11 @@
    "sujet": true
   },
   {
-   "titre": "PHP corrige cinq failles critiques dans ses versions 8.2 à 8.6",
-   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/php-corrige-cinq-failles-critiques-dans-ses-versions-8-2-a-8-6",
-   "date": "2026-12-17T16:53:48+00:00",
-   "resume": "L'équipe de développement de PHP a publié ce 17 décembre les correctifs de sécurité annoncés la veille. Parmi les vulnérabilités corrigées, plusieurs peuvent conduire à l'exécution de code à distance ou à des injections…",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
-   "titre": "Après avoir mis de l’IA générative partout, Adobe ajoute un bouton pour la désactiver",
-   "lien": "https://next.ink/274638/apres-avoir-mis-de-lia-generative-partout-adobe-ajoute-un-bouton-pour-la-desactiver/",
-   "date": "2026-12-17T16:40:36+00:00",
-   "resume": "La dernière nouveauté d’Adobe en matière d’IA générative ? Pouvoir s’en passer. Photoshop et Lightroom inaugurent un réglage qui devrait rassurer les professionnels pour lesquels l’utilisation, même involontaire, de…",
-   "source": "next",
-   "sujet": false
-  },
-  {
    "titre": "NIS 2 : ce qui va changer pour les victimes de cyberattaques. Questions à la Députée Marie-Agnès Poussier-Winsback",
    "lien": "https://www.zataz.com/nis2-victimes-cyberattaques/",
    "date": "2026-12-17T16:28:19+00:00",
    "resume": "NIS 2, cyberattaques et fuites de données : Marie-Agnès Poussier-Winsback répond aux questions de ZATAZ.",
    "source": "zataz",
-   "sujet": false
-  },
-  {
-   "titre": "Passer root en un clin d’œil : encore une « sale » faille dans le noyau Linux",
-   "lien": "https://next.ink/274561/passer-root-en-un-clin-doeil-encore-une-sale-faille-dans-le-noyau-linux/",
-   "date": "2026-12-17T16:13:00+00:00",
-   "resume": "« Dirty », c’est le mot de l’année 2026 pour toute une famille de failles permettant à un compte utilisateur de passer root sans autre forme de procès. Après Dirty Frag, Dirty Pipe et Dirty COW, voici Dirty Wrap. Les…",
-   "source": "next",
-   "sujet": false
-  },
-  {
-   "titre": "Pare-feu Cisco : le CERT-FR alerte sur une vulnérabilité critique activement exploitée",
-   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/pare-feu-cisco-le-cert-fr-alerte-sur-une-vulnerabilite-critique-activement-exploitee",
-   "date": "2026-12-17T16:11:48+00:00",
-   "resume": "L'Agence nationale de la sécurité des systèmes d'information (Anssi) a publié, ce 17 décembre, une alerte concernant les pare-feu Cisco Secure Firewall ASA et FTD. Elle recommande aux entreprises d'installer les…",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
-   "titre": "☕️ Le nouvel Outlook recule, la version classique supportée jusqu’en 2035",
-   "lien": "https://next.ink/brief-article/le-nouvel-outlook-recule-la-version-classique-supportee-jusquen-2035/",
-   "date": "2026-12-17T15:56:03+00:00",
-   "resume": "C’est sans doute une victoire pour un grand nombre d’utilisateurs : dans une note disponible dans la console d’administration de Microsoft 365, l’éditeur annonce non seulement que le support d’Outlook Classic est étendu…",
-   "source": "next",
-   "sujet": false
-  },
-  {
-   "titre": "Cohere lance North Code, une plateforme de développement assisté par IA sous contrôle des entreprises",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/cohere-lance-north-code-une-plateforme-de-developpement-assiste-par-ia-sous-controle-des-entreprises",
-   "date": "2026-12-17T15:43:58+00:00",
-   "resume": "L'éditeur canadien Cohere dévoile North Code, une plateforme de développement logiciel reposant sur des agents IA. Destinée aux grandes entreprises, elle mise sur la maîtrise des données, le choix des modèles et la…",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
-   "titre": "☕️ AppLovin propose 1,5 milliard de dollars pour racheter Criteo",
-   "lien": "https://next.ink/brief-article/applovin-propose-15-milliard-de-dollars-pour-racheter-criteo/",
-   "date": "2026-12-17T15:36:37+00:00",
-   "resume": "Criteo, pionnier français de la publicité ciblée en ligne, va passer sous bannière américaine. AppLovin a déposé une offre ferme de rachat en numéraire qui pourrait déboucher sur une acquisition en bonne et due forme…",
-   "source": "next",
-   "sujet": false
-  },
-  {
-   "titre": "[Màj] Samsung, Airzone, Withings : quand les intégrations gratuites deviennent payantes",
-   "lien": "https://next.ink/265416/airzone-withings-quand-des-fonctions-connectees-gratuites-deviennent-payantes/",
-   "date": "2026-12-17T15:15:11+00:00",
-   "resume": "L’achat de matériels domotiques comprend souvent tout un lot de fonctions connectées pour les exploiter depuis d’autres plateformes. Il arrive pourtant que les entreprises derrière ces produits changent brutalement de…",
-   "source": "next",
    "sujet": false
   },
   {
@@ -395,14 +531,6 @@
    "sujet": false
   },
   {
-   "titre": "Conquête de la fusion nucléaire : deux tokamaks, deux records du monde, zéro électricité",
-   "lien": "https://next.ink/274433/conquete-de-la-fusion-nucleaire-deux-tokamaks-deux-records-du-monde-zero-electricite/",
-   "date": "2026-12-17T15:00:50+00:00",
-   "resume": "La recherche sur la fusion nucléaire avance, doucement, mais surement ? C’est en tout cas ce que laissent supposer deux records du monde tombés coup sur coup la semaine dernière. Next décortique les annonces française…",
-   "source": "next",
-   "sujet": false
-  },
-  {
    "titre": "Ce que l’IA change dans le métier d’expert en cybersécurité",
    "lien": "https://www.zataz.com/expert-cybersecurite-intelligence-artificielle/",
    "date": "2026-12-17T15:00:09+00:00",
@@ -411,91 +539,11 @@
    "sujet": false
   },
   {
-   "titre": "☕️ Nouveaux correctifs critiques pour PHP, des versions 8.2 à 8.6",
-   "lien": "https://next.ink/brief-article/nouveaux-correctifs-critiques-pour-php-des-versions-8-2-a-8-6/",
-   "date": "2026-12-17T14:39:37+00:00",
-   "resume": "L’équipe PHP avait prévenu qu’elle publierait jeudi 17 décembre une nouvelle salve de mises à jour visant à corriger des vulnérabilités critiques. C’est désormais chose faite, avec la mise en ligne, peu avant 15h30, des…",
-   "source": "next",
-   "sujet": false
-  },
-  {
-   "titre": "Calendrier serré pour le projet de loi sur l’interdiction des réseaux sociaux aux mineurs",
-   "lien": "https://next.ink/274528/calendrier-serre-pour-le-projet-de-loi-sur-linterdiction-des-reseaux-sociaux-aux-mineurs/",
-   "date": "2026-12-17T14:33:50+00:00",
-   "resume": "« On ne lâche rien » : Emmanuel Macron tient mordicus à son projet d’interdiction des réseaux sociaux aux mineurs, présenté ce jeudi 17 décembre en conseil des ministres. Il s’agit d’un texte revu en profondeur suite à…",
-   "source": "next",
-   "sujet": false
-  },
-  {
-   "titre": "Perplexity dévoile Hydra 1 Flash, un modèle ouvert conçu pour la recherche web multi-agents",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/perplexity-devoile-hydra-1-flash-un-modele-ouvert-concu-pour-la-recherche-web-multi-agents",
-   "date": "2026-12-17T14:29:58+00:00",
-   "resume": "Perplexity présente Hydra 1 Flash, un modèle à poids ouverts de 321 milliards de paramètres destiné aux tâches de recherche sur le web. L'éditeur veut faciliter le développement d'agents capables de répartir les…",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
-   "titre": "openpilot 1.0 - L'IA de comma passe la vitesse supérieure",
-   "lien": "https://korben.info/openpilot-1-0.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-12-17T14:12:07+00:00",
-   "resume": "Sur les voitures où openpilot tient l'accélérateur et le frein, la 1.0 confie par défaut la vitesse au modèle. Au tag v1.0, cela ne concerne que 66 lignes sur 335 du tableau des voitures compatibles.",
-   "source": "korben",
-   "sujet": false
-  },
-  {
-   "titre": "Anthropic s'associe à Arm pour permettre aux agents IA de piloter des équipements physiques",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-s-associe-a-arm-pour-permettre-aux-agents-ia-de-piloter-des-equipements-physiques",
-   "date": "2026-12-17T13:51:55+00:00",
-   "resume": "Anthropic renforce son Model Hardware Standard (MHS) avec le concours d'Arm et du centre de recherche HHMI Janelia. Cette spécification doit permettre aux agents IA de découvrir et de contrôler différents équipements…",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
    "titre": "Vestiaire Collective : fuite de données d’anciens clients",
    "lien": "https://www.zataz.com/vestiaire-collective-fuite-de-donnees-danciens-clients/",
    "date": "2026-12-17T13:34:28+00:00",
    "resume": "Vestiaire Collective révèle une fuite de données touchant les données personnelles d’anciens utilisateurs.",
    "source": "zataz",
-   "sujet": false
-  },
-  {
-   "titre": "I-Tracing mise sur l'IA agentique pour accélérer la qualification des vulnérabilités critiques",
-   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/i-tracing-mise-sur-l-ia-agentique-pour-accelerer-la-qualification-des-vulnerabilites-critiques",
-   "date": "2026-12-17T13:15:00+00:00",
-   "resume": "Avec Agentic VOC, I-Tracing développe un service de qualification des vulnérabilités reposant sur des agents IA. L'objectif est d'identifier les systèmes potentiellement exposés dès la divulgation d'une faille, sans…",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
-   "titre": "Pénurie de mémoire : 50 millions de smartphones pourraient intégrer des puces recyclées en 2027",
-   "lien": "https://www.lemondeinformatique.fr/it-direction/penurie-de-memoire-50-millions-de-smartphones-pourraient-integrer-des-puces-recyclees-en-2027",
-   "date": "2026-12-17T13:00:00+00:00",
-   "resume": "La flambée des prix des composants mémoire pousse certains fabricants de smartphones à réutiliser des puces récupérées sur d'anciens appareils. Selon Counterpoint Research, plus de 50 millions de terminaux pourraient…",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
-   "titre": "AstroNav Nano - Le cerveau de fusée qui tient sur le bout du doigt",
-   "lien": "https://korben.info/astronav-nano.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-12-17T12:49:15+00:00",
-   "resume": "Plus petit qu'une pièce de 2 euros, l'AstroNav Nano enregistre le vol des petites fusées de modélisme et tient le parachute en laisse. Depuis la France, en avoir un reste compliqué.",
-   "source": "korben",
-   "sujet": false
-  },
-  {
-   "titre": "Drupal - Si votre JSON:API n'est pas à jour, il faut patcher",
-   "lien": "https://korben.info/drupal-jsonapi-faille-exploitee.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-12-17T11:58:11+00:00",
-   "resume": "Sur les versions non corrigées, une faille de JSON:API déjà exploitée laisse un visiteur anonyme lire des données non publiques. Voici quoi faire selon votre branche Drupal.",
-   "source": "korben",
-   "sujet": false
-  },
-  {
-   "titre": "GPT-6.3 Astra devine votre code de téléphone sans voir l'écran",
-   "lien": "https://korben.info/gpt-6-3-astra-devine-votre-code-de-telephone-sans-voir-lecran.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-12-17T11:18:39+00:00",
-   "resume": "GPT-6.3 Astra d'OpenAI aurait deviné le code à quatre chiffres d'un téléphone dans quatre vidéos sur cinq, sans voir l'écran, selon le labo Intelligence. Le bon code était classé 1er, 3e, 4e et 8e, contre un seul succès…",
-   "source": "korben",
    "sujet": false
   },
   {
@@ -691,27 +739,11 @@
    "sujet": false
   },
   {
-   "titre": "Une vidéo pornographique publiée sur l’ENT d’un collège",
-   "lien": "https://www.zataz.com/ecole-outil-video/",
-   "date": "2026-12-15T10:16:54+00:00",
-   "resume": "Onze collégiens face à une vidéo porno sur la plateforme où ils consultent leurs devoirs. Bienvenue dans les 1ers outils pro des enfants !",
-   "source": "zataz",
-   "sujet": false
-  },
-  {
    "titre": "Vulnérabilité dans GitLab (15 décembre 2026)",
    "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1738/",
    "date": "2026-12-15T00:00:00+00:00",
    "resume": "Une vulnérabilité a été découverte dans GitLab. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
    "source": "certfr",
-   "sujet": false
-  },
-  {
-   "titre": "Rançongiciel Akira, une opération vise ses hébergeurs",
-   "lien": "https://www.zataz.com/rancongiciel-akira-une-operation-vise-ses-hebergeurs/",
-   "date": "2026-12-14T17:44:50+00:00",
-   "resume": "L’OFAC participe à l’opération contre le rançongiciel Akira. Un suspect arrêté et plus de 3 millions d’euros saisis.",
-   "source": "zataz",
    "sujet": false
   },
   {
@@ -721,14 +753,6 @@
    "resume": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA…",
    "source": "nvidia",
    "sujet": true
-  },
-  {
-   "titre": "Main Square d’Arras, gare aux arnaques",
-   "lien": "https://www.zataz.com/main-square-darras-gare-aux-arnaques/",
-   "date": "2026-12-14T14:01:04+00:00",
-   "resume": "Main Square d’Arras, gare aux arnaques. ZATAZ vous décortique la conversation entre un escroc et une maman qui souhaite des billets.",
-   "source": "zataz",
-   "sujet": false
   },
   {
    "titre": "Bulletin d'actualité CERTFR-2026-ACT-052 (14 décembre 2026)",
@@ -751,30 +775,6 @@
    "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1725/",
    "date": "2026-12-11T00:00:00+00:00",
    "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian. Elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et un déni de…",
-   "source": "certfr",
-   "sujet": false
-  },
-  {
-   "titre": "Multiples vulnérabilités dans le noyau Linux d'Ubuntu (11 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1733/",
-   "date": "2026-12-11T00:00:00+00:00",
-   "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux d'Ubuntu. Elles permettent à un attaquant de provoquer une exécution de code arbitraire, un déni de service et un problème de sécurité non spécifié par…",
-   "source": "certfr",
-   "sujet": false
-  },
-  {
-   "titre": "Multiples vulnérabilités dans Microsoft Windows (11 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1731/",
-   "date": "2026-12-11T00:00:00+00:00",
-   "resume": "De multiples vulnérabilités ont été découvertes dans Microsoft Windows. Elles permettent à un attaquant de provoquer une élévation de privilèges.",
-   "source": "certfr",
-   "sujet": false
-  },
-  {
-   "titre": "Multiples vulnérabilités dans Siemens Desigo CC (11 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1723/",
-   "date": "2026-12-11T00:00:00+00:00",
-   "resume": "De multiples vulnérabilités ont été découvertes dans Siemens Desigo CC. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et une atteinte à la confidentialité des données.",
    "source": "certfr",
    "sujet": false
   },
