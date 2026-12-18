@@ -1,5 +1,5 @@
 {
- "miseAJour": "2026-12-17T22:10:50+00:00",
+ "miseAJour": "2026-12-18T05:30:10+00:00",
  "sources": [
   {
    "id": "nvidia",
@@ -82,6 +82,14 @@
   }
  ],
  "articles": [
+  {
+   "titre": "Booking.com - Les data des pièces d'identité vérifiées ont fuité",
+   "lien": "https://korben.info/booking-com-fuite-prestataire-verification-identite.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-12-17T22:52:20+00:00",
+   "resume": "Un prestataire de vérification d'identité utilisé par Booking.com a subi une fuite. Ni son nom ni le nombre de personnes touchées ne sont connus : voici quoi surveiller si vous recevez l'avis.",
+   "source": "korben",
+   "sujet": false
+  },
   {
    "titre": "Spotify va vous permettre de streamer en privé vos propres fichiers audio",
    "lien": "https://korben.info/spotify-fichiers-audio-perso.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
@@ -576,14 +584,6 @@
    "date": "2026-12-16T15:17:26+00:00",
    "resume": "Sysmon 15.3 repose sur une nouvelle implémentation en Rust, réalisée en grande partie avec l'IA agentique. D'autres outils Sysinternals suivront.",
    "source": "itconnect",
-   "sujet": false
-  },
-  {
-   "titre": "The G-Lab Keyz Elite - trois claviers mécaniques hot-swap de 80 à 110 euros",
-   "lien": "https://korben.info/the-g-lab-keyz-elite-trois-claviers-mecaniques-hot-swap-de-80-a-110-euros.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-12-16T15:00:53+00:00",
-   "resume": "The G-Lab propose trois claviers mécaniques hot-swap sans fil Keyz Elite : le 200 BW (65 %, 69 touches, 79,99 €), le 300 GRW (75 %, 83 touches, 89,99 €) et le 450 WB (96 %, 98 touches, écran LCD, 109,99 €). Tous ont des…",
-   "source": "korben",
    "sujet": false
   },
   {
