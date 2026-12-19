@@ -1,5 +1,5 @@
 {
- "miseAJour": "2026-12-19T12:21:36+00:00",
+ "miseAJour": "2026-12-19T21:25:17+00:00",
  "sources": [
   {
    "id": "nvidia",
@@ -82,6 +82,54 @@
   }
  ],
  "articles": [
+  {
+   "titre": "Livres piratés - Meta rattrapé par son client BitTorrent",
+   "lien": "https://korben.info/meta-seeder-annas-archive.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-12-19T18:13:40+00:00",
+   "resume": "Les auteurs qui poursuivent Meta l'accusent d'avoir redistribué des livres piratés en les téléchargeant via BitTorrent. Meta a jusqu'au 12 janvier pour répondre.",
+   "source": "korben",
+   "sujet": false
+  },
+  {
+   "titre": "Leocare piraté : les données d’assurés dérobées",
+   "lien": "https://www.zataz.com/leocare-pirate-les-donnees-dassures-derobees/",
+   "date": "2026-12-19T13:38:13+00:00",
+   "resume": "Leocare victime d'un piratage : données personnelles, IBAN et immatriculations dérobés.",
+   "source": "zataz",
+   "sujet": false
+  },
+  {
+   "titre": "Jacquie et Michel : deux fuites affichées !",
+   "lien": "https://www.zataz.com/jacquie-et-michel-deux-fuites-affichees/",
+   "date": "2026-12-19T13:05:38+00:00",
+   "resume": "Jacquie et Michel : deux fuites revendiquées, avec des risques de sextorsion.",
+   "source": "zataz",
+   "sujet": false
+  },
+  {
+   "titre": "Auchan et Waltio : la vengeance d’un pirate informatique",
+   "lien": "https://www.zataz.com/pirate-informatique-waltio-auchan/",
+   "date": "2026-12-19T12:51:40+00:00",
+   "resume": "Pirate informatique : Auchan et Waltio voient leurs données ressurgir, sur fond de règlement de comptes.",
+   "source": "zataz",
+   "sujet": false
+  },
+  {
+   "titre": "Flock : au pied l’IA !",
+   "lien": "https://next.ink/274925/flock-au-pied-lia/",
+   "date": "2026-12-19T12:37:00+00:00",
+   "resume": "Amodei ne manque pas de mordant pour vendre sa portée de modèles, même si tout le monde s’inquiète encore et toujours que la marmaille numérique un tantinet joueuse ne se fasse la malle, au point que même Microsoft se…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "Magic Box : quand les pirates jouent à la boîte mystère",
+   "lien": "https://www.zataz.com/magic-box-quand-les-pirates-jouent-a-la-boite-mystere/",
+   "date": "2026-12-19T12:29:11+00:00",
+   "resume": "Magic box : une boîte mystère cybercriminelle expose des données personnelles.",
+   "source": "zataz",
+   "sujet": false
+  },
   {
    "titre": "Banque alimentaire : une fuite de données revendiquée",
    "lien": "https://www.zataz.com/banque-alimentaire-pirate/",
@@ -475,22 +523,6 @@
    "sujet": false
   },
   {
-   "titre": "NTFS-3G enfin corrigé - Un vrai bordel qui vous oblige à vérifier vos fichiers compressés",
-   "lien": "https://korben.info/ntfs-3g-2026-12-corruption.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-12-18T07:01:26+00:00",
-   "resume": "NTFS-3G 2026.12.17 répare deux régressions qui touchent les fichiers NTFS compressés. Qui est exposé, comment le vérifier, et pourquoi la mise à jour ne répare pas les fichiers déjà abîmés.",
-   "source": "korben",
-   "sujet": false
-  },
-  {
-   "titre": "☕️ L’Arabie saoudite crée un géant du jeu vidéo autour d’Electronic Arts",
-   "lien": "https://next.ink/brief-article/larabie-saoudite-cree-un-geant-du-jeu-video-autour-delectronic-arts/",
-   "date": "2026-12-18T06:35:00+00:00",
-   "resume": "Naissance d’un géant du jeu vidéo. Le PIF, le fonds public d’investissement d’Arabie saoudite, a lancé Savvy Entertainment, une nouvelle société qui compte dans ses rangs Electronic Arts. C’est d’ailleurs Andrew Wilson,…",
-   "source": "next",
-   "sujet": false
-  },
-  {
    "titre": "Vulnérabilité dans le noyau Linux (DirtyWrap) (18 décembre 2026)",
    "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1746/",
    "date": "2026-12-18T00:00:00+00:00",
@@ -515,14 +547,6 @@
    "sujet": false
   },
   {
-   "titre": "Belgique : Cloudflare et OpenDNS arrêtent leurs DNS publics",
-   "lien": "https://www.zataz.com/belgique-cloudflare-et-opendns-arretent-leurs-dns-publics/",
-   "date": "2026-12-17T17:08:28+00:00",
-   "resume": "Cloudflare et OpenDNS quittent la Belgique, menaçant la connectivité des particuliers et des entreprises.",
-   "source": "zataz",
-   "sujet": false
-  },
-  {
    "titre": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
    "lien": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
    "date": "2026-12-17T17:00:35+00:00",
@@ -531,35 +555,11 @@
    "sujet": true
   },
   {
-   "titre": "NIS 2 : ce qui va changer pour les victimes de cyberattaques. Questions à la Députée Marie-Agnès Poussier-Winsback",
-   "lien": "https://www.zataz.com/nis2-victimes-cyberattaques/",
-   "date": "2026-12-17T16:28:19+00:00",
-   "resume": "NIS 2, cyberattaques et fuites de données : Marie-Agnès Poussier-Winsback répond aux questions de ZATAZ.",
-   "source": "zataz",
-   "sujet": false
-  },
-  {
    "titre": "FortiWeb : la faille critique CVE-2026-142383 est exploitée pour créer des comptes admins pirates",
    "lien": "https://www.it-connect.fr/fortiweb-cve-2026-142383-faille-exploitee/",
    "date": "2026-12-17T15:08:21+00:00",
    "resume": "La faille critique CVE-2026-142383 de FortiWeb est exploitée pour créer des comptes admins pirates, qui survivent au patch. Voici ce qu'il faut savoir.",
    "source": "itconnect",
-   "sujet": false
-  },
-  {
-   "titre": "Ce que l’IA change dans le métier d’expert en cybersécurité",
-   "lien": "https://www.zataz.com/expert-cybersecurite-intelligence-artificielle/",
-   "date": "2026-12-17T15:00:09+00:00",
-   "resume": "L'intelligence artificielle transforme le métier d'expert en cybersécurité, ses outils, ses missions et ses compétences.",
-   "source": "zataz",
-   "sujet": false
-  },
-  {
-   "titre": "Vestiaire Collective : fuite de données d’anciens clients",
-   "lien": "https://www.zataz.com/vestiaire-collective-fuite-de-donnees-danciens-clients/",
-   "date": "2026-12-17T13:34:28+00:00",
-   "resume": "Vestiaire Collective révèle une fuite de données touchant les données personnelles d’anciens utilisateurs.",
-   "source": "zataz",
    "sujet": false
   },
   {
