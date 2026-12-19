@@ -1,5 +1,5 @@
 {
- "miseAJour": "2026-12-19T05:21:48+00:00",
+ "miseAJour": "2026-12-19T12:21:36+00:00",
  "sources": [
   {
    "id": "nvidia",
@@ -82,6 +82,38 @@
   }
  ],
  "articles": [
+  {
+   "titre": "Banque alimentaire : une fuite de données revendiquée",
+   "lien": "https://www.zataz.com/banque-alimentaire-pirate/",
+   "date": "2026-12-19T11:42:24+00:00",
+   "resume": "Une fuite présumée expose des données personnelles et sociales attribuées aux bénéficiaires de la Banque alimentaire.",
+   "source": "zataz",
+   "sujet": false
+  },
+  {
+   "titre": "Manifestations : les réseaux sociaux sous surveillance",
+   "lien": "https://www.zataz.com/manifestations-les-reseaux-sociaux-sous-surveillance/",
+   "date": "2026-12-19T11:19:45+00:00",
+   "resume": "Manifestations du 19 décembre : comment le cyber-renseignement détecte les appels à la violence sur les réseaux sociaux.",
+   "source": "zataz",
+   "sujet": false
+  },
+  {
+   "titre": "Rachat de SFR : engagements signés, y compris avec les syndicats",
+   "lien": "https://next.ink/274965/rachat-de-sfr-engagements-signes-y-compris-avec-les-syndicats/",
+   "date": "2026-12-19T09:07:37+00:00",
+   "resume": "Une nouvelle étape importante est franchie dans la vente de SFR (2e opérateur français) avec la signature de deux accords. Le premier engageant avec Bouygues Telecom, Free et Orange pour les activités télécoms, le…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "Origami Studio est libre, mais pas encore dispo ailleurs que sous Mac",
+   "lien": "https://korben.info/origami-studio-open-source.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-12-19T07:30:08+00:00",
+   "resume": "Meta publie le code d'Origami Studio sous licence Apache 2.0. Les forks sont permis, mais la compilation fournie exige un Mac Apple silicon.",
+   "source": "korben",
+   "sujet": false
+  },
   {
    "titre": "Google lance Gemini Helium, un modèle taillé pour les architectures multi-agents",
    "lien": "https://www.lemondeinformatique.fr/donnees-ia/google-lance-gemini-helium-un-modele-taille-pour-les-architectures-multi-agents",
@@ -459,14 +491,6 @@
    "sujet": false
   },
   {
-   "titre": "Avec NemoChonks, Mistral veut rivaliser avec les champions chinois de l’IA ouverte",
-   "lien": "https://next.ink/274692/avec-nemochonks-mistral-veut-rivaliser-avec-les-champions-chinois-de-lia-ouverte/",
-   "date": "2026-12-18T05:53:00+00:00",
-   "resume": "Mistral se relance dans la course aux modèles d’IA à poids ouverts avec deux nouveautés : Mistral 5 Nano et surtout Mistral 5 Flash, présenté comme l’équivalent des modèles ouverts chinois les plus performants. Avec ses…",
-   "source": "next",
-   "sujet": false
-  },
-  {
    "titre": "Vulnérabilité dans le noyau Linux (DirtyWrap) (18 décembre 2026)",
    "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1746/",
    "date": "2026-12-18T00:00:00+00:00",
@@ -488,14 +512,6 @@
    "date": "2026-12-18T00:00:00+00:00",
    "resume": "Le 17 décembre 2026, SonicWall a publié un avis de sécurité concernant la vulnérabilité CVE-2026-152654. Celle-ci permet à un attaquant distant non authentifié de contourner le mécanisme d'authentification de…",
    "source": "certfr",
-   "sujet": false
-  },
-  {
-   "titre": "Booking.com - Les data des pièces d'identité vérifiées ont fuité",
-   "lien": "https://korben.info/booking-com-fuite-prestataire-verification-identite.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-12-17T22:52:20+00:00",
-   "resume": "Un prestataire de vérification d'identité utilisé par Booking.com a subi une fuite. Ni son nom ni le nombre de personnes touchées ne sont connus : voici quoi surveiller si vous recevez l'avis.",
-   "source": "korben",
    "sujet": false
   },
   {
@@ -720,22 +736,6 @@
    "date": "2026-12-16T00:00:00+00:00",
    "resume": "Le 14 décembre 2026, un attaquant a compromis les comptes de deux développeurs Redis et a poussé des flux de travaux malveillants dans plusieurs dépôts de l'éditeur, dont RediSearch, RedisJSON, RedisTimeSeries et le…",
    "source": "certfr",
-   "sujet": false
-  },
-  {
-   "titre": "Cyberattaques et cybercriminalité en 2026 dans le monde, le bilan d’une année noire",
-   "lien": "https://www.zataz.com/retrospective-2026-cybercriminalite/",
-   "date": "2026-12-15T15:00:04+00:00",
-   "resume": "Cybercriminalité 2026 : retour sur les piratages, fuites de données et sabotages qui ont marqué l’année.",
-   "source": "zataz",
-   "sujet": false
-  },
-  {
-   "titre": "NIS2 et fuites de données : ce que change le texte",
-   "lien": "https://www.zataz.com/nis2-et-fuites-de-donnees-ce-que-change-le-texte/",
-   "date": "2026-12-15T10:41:15+00:00",
-   "resume": "Le projet de loi Résilience transpose NIS2 et précise l’information du public face aux risques après une fuite de données.",
-   "source": "zataz",
    "sujet": false
   },
   {
