@@ -1,5 +1,5 @@
 {
- "miseAJour": "2026-12-20T05:11:19+00:00",
+ "miseAJour": "2026-12-20T12:28:17+00:00",
  "sources": [
   {
    "id": "nvidia",
@@ -82,6 +82,54 @@
   }
  ],
  "articles": [
+  {
+   "titre": "Mortal Kombat Platinum - Reptile enfin jouable dans le MK de 92",
+   "lien": "https://korben.info/mortal-kombat-platinum-remaster-fan.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-12-20T11:40:06+00:00",
+   "resume": "Une refonte HD du Mortal Kombat d'arcade de 1992, faite par des fans, est sur GitHub avec Reptile jouable. Ce sont des exécutables en preview, sans code source ni licence déclarée, et le paquet Linux embarque déjà…",
+   "source": "korben",
+   "sujet": false
+  },
+  {
+   "titre": "1Password - Un réglage pour ne pas faire fuiter vos adresses e-mails",
+   "lien": "https://korben.info/1password-extension-emails-sites.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-12-20T11:21:30+00:00",
+   "resume": "Selon Terra, une page web peut encore reconstituer vos adresses e-mail via le menu de l'extension 1Password. Voici le réglage à couper, et la réserve qui va avec.",
+   "source": "korben",
+   "sujet": false
+  },
+  {
+   "titre": "Faux iPhone 18 Pro Max : attention à l’arnaque",
+   "lien": "https://www.zataz.com/faux-iphone-18-pro-max-attention-a-larnaque/",
+   "date": "2026-12-20T09:28:51+00:00",
+   "resume": "ZATAZ détecte des ventes de faux iPhone 18 Pro Max. Découvrez les dangers et les recours possibles.",
+   "source": "zataz",
+   "sujet": false
+  },
+  {
+   "titre": "Toyota France : 15 000 données B2B revendiquées par un pirate",
+   "lien": "https://www.zataz.com/toyota-france-15-000-donnees-b2b-revendiquees-par-un-pirate/",
+   "date": "2026-12-20T09:19:00+00:00",
+   "resume": "Toyota France visé par une revendication de fuite de 15 000 données personnelles, commerciales et transactionnelles.",
+   "source": "zataz",
+   "sujet": false
+  },
+  {
+   "titre": "Leboncoin : pourquoi changer votre mot de passe ?",
+   "lien": "https://www.zataz.com/leboncoin-pourquoi-changer-votre-mot-de-passe/",
+   "date": "2026-12-20T09:17:55+00:00",
+   "resume": "ZATAZ découvre une annonce cybercriminelle ciblant les utilisateurs de Leboncoin. Voici comment sécuriser votre compte.",
+   "source": "zataz",
+   "sujet": false
+  },
+  {
+   "titre": "Fuites de données : la NBA et la LNB dans le viseur",
+   "lien": "https://www.zataz.com/fuites-de-donnees-la-nba-et-la-lnb-dans-le-viseur/",
+   "date": "2026-12-20T08:54:02+00:00",
+   "resume": "NBA et LNB : des pirates revendiquent des documents confidentiels du basketball professionnel.",
+   "source": "zataz",
+   "sujet": false
+  },
   {
    "titre": "Livres piratés - Meta rattrapé par son client BitTorrent",
    "lien": "https://korben.info/meta-seeder-annas-archive.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
@@ -227,27 +275,11 @@
    "sujet": false
   },
   {
-   "titre": "Booking.com : alerte sur les données d’identité",
-   "lien": "https://www.zataz.com/booking-com-alerte-sur-les-donnees-didentite/",
-   "date": "2026-12-18T15:25:28+00:00",
-   "resume": "Booking.com alerte sur une fuite d’identités. Quels risques pour les voyageurs et comment se protéger ?",
-   "source": "zataz",
-   "sujet": false
-  },
-  {
    "titre": "☕️ Le magazine Newsweek attaque en justice OpenAI pour violation du copyright",
    "lien": "https://next.ink/brief-article/le-magazine-newsweek-attaque-en-justice-openai-pour-violation-du-copyright/",
    "date": "2026-12-18T15:22:00+00:00",
    "resume": "Encore une action en justice contre OpenAI concernant la violation du copyright. De nombreuses plaintes (ici, là ou encore ici) ont déjà été déposées contre diverses entreprises d’IA générative. Newsweek amène sa pierre…",
    "source": "next",
-   "sujet": false
-  },
-  {
-   "titre": "Alerte ZATAZ : attention à la fausse mise à jour Ledger",
-   "lien": "https://www.zataz.com/alerte-zataz-attention-a-la-fausse-mise-a-jour-ledger/",
-   "date": "2026-12-18T15:10:38+00:00",
-   "resume": "ZATAZ alerte sur une fausse mise à jour Ledger destinée à piéger les détenteurs de cryptomonnaies.",
-   "source": "zataz",
    "sujet": false
   },
   {
@@ -331,14 +363,6 @@
    "sujet": true
   },
   {
-   "titre": "Paiement en ligne : cloisonner pour mieux se protéger",
-   "lien": "https://www.zataz.com/paiement-en-ligne-cloisonner-pour-mieux-se-proteger/",
-   "date": "2026-12-18T13:31:00+00:00",
-   "resume": "Carte prépayée : cloisonnez vos paiements en ligne pour limiter votre exposition aux risques de fraude.",
-   "source": "zataz",
-   "sujet": false
-  },
-  {
    "titre": "Meta prépare Muse for Enterprise pour conquérir les grands comptes",
    "lien": "https://www.lemondeinformatique.fr/donnees-ia/meta-prepare-muse-for-enterprise-pour-conquerir-les-grands-comptes",
    "date": "2026-12-18T13:00:00+00:00",
@@ -408,14 +432,6 @@
    "date": "2026-12-18T10:07:59+00:00",
    "resume": "Broadcom a divulgué 13 vulnérabilités dans ses solutions de virtualisation, dont trois permettent d'exécuter du code sur le système hôte depuis une machine virtuelle. Si les correctifs déployés en novembre protègent…",
    "source": "lmi",
-   "sujet": false
-  },
-  {
-   "titre": "Cormeilles-en-Parisis : Majin diffuse 225 979 documents",
-   "lien": "https://www.zataz.com/cormeilles-en-parisis-majin-diffuse-225-979-documents/",
-   "date": "2026-12-18T10:06:09+00:00",
-   "resume": "Cyberattaque à Cormeilles-en-Parisis : Majin revendique la diffusion de 225 979 documents dérobés à la mairie.",
-   "source": "zataz",
    "sujet": false
   },
   {
@@ -489,22 +505,6 @@
    "resume": "Mistral AI a dévoilé le 17 décembre Mistral 5 Nano et Mistral 5 Flash, ses deux premiers modèles de cinquième génération, développés avec Nvidia et proposés en poids ouverts. Le premier fonctionne sur un seul GPU, le…",
    "source": "lmi",
    "sujet": true
-  },
-  {
-   "titre": "Windows 11 - Réinstaller via Windows Update vous permet de garder vos fichiers",
-   "lien": "https://korben.info/windows-11-mise-a-jour-echec-99.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-12-18T08:09:34+00:00",
-   "resume": "La mise à jour de décembre de Windows 11 échoue sur certains PC avec l'erreur 0x800f081f. La réinstallation proposée par Microsoft garde applications, fichiers et paramètres.",
-   "source": "korben",
-   "sujet": false
-  },
-  {
-   "titre": "Magnolia - Bientôt des certificats post-quantiques gratuits",
-   "lien": "https://korben.info/magnolia-ca-post-quantique.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-12-18T07:55:10+00:00",
-   "resume": "Geomys lance Magnolia, une autorité de certification post-quantique gratuite opérée depuis l'Europe. Aucun navigateur ne reconnaît encore ses certificats par défaut : ce que changent ces certificats Merkle, où en sont…",
-   "source": "korben",
-   "sujet": false
   },
   {
    "titre": "☕️ À cause d’une mise à jour, une réinstallation de Windows peut s’imposer",
