@@ -1,5 +1,5 @@
 {
- "miseAJour": "2026-12-20T12:28:17+00:00",
+ "miseAJour": "2026-12-20T21:42:01+00:00",
  "sources": [
   {
    "id": "nvidia",
@@ -82,6 +82,62 @@
   }
  ],
  "articles": [
+  {
+   "titre": "Qu'est-ce que je fais en ce moment ?",
+   "lien": "https://korben.info/now/?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-12-20T19:25:22+00:00",
+   "resume": "Dernière mise à jour : 20 décembre 2026 Bookmarkez cette page pour ne pas manquer mon actualité personnelle. NOËL APPROCHE ! (non pas lui) Et ici on a dû annuler tous nos plans pour cause de Covid... Ouin. Bref, cette…",
+   "source": "korben",
+   "sujet": false
+  },
+  {
+   "titre": "Anthropic restreint l'usage de Claude pour la recherche et l'entraînement des LLM",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-restreint-l-usage-de-claude-pour-la-recherche-et-l-entrainement-des-llm",
+   "date": "2026-12-20T18:12:57+00:00",
+   "resume": "Anthropic ralentit la progression des capacités de Claude en matière de conception et d'optimisation des grands modèles de langage. À partir du prochain Claude Opus, le fournisseur bloquera également certaines requêtes…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "Un patch pour détecter la nourriture avariée mieux que ne le ferait votre nez",
+   "lien": "https://korben.info/capteur-aliments-avaries.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-12-20T16:57:58+00:00",
+   "resume": "Des chercheurs de Caltech ont conçu un patch qui évalue en labo l'altération d'un aliment par simple contact. Sa capacité à repérer les pathogènes n'est pas démontrée : au réveillon, ce sont encore la DLC et la…",
+   "source": "korben",
+   "sujet": false
+  },
+  {
+   "titre": "Yuri's Revenge - Le jeu refait à l'octet près grâce à l'IA",
+   "lien": "https://korben.info/yuris-revenge-code-source-reconstruit.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-12-20T16:32:40+00:00",
+   "resume": "Pas un code officiel d'EA : une décompilation menée avec des agents Claude, fonction par fonction. L'exécutable identique exige les ressources de votre copie.",
+   "source": "korben",
+   "sujet": false
+  },
+  {
+   "titre": "SpannerCG ou CodeGraph - Quel graphe de code pour vos agents ?",
+   "lien": "https://korben.info/google-code-graph-agents-tokens.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-12-20T16:00:31+00:00",
+   "resume": "Google annonce jusqu'à 50 % de tokens en moins pour les agents de code avec SpannerCG, qui partage l'index d'une équipe dans Spanner, un service payant. En solo, CodeGraph a indexé et servi le même petit projet lors de…",
+   "source": "korben",
+   "sujet": false
+  },
+  {
+   "titre": "Bield - Pour gérer au même endroit vos machines Tailscale ou Headscale",
+   "lien": "https://korben.info/bield-tableau-de-bord-tailscale.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-12-20T15:43:49+00:00",
+   "resume": "Bield réunit l'état, la santé, le terminal et Docker de vos machines Tailscale ou Headscale. En échange, ses admins ont un shell sur chaque machine qu'il joint en SSH.",
+   "source": "korben",
+   "sujet": false
+  },
+  {
+   "titre": "OpenBattlenet - Un Battle.net libre sous Linux, à vos risques et périls",
+   "lien": "https://korben.info/openbattlenet-linux.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-12-20T15:11:22+00:00",
+   "resume": "Le créateur de GE-Proton publie un launcher Battle.net libre pour Linux. Il se passe de l'appli officielle, mais Blizzard ne l'autorise pas et votre compte reste exposé.",
+   "source": "korben",
+   "sujet": false
+  },
   {
    "titre": "Mortal Kombat Platinum - Reptile enfin jouable dans le MK de 92",
    "lien": "https://korben.info/mortal-kombat-platinum-remaster-fan.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
@@ -379,27 +435,11 @@
    "sujet": false
   },
   {
-   "titre": "macOS sur Raspberry Pi 5 - Le doute tombe, la lenteur reste",
-   "lien": "https://korben.info/projectmalum-macos-raspberry-pi-5.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-12-18T12:02:32+00:00",
-   "resume": "Jeff Geerling a fait démarrer macOS 27.2 sur son Raspberry Pi 5 avec Project Malum, à 1 ou 2 images par seconde au départ. Le nouvel installateur, qui exige un Mac Apple silicon, n'a pas encore été essayé sur un vrai…",
-   "source": "korben",
-   "sujet": false
-  },
-  {
    "titre": "☕️ Justice, logement, Dila… : des dizaines de domaines officiels sont « en maintenance »",
    "lien": "https://next.ink/brief-article/justice-logement-dila-des-dizaines-de-domaines-officiels-sont-en-maintenance/",
    "date": "2026-12-18T12:01:52+00:00",
    "resume": "Sans que l’on sache pourquoi, plus de soixante domaines en .gouv.fr sont actuellement en maintenance. Nous les avons testés individuellement, la liste est longue. C’est le cas de justice.gouv.fr/, logement.gouv.fr/,…",
    "source": "next",
-   "sujet": false
-  },
-  {
-   "titre": "Mes pages vues explosaient. Mais qui lisait vraiment le site ?",
-   "lien": "https://korben.info/meta-webindexer-stats-gonflees.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-12-18T10:47:01+00:00",
-   "resume": "Mon trafic grimpait, mes visiteurs uniques non. Une fois les robots vérifiés mis de côté, Meta-WebIndexer pesait à lui seul un tiers des pages servies. Voici comment faire le tri chez vous.",
-   "source": "korben",
    "sujet": false
   },
   {
@@ -419,35 +459,11 @@
    "sujet": true
   },
   {
-   "titre": "GPT 6-3 recolle les papiers déchiquetés d'Epstein",
-   "lien": "https://korben.info/epstein-papiers-dechiquetes-ia.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-12-18T10:17:45+00:00",
-   "resume": "Un développeur dit avoir replacé avec GPT-6.3 Astra 8 768 pièces des papiers déchiquetés d'Epstein. Son comparatif avec le FBI ne repose pas sur la même base, et des lamelles semblent mal placées.",
-   "source": "korben",
-   "sujet": false
-  },
-  {
    "titre": "VMware : trois failles critiques permettent de s'échapper d'une machine virtuelle",
    "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/vmware-trois-failles-critiques-permettent-de-s-echapper-d-une-machine-virtuelle",
    "date": "2026-12-18T10:07:59+00:00",
    "resume": "Broadcom a divulgué 13 vulnérabilités dans ses solutions de virtualisation, dont trois permettent d'exécuter du code sur le système hôte depuis une machine virtuelle. Si les correctifs déployés en novembre protègent…",
    "source": "lmi",
-   "sujet": false
-  },
-  {
-   "titre": "macOS livrait son trousseau Système à tout programme local qui en faisait la demande",
-   "lien": "https://korben.info/macos-securityd-cle-trousseau-systeme.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-12-18T09:54:11+00:00",
-   "resume": "Le service securityd remettait la clé maître du trousseau Système à n'importe quel programme local, sans mot de passe. Apple a corrigé la faille dans macOS 27.3 — et non, ce ne sont pas vos mots de passe Safari qui…",
-   "source": "korben",
-   "sujet": false
-  },
-  {
-   "titre": "Comment faire taire un créateur de contenu en 6 étapes",
-   "lien": "https://korben.info/faire-taire-createur-contenu-tuto.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-12-18T09:22:34+00:00",
-   "resume": "Un faux tuto pour apprenti dictateur : attendre la story de trop, sortir le bélier à 7 h, garder au chaud, puis couper le micro avant tout jugement. Parfaitement théorique, évidemment.",
-   "source": "korben",
    "sujet": false
   },
   {
@@ -483,28 +499,12 @@
    "sujet": false
   },
   {
-   "titre": "UnhobbleX - Le PhysX CPU passe au multicœur",
-   "lien": "https://korben.info/physx-cpu-multicoeur.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-12-18T08:34:23+00:00",
-   "resume": "Un outil open source répartit sur plusieurs cœurs le PhysX CPU de sept jeux comme Borderlands 2 ou Metro (hors Redux). Les gains affichés sont ceux de l'auteur, et c'est surtout sur Radeon ou Arc que ça change la donne.",
-   "source": "korben",
-   "sujet": false
-  },
-  {
    "titre": "Salesforce développe des agents IA capables d'améliorer ses propres modèles",
    "lien": "https://www.lemondeinformatique.fr/donnees-ia/salesforce-developpe-des-agents-ia-capables-d-ameliorer-ses-propres-modeles",
    "date": "2026-12-18T08:30:00+00:00",
    "resume": "Lors d'une conférence de presse à laquelle a assisté Le Monde Informatique, Salesforce a détaillé ses travaux sur l'automatisation de la R&D en intelligence artificielle, la sécurisation des conversations entre agents…",
    "source": "lmi",
    "sujet": false
-  },
-  {
-   "titre": "Mistral 5 Nano et Flash : Mistral AI s'attaque aux coûts d'inférence avec Nvidia",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/mistral-5-nano-et-flash-mistral-ai-s-attaque-aux-couts-d-inference-avec-nvidia",
-   "date": "2026-12-18T08:12:09+00:00",
-   "resume": "Mistral AI a dévoilé le 17 décembre Mistral 5 Nano et Mistral 5 Flash, ses deux premiers modèles de cinquième génération, développés avec Nvidia et proposés en poids ouverts. Le premier fonctionne sur un seul GPU, le…",
-   "source": "lmi",
-   "sujet": true
   },
   {
    "titre": "☕️ À cause d’une mise à jour, une réinstallation de Windows peut s’imposer",
