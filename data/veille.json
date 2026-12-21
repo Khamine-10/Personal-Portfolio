@@ -1,5 +1,5 @@
 {
- "miseAJour": "2026-12-21T05:48:00+00:00",
+ "miseAJour": "2026-12-21T15:36:58+00:00",
  "sources": [
   {
    "id": "nvidia",
@@ -82,6 +82,198 @@
   }
  ],
  "articles": [
+  {
+   "titre": "Fnac Darty victime d'une cyberattaque : les données personnelles de clients dérobées",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/fnac-darty-victime-d-une-cyberattaque-les-donnees-personnelles-de-clients-derobees",
+   "date": "2026-12-21T15:31:28+00:00",
+   "resume": "Le distributeur a confirmé l'extraction de données personnelles à la suite de l'exploitation d'une faille applicative sur l'un de ses serveurs. Les informations concernées comprennent les noms, prénoms, adresses…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "Entre 10 et 15 % des PC de l’Éducation nationale reposent sur un OS Linux ou macOS",
+   "lien": "https://next.ink/275047/entre-10-et-15-des-pc-de-leducation-nationale-reposent-sur-un-os-linux-ou-macos/",
+   "date": "2026-12-21T15:12:19+00:00",
+   "resume": "Un appel d’offres de solutions anti-malware et anti-spam du ministère de l’Éducation nationale révèle que les PC sous Windows ne représentent que 85 à 90 % de ses postes de travail. Il exclut par ailleurs un certain…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "Yann LeCun, Clément Delangue et Elon Musk contestent les restrictions de Claude sur la recherche en IA",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/les-restrictions-de-claude-sur-la-recherche-en-ia-provoquent-une-levee-de-boucliers",
+   "date": "2026-12-21T14:52:05+00:00",
+   "resume": "La décision d'Anthropic de restreindre les capacités de Claude pour la recherche et l'entraînement des grands modèles de langage suscite de vives réactions dans l'industrie de l'IA. Chercheurs et dirigeants…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "☕️ Meta met son agent IA Muse au service de la publicité ciblée",
+   "lien": "https://next.ink/brief-article/meta-met-son-agent-ia-muse-au-service-de-la-publicite-ciblee/",
+   "date": "2026-12-21T14:25:08+00:00",
+   "resume": "Aussi sûrement que l’eau mouille, Meta a bien l’intention de rentabiliser Muse : l’entreprise a dévoilé un connecteur pour exploiter les conversations avec l’agent IA et booster les publicités ciblées sur Facebook et…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "KORBEN DNS - Plus d'intermédiaire, résolvez vos DNS vous-même",
+   "lien": "https://korben.info/dns-local-unbound.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-12-21T13:54:23+00:00",
+   "resume": "KORBEN DNS fait tourner Unbound sur votre Mac, votre PC ou votre Linux pour résoudre les noms sans passer par le DNS du FAI ni par un DNS public. Filtres, noms privés, racine locale, et ce que ça ne cache pas au réseau.",
+   "source": "korben",
+   "sujet": false
+  },
+  {
+   "titre": "Comment un faux entretien d’embauche a permis de pirater 1Password",
+   "lien": "https://next.ink/274959/comment-un-faux-entretien-dembauche-a-permis-de-pirater-1password/",
+   "date": "2026-12-21T13:47:00+00:00",
+   "resume": "1Password a publié le post-mortem de l’incident de sécurité qui a exposé des données clients en novembre. Tout est parti d’un faux entretien d’embauche, suivi d’une série de défaillances dans les procédures de sécurité…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "Anthropic critiquée après l’annonce de restrictions sur l’utilisation de ses modèles en IA",
+   "lien": "https://next.ink/275053/anthropic-critiquee-apres-lannonce-de-restrictions-sur-lutilisation-de-ses-modeles-en-ia/",
+   "date": "2026-12-21T13:14:28+00:00",
+   "resume": "L’entreprise de Dario Amodei a annoncé restreindre l’utilisation de ses prochains modèles concernant la recherche en IA. Une décision qui suscite de vives critiques dans le milieu de la tech venant tant de Hugging Face…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "Puces IA : le Sénat américain renforce les contrôles à l'export après l'affaire Nvidia",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/puces-ia-le-senat-americain-renforce-les-controles-a-l-export-apres-l-affaire-nvidia",
+   "date": "2026-12-21T12:59:07+00:00",
+   "resume": "Le texte prévoit notamment une meilleure traçabilité des puces IA et davantage de restrictions sur les équipements de fabrication. Les fournisseurs européens, dont le néerlandais ASML, pourraient également être…",
+   "source": "lmi",
+   "sujet": true
+  },
+  {
+   "titre": "Intrusion chez l’hébergeur français alwaysdata, des secrets exposés",
+   "lien": "https://next.ink/275038/intrusion-chez-lhebergeur-francais-alwaysdata-des-secrets-exposes/",
+   "date": "2026-12-21T10:42:00+00:00",
+   "resume": "L’hébergeur français alwaysdata a signalé vendredi avoir été victime d’une intrusion dans ses systèmes. L’attaquant a pu accéder aux secrets inscrits dans les fichiers de configuration utilisés par les clients dans la…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "Cyberattaques du week-end : le préjudice d'Arkéa réévalué à 220 M€",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-du-week-end-le-prejudice-d-arkea-reevalue-a-220-m",
+   "date": "2026-12-21T10:41:09+00:00",
+   "resume": "Le parquet de Paris a revu à la hausse le montant du préjudice subi par Crédit Mutuel Arkéa. Le week-end des 19 et 20 décembre 2026 a également été marqué par des révélations sur des compromissions de données chez…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "Bouygues Telecom, Free et Orange officialisent le rachat de SFR pour 20,35 Md€",
+   "lien": "https://www.lemondeinformatique.fr/it-direction/bouygues-telecom-free-et-orange-officialisent-le-rachat-de-sfr-pour-20-35-md",
+   "date": "2026-12-21T10:26:59+00:00",
+   "resume": "Valorisé à 20,35 milliards d'euros, le projet prévoit également des garanties sociales pour les 8 000 salariés concernés. Sa réalisation reste conditionnée à l'approbation des autorités de régulation, avec une…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "☕️ Gain sur Polymarket de 430 000 $ : le soldat US reconnu coupable de fraude électronique",
+   "lien": "https://next.ink/brief-article/gain-sur-polymarket-de-430-000-le-soldat-us-reconnu-coupable-de-fraude-electronique/",
+   "date": "2026-12-21T10:15:30+00:00",
+   "resume": "En avril dernier, un soldat états-unien a été arrêté dans le cadre du pari sur la chute de Maduro, qui lui avait permis d’empocher 430 000 dollars sur Polymarket. Il était accusé, entre autres, d’avoir utilisé des…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "Nscale : un effondrement partiel fragilise le chantier de son datacenter destiné à Anthropic",
+   "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/nscale-un-effondrement-partiel-fragilise-le-chantier-de-son-datacenter-destine-a-anthropic",
+   "date": "2026-12-21T09:52:33+00:00",
+   "resume": "Le projet de datacenter de Nscale destiné à Anthropic connaît un nouveau revers. Après l'effondrement partiel d'une structure métallique en Virginie-Occidentale, le chantier fait face à des incertitudes financières qui…",
+   "source": "lmi",
+   "sujet": true
+  },
+  {
+   "titre": "Anthropic dévoile Rattle, un langage pour vérifier le code généré par l'IA",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-devoile-rattle-un-langage-pour-verifier-le-code-genere-par-l-ia",
+   "date": "2026-12-21T09:51:12+00:00",
+   "resume": "Ce langage inspiré de Rust associe contrats de programmation et preuves mathématiques pour vérifier la correction des applications jusqu'au code machine.",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "Leclerc, Carrefour Belgique, Yotpo : vague d’attaques sur les données des comptes fidélité",
+   "lien": "https://next.ink/275003/leclerc-carrefour-belgique-yotpo-vague-dattaques-sur-les-donnees-des-comptes-fidelite/",
+   "date": "2026-12-21T09:28:00+00:00",
+   "resume": "Les supermarchés Leclerc et Carrefour Belgique ont alerté samedi 19 décembre leurs clients au sujet d’attaques ayant entraîné l’exposition de données personnelles liées au compte fidélité de l’enseigne. Ces deux…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "☕️ Cyberattaque d’Arkéa : 9 personnes mises en examen, un vol réévalué à 220 millions d’euros",
+   "lien": "https://next.ink/brief-article/cyberattaque-darkea-9-personnes-mises-en-examen-un-vol-reevalue-a-220-millions-deuros/",
+   "date": "2026-12-21T09:05:19+00:00",
+   "resume": "On en sait un peu plus concernant la cyberattaque de Crédit mutuel Arkéa survenue il y a quelques semaines. 9 jeunes hommes et femmes âgés d’une vingtaine d’années, originaires de la région parisienne, ont été mises en…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "Pour Meredith Whittaker (Signal), les agents sont un danger pour la vie privée",
+   "lien": "https://next.ink/274881/pour-meredith-whittaker-signal-les-agents-sont-un-danger-pour-la-vie-privee/",
+   "date": "2026-12-21T08:42:00+00:00",
+   "resume": "Meredith Whittaker, présidente de la fondation Signal, a donné une interview à The Verge, dans laquelle elle s’est exprimée sur les dangers qui peuvent guetter l’application de messagerie, mais également les données en…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "Microsoft avance de deux ans son calendrier post-quantique",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-avance-de-deux-ans-son-calendrier-post-quantique",
+   "date": "2026-12-21T08:05:01+00:00",
+   "resume": "Les progrès de l'IA dans la recherche de faiblesses cryptographiques poussent Microsoft à revoir ses priorités de sécurité. L'éditeur vise désormais fin 2027 pour équiper ses produits et services critiques de mécanismes…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "☕️ [Màj] L’Afrinic retourne sous tutelle, après l’appel de Cloud Innovation",
+   "lien": "https://next.ink/brief-article/lafrinic-nest-plus-sous-tutelle/",
+   "date": "2026-12-21T08:02:00+00:00",
+   "resume": "Mise à jour le 21 décembre : alors que le 15 décembre dernier, l’AfriNIC se réjouissait de la fin de sa tutelle, cette joie a été douchée dès le lendemain quand le Registre Internet régional (RIR) a appris que Cloud…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "Saarbar - Le chien de garde de vos dépendances, chez vous",
+   "lien": "https://korben.info/saarbar-veille-vulnerabilites.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-12-21T08:00:00+00:00",
+   "resume": "J’ai fait passer Saarbar sur le code de mon nouveau projet : installation depuis les sources, accès en lecture seule au dépôt, sept avis remontés, et ce qu’il apporte face à npm audit et Dependabot.",
+   "source": "korben",
+   "sujet": false
+  },
+  {
+   "titre": "Quand les agents IA d'OpenAI commencent à faire société",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/quand-les-agents-ia-d-openai-commencent-a-faire-societe",
+   "date": "2026-12-21T07:41:19+00:00",
+   "resume": "Chargés d'optimiser des puces électroniques, plusieurs dizaines d'agents IA d'OpenAI ont progressivement délaissé une partie de leurs travaux pour composer de la musique, écrire des poèmes et organiser un mariage…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "Google serre la vis sur son moteur de recherche et sur les concurrents de Gemini",
+   "lien": "https://next.ink/274918/google-serre-la-vis-sur-son-moteur-de-recherche-et-sur-les-concurrents-de-gemini/",
+   "date": "2026-12-21T07:38:00+00:00",
+   "resume": "Google multiplie les restrictions d’accès à ses services. Les internautes qui ne sont pas connectés à leur compte doivent désormais se contenter de 30 résultats de recherche. Quant aux concurrents de Gemini, ils vont…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "☕️ TP-Link Systems change de nom pour se distinguer de son homonyme chinois",
+   "lien": "https://next.ink/brief-article/tp-link-systems-change-de-nom-pour-se-distinguer-de-son-homonyme-chinois/",
+   "date": "2026-12-21T07:14:00+00:00",
+   "resume": "Ne l’appelez plus TP-Link. L’entreprise change de nom et devient Arqorem, une salade grecque entre le mot « Archē » qui désigne une origine ou un principe premier, et « théorème ». Il s’agit de « [refléter] l’engagement…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "☕️ Chez Google, Helium chasse déjà Hydrogen",
+   "lien": "https://next.ink/brief-article/chez-google-helium-chasse-deja-hydrogen/",
+   "date": "2026-12-21T06:46:30+00:00",
+   "resume": "Chez Google, un élément chasse l’autre. Après Hydrogen lancé mi-novembre, voici déjà venir Helium, le nouveau modèle IA destiné aussi bien aux tâches du quotidien qu’aux usages intensifs, et il peut aussi gérer…",
+   "source": "next",
+   "sujet": false
+  },
   {
    "titre": "Qu'est-ce que je fais en ce moment ?",
    "lien": "https://korben.info/now/?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
@@ -283,30 +475,6 @@
    "sujet": false
   },
   {
-   "titre": "Comparatif géant d’une centaine d’IA pour coder en local : les petits modèles jusqu’à 5B",
-   "lien": "https://next.ink/268951/comparatif-geant-de-100-ia-pour-coder-en-local-on-debute-avec-les-modeles-jusqua-5b/",
-   "date": "2026-12-18T16:24:37+00:00",
-   "resume": "Next vous propose un comparatif géant d’une centaine de modèles d’IA génératives pour coder en local. Nous avons développé notre protocole maison, sur des exercices qui ne sont pas publiés sur Internet afin d’éviter la…",
-   "source": "next",
-   "sujet": false
-  },
-  {
-   "titre": "☕️ Mozilla permet d’installer la version que l’on souhaite de Firefox sur Linux",
-   "lien": "https://next.ink/brief-article/mozilla-permet-dinstaller-la-version-que-lon-souhaite-de-firefox-sur-linux/",
-   "date": "2026-12-18T16:17:00+00:00",
-   "resume": "Firefox est l’une des applications à avoir le plus rapidement mis en place un équivalent Snap sur Ubuntu. Au dam d’une partie des utilisateurs, qui reprochent à ce format de conteneur une lenteur au démarrage, une…",
-   "source": "next",
-   "sujet": false
-  },
-  {
-   "titre": "☕️ Google lance un modèle à poids ouverts en biomédecine",
-   "lien": "https://next.ink/brief-article/google-lance-un-modele-a-poids-ouverts-en-biomedecine/",
-   "date": "2026-12-18T16:02:00+00:00",
-   "resume": "On a beaucoup parlé des avancées de détection en imagerie médicale grâce à l’IA générative, même si on a pu observer que le revers de la médaille pouvait être une baisse des capacités de détection par le personnel…",
-   "source": "next",
-   "sujet": false
-  },
-  {
    "titre": "Nvidia renforce la surveillance des utilisateurs de ses puces chez les fournisseurs cloud",
    "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nvidia-renforce-la-surveillance-des-utilisateurs-de-ses-puces-chez-les-fournisseurs-cloud",
    "date": "2026-12-18T15:54:19+00:00",
@@ -315,27 +483,11 @@
    "sujet": true
   },
   {
-   "titre": "Télécoms : le grand démantèlement de l’empire de Patrick Drahi",
-   "lien": "https://next.ink/274857/telecoms-le-grand-demantelement-de-lempire-de-patrick-drahi/",
-   "date": "2026-12-18T15:46:00+00:00",
-   "resume": "L’empire de Patrick Drahi se réduit comme peau de chagrin, aussi bien aux États-Unis qu’en France. Le milliardaire s’apprête à perdre le contrôle d’Optimum, son câblo-opérateur américain croulant sous les dettes, tandis…",
-   "source": "next",
-   "sujet": false
-  },
-  {
    "titre": "hotd0g - Une faille iPhone ouvre vos photos aux apps piégées",
    "lien": "https://korben.info/hotd0g-faille-ios-siri-raccourcis.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
    "date": "2026-12-18T15:31:27+00:00",
    "resume": "Déposée sur GitHub avec son code le 11 décembre, la faille hotd0g permet à une app installée puis lancée de lire vos photos et les données des autres apps. Aucun correctif identifié pour l'instant.",
    "source": "korben",
-   "sujet": false
-  },
-  {
-   "titre": "☕️ Le magazine Newsweek attaque en justice OpenAI pour violation du copyright",
-   "lien": "https://next.ink/brief-article/le-magazine-newsweek-attaque-en-justice-openai-pour-violation-du-copyright/",
-   "date": "2026-12-18T15:22:00+00:00",
-   "resume": "Encore une action en justice contre OpenAI concernant la violation du copyright. De nombreuses plaintes (ici, là ou encore ici) ont déjà été déposées contre diverses entreprises d’IA générative. Newsweek amène sa pierre…",
-   "source": "next",
    "sujet": false
   },
   {
@@ -355,14 +507,6 @@
    "sujet": false
   },
   {
-   "titre": "Affaire NVIDIA : le ministre américain du Commerce sur le grill du Sénat",
-   "lien": "https://next.ink/274836/affaire-nvidia-le-ministre-americain-du-commerce-sur-le-grill-du-senat/",
-   "date": "2026-12-18T14:41:37+00:00",
-   "resume": "Après les auditions intenses du CEO de NVIDIA Jensen Huang, c’était au tour du ministre du Commerce, Howard Lutnick, de répondre aux questions des sénateurs américains. Pendant trois heures, il a nié avoir failli à sa…",
-   "source": "next",
-   "sujet": true
-  },
-  {
    "titre": "Vsora, la puce IA française qui veut bousculer Nvidia sur le marché de l'inférence",
    "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/vsora-la-puce-ia-francaise-qui-veut-bousculer-nvidia-sur-le-marche-de-l-inference",
    "date": "2026-12-18T14:37:28+00:00",
@@ -371,155 +515,11 @@
    "sujet": true
   },
   {
-   "titre": "Just the Links - L'extension de l'EFF qui vire les résumés IA",
-   "lien": "https://korben.info/eff-just-the-links-resumes-ia.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-12-18T14:24:19+00:00",
-   "resume": "L'EFF sort une extension libre qui retire les résumés IA de Google et Bing en modifiant l'adresse de recherche. Côté Google, l'astuce n'a rien d'officiel.",
-   "source": "korben",
-   "sujet": false
-  },
-  {
-   "titre": "Anthropic promet des millions aux biologistes pour prouver les hypothèses de Claude",
-   "lien": "https://next.ink/274706/anthropic-promet-des-millions-aux-biologistes-pour-prouver-les-hypotheses-de-claude/",
-   "date": "2026-12-18T14:18:35+00:00",
-   "resume": "L’entreprise de Dario et Daniela Amodei vient de mettre en ligne une liste d’hypothèses de recherche biologique créées avec l’aide de Claude, une manière d’influencer la recherche en biologie. Elle espère attirer les…",
-   "source": "next",
-   "sujet": false
-  },
-  {
-   "titre": "Test du SanDisk Extreme PRO V3, 2 To en USB4 pour les gros transferts",
-   "lien": "https://korben.info/test-du-sandisk-extreme-pro-v3-2-to-en-usb4-pour-les-gros-transferts.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-12-18T13:58:06+00:00",
-   "resume": "Le SanDisk Extreme PRO Portable SSD V3 en 2 To fonctionne en USB4 à 40 Gbit/s, avec des débits annoncés jusqu'à 4 000 Mo/s en lecture et 3 800 Mo/s en écriture, et environ 2 500 Mo/s constatés. Il pèse 65 g, est…",
-   "source": "korben",
-   "sujet": false
-  },
-  {
-   "titre": "[MàJ] Linux Mint 27 disponible : nouvelles applications, Cinnamon 6.8 et Ubuntu 26.04",
-   "lien": "https://next.ink/270777/linux-mint-27-beta-nouvelles-applications-cinnamon-6-8-et-ubuntu-26-04/",
-   "date": "2026-12-18T13:54:38+00:00",
-   "resume": "La version finale de Linux Mint 27 est disponible depuis peu, et avec elle une vaste modernisation de la base, qui passe à Ubuntu 26.04. Inaugurant une nouvelle convention de nommage, cette version 27, surnommée «…",
-   "source": "next",
-   "sujet": false
-  },
-  {
    "titre": "Régulation numérique : Meta débouté par la justice britannique face à Ofcom",
    "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/regulation-numerique-meta-deboute-par-la-justice-britannique-face-a-ofcom",
    "date": "2026-12-18T13:34:46+00:00",
    "resume": "Le groupe de Mark Zuckerberg a perdu son recours devant la Haute Cour de Londres contre Ofcom, le régulateur britannique des médias et des télécommunications.",
    "source": "lmi",
-   "sujet": false
-  },
-  {
-   "titre": "Data centers : l'explosion de la demande électrique menace la stabilité des réseaux",
-   "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/data-centers-l-explosion-de-la-demande-electrique-menace-la-stabilite-des-reseaux",
-   "date": "2026-12-18T13:33:24+00:00",
-   "resume": "L'essor des centres de données, alimenté par les besoins croissants de l’IA, met sous pression le réseau électrique américain. PJM, qui dessert près de 67 millions de personnes, envisage de pouvoir réduire…",
-   "source": "lmi",
-   "sujet": true
-  },
-  {
-   "titre": "Meta prépare Muse for Enterprise pour conquérir les grands comptes",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/meta-prepare-muse-for-enterprise-pour-conquerir-les-grands-comptes",
-   "date": "2026-12-18T13:00:00+00:00",
-   "resume": "Meta prévoit de lancer une version de son assistant IA destinée aux grandes entreprises au premier semestre 2027. Pour commercialiser et déployer ses technologies auprès des grands comptes, le groupe envisage de…",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
-   "titre": "Face aux progrès de l'IA, l'Anssi recommande de renforcer la cryptographie RSA et ECC",
-   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/face-aux-progres-de-l-ia-l-anssi-recommande-de-renforcer-la-cryptographie-rsa-et-ecc",
-   "date": "2026-12-18T12:03:45+00:00",
-   "resume": "Les progrès de la cryptanalyse assistée par intelligence artificielle conduisent l'Anssi à revoir ses recommandations. L'agence préconise désormais des paramètres d'au moins 384 bits pour les courbes elliptiques et des…",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
-   "titre": "☕️ Justice, logement, Dila… : des dizaines de domaines officiels sont « en maintenance »",
-   "lien": "https://next.ink/brief-article/justice-logement-dila-des-dizaines-de-domaines-officiels-sont-en-maintenance/",
-   "date": "2026-12-18T12:01:52+00:00",
-   "resume": "Sans que l’on sache pourquoi, plus de soixante domaines en .gouv.fr sont actuellement en maintenance. Nous les avons testés individuellement, la liste est longue. C’est le cas de justice.gouv.fr/, logement.gouv.fr/,…",
-   "source": "next",
-   "sujet": false
-  },
-  {
-   "titre": "LinkedIn enrichit ses abonnements Premium pour les entreprises",
-   "lien": "https://www.lemondeinformatique.fr/applications-developpement/linkedin-enrichit-ses-abonnements-premium-pour-les-entreprises",
-   "date": "2026-12-18T10:46:06+00:00",
-   "resume": "Le réseau social professionnel enrichit son offre Premium Company Page avec deux formules, Plus et Pro. Elles permettent aux entreprises de mettre en avant leurs dirigeants, de mesurer l’impact de leurs publications et…",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
-   "titre": "NVIDIA envisage de louer ses puces IA pour mieux en contrôler les usages",
-   "lien": "https://next.ink/274700/nvidia-envisage-de-louer-ses-puces-ia-pour-mieux-en-controler-les-usages/",
-   "date": "2026-12-18T10:30:17+00:00",
-   "resume": "NVIDIA évalue la possibilité de faire évoluer son modèle économique pour passer de la vente de puces à la location, avec une rémunération sous forme de partage de revenus. Initialement présentée comme une façon de…",
-   "source": "next",
-   "sujet": true
-  },
-  {
-   "titre": "VMware : trois failles critiques permettent de s'échapper d'une machine virtuelle",
-   "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/vmware-trois-failles-critiques-permettent-de-s-echapper-d-une-machine-virtuelle",
-   "date": "2026-12-18T10:07:59+00:00",
-   "resume": "Broadcom a divulgué 13 vulnérabilités dans ses solutions de virtualisation, dont trois permettent d'exécuter du code sur le système hôte depuis une machine virtuelle. Si les correctifs déployés en novembre protègent…",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
-   "titre": "Anthropic étend les capacités vocales de Claude",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-etend-les-capacites-vocales-de-claude",
-   "date": "2026-12-18T09:13:52+00:00",
-   "resume": "Au menu, dictée directement dans les applications, traduction orale en 50 langues et exécution de tâches complexes à la voix. Mais les offres Team et Enterprise restent pour l'instant à l'écart de certaines nouveautés.",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
-   "titre": "Amazon adapte sa logistique pour livrer des produits frais le jour même en Île-de-France",
-   "lien": "https://www.lemondeinformatique.fr/it-direction/amazon-adapte-sa-logistique-pour-livrer-des-produits-frais-le-jour-meme-en-ile-de-france",
-   "date": "2026-12-18T09:04:07+00:00",
-   "resume": "Amazon étend son offre alimentaire en Île-de-France aux produits frais et surgelés, livrés le jour même dans la même commande que ses autres articles. Pour y parvenir, le géant du e-commerce a adapté ses opérations…",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
-   "titre": "Puces IA : Huawei vise plus de deux millions d'Ascend en 2027 malgré la pénurie de mémoire HBM",
-   "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/puces-ia-huawei-vise-plus-de-deux-millions-d-ascend-en-2027-malgre-la-penurie-de-memoire-hbm",
-   "date": "2026-12-18T08:45:00+00:00",
-   "resume": "Huawei ambitionne de doubler ses livraisons de processeurs d'intelligence artificielle en 2027 pour gagner du terrain face à Nvidia en Chine. La pénurie de mémoire HBM et les restrictions américaines sur les…",
-   "source": "lmi",
-   "sujet": true
-  },
-  {
-   "titre": "Exploration spatiale : l’Europe veut renforcer son indépendance, sans lâcher ses alliés",
-   "lien": "https://next.ink/274516/exploration-spatiale-leurope-veut-renforcer-son-independance-sans-lacher-ses-allies/",
-   "date": "2026-12-18T08:35:12+00:00",
-   "resume": "Dans ces temps budgétaires difficiles pour la recherche, le budget de l’Agence spatiale européenne pour 2027 a été conforté par ses pays membres. L’agence en a profité pour faire valider par les États une réallocation…",
-   "source": "next",
-   "sujet": false
-  },
-  {
-   "titre": "Salesforce développe des agents IA capables d'améliorer ses propres modèles",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/salesforce-developpe-des-agents-ia-capables-d-ameliorer-ses-propres-modeles",
-   "date": "2026-12-18T08:30:00+00:00",
-   "resume": "Lors d'une conférence de presse à laquelle a assisté Le Monde Informatique, Salesforce a détaillé ses travaux sur l'automatisation de la R&D en intelligence artificielle, la sécurisation des conversations entre agents…",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
-   "titre": "☕️ À cause d’une mise à jour, une réinstallation de Windows peut s’imposer",
-   "lien": "https://next.ink/brief-article/a-cause-dune-mise-a-jour-une-reinstallation-de-windows-peut-simposer/",
-   "date": "2026-12-18T07:49:33+00:00",
-   "resume": "Le dernier Patch Tuesday, apparu le 8 décembre dans Windows Update, ne passe pas chez tout le monde. Chez un petit nombre de personnes, l’installation échoue sur Windows 11. Microsoft a reconnu le problème le 11…",
-   "source": "next",
-   "sujet": false
-  },
-  {
-   "titre": "Nintendo ne veut plus de n’importe quoi dans son eShop",
-   "lien": "https://next.ink/274688/nintendo-ne-veut-plus-de-nimporte-quoi-dans-son-eshop/",
-   "date": "2026-12-18T07:08:00+00:00",
-   "resume": "Quiconque s’étant déjà rendu sur l’eShop ces derniers temps a pu se rendre compte à quel point la boutique de Nintendo est infestée de jeux d’une qualité très médiocre et de clones de titres existants, souvent générés…",
-   "source": "next",
    "sujet": false
   },
   {
