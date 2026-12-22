@@ -1,5 +1,5 @@
 {
- "miseAJour": "2026-12-21T15:36:58+00:00",
+ "miseAJour": "2026-12-22T00:43:19+00:00",
  "sources": [
   {
    "id": "nvidia",
@@ -82,6 +82,166 @@
   }
  ],
  "articles": [
+  {
+   "titre": "Ivanti ITSM : le Cloud suspendu après un vol d’identifiants, des tenants Microsoft 365 visés",
+   "lien": "https://www.it-connect.fr/ivanti-itsm-cyberattaque-microsoft-365/",
+   "date": "2026-12-22T00:39:00+00:00",
+   "resume": "Ivanti a suspendu son service ITSM dans le Cloud. Suite à une cyberattaque, des identifiants de clients ont été dérobés et utilisés contre Microsoft 365.",
+   "source": "itconnect",
+   "sujet": false
+  },
+  {
+   "titre": "Telegram : 7,6 millions de données sur les cadeaux échangés",
+   "lien": "https://www.zataz.com/telegram-76-millions-de-donnees-sur-les-cadeaux-echanges/",
+   "date": "2026-12-22T00:07:00+00:00",
+   "resume": "Telegram : 7,6 millions d'enregistrements exposent les échanges de cadeaux numériques entre utilisateurs.",
+   "source": "zataz",
+   "sujet": false
+  },
+  {
+   "titre": "ShinyHunters : les révélations de la justice néerlandaise",
+   "lien": "https://www.zataz.com/shinyhunters-les-revelations-de-la-justice-neerlandaise/",
+   "date": "2026-12-21T23:38:19+00:00",
+   "resume": "ShinyHunters : un \"chef\" soupçonné de cyberattaques, de projets d'assassinat et d'une guerre de pouvoir.",
+   "source": "zataz",
+   "sujet": false
+  },
+  {
+   "titre": "Rattle : Anthropic dévoile un langage inspiré de Rust, mais pour quoi faire ?",
+   "lien": "https://www.it-connect.fr/anthropic-rattle-langage-programmation-rust/",
+   "date": "2026-12-21T23:32:52+00:00",
+   "resume": "Anthropic a publié Rattle, un langage open source inspiré de Rust, conçu pour prouver mathématiquement que le code respecte son contrat.",
+   "source": "itconnect",
+   "sujet": false
+  },
+  {
+   "titre": "Cyberattaque : les données d’AlphaTango dérobées",
+   "lien": "https://www.zataz.com/alphatango/",
+   "date": "2026-12-21T23:11:33+00:00",
+   "resume": "AlphaTango piraté : les données personnelles, techniques et géographiques des exploitants de drones exposées.",
+   "source": "zataz",
+   "sujet": false
+  },
+  {
+   "titre": "GPT-6.2 Cyber : l’IA d’OpenAI patche des firmwares sans avoir le code source",
+   "lien": "https://www.it-connect.fr/openai-gpt-6-2-cyber-firmwares/",
+   "date": "2026-12-21T22:34:02+00:00",
+   "resume": "GPT-6.2 Cyber, la nouvelle IA d'OpenAI spécialisée en cybersécurité, trouve des failles dans des firmwares et les corrige sans le code source.",
+   "source": "itconnect",
+   "sujet": false
+  },
+  {
+   "titre": "ShinyHunters : deux Français inculpés aux États-Unis",
+   "lien": "https://www.zataz.com/shinyhunters-deux-francais-inculpes-aux-etats-unis/",
+   "date": "2026-12-21T21:46:33+00:00",
+   "resume": "ShinyHunters : deux Français inculpés aux États-Unis pour piratage, extorsion et exploitation de BreachForums.",
+   "source": "zataz",
+   "sujet": false
+  },
+  {
+   "titre": "Linux 7.4 : Binder en Rust, ext4 plus rapide, fin d’Hyper-V 2012… Découvrez les nouveautés !",
+   "lien": "https://www.it-connect.fr/linux-7-4-nouveautes-rust-binder-ext4/",
+   "date": "2026-12-21T21:19:00+00:00",
+   "resume": "Linux 7.4 est disponible : le pilote Binder d'Android passe entièrement à Rust, ext4 accélère et Hyper-V 2012 est abandonné. Voici l'essentiel.",
+   "source": "itconnect",
+   "sujet": false
+  },
+  {
+   "titre": "NetBird protège ses tunnels WireGuard avec un échange de clés post-quantique (ML-KEM)",
+   "lien": "https://www.it-connect.fr/netbird-ml-kem-post-quantique-wireguard/",
+   "date": "2026-12-21T20:28:07+00:00",
+   "resume": "NetBird 0.85 ajoute un échange de clés post-quantique ML-KEM à ses tunnels WireGuard. Voici comment activer cette option et ses limites actuelles.",
+   "source": "itconnect",
+   "sujet": false
+  },
+  {
+   "titre": "Apache et mod_php : deux failles critiques vieilles de plus de 20 ans corrigées dans PHP",
+   "lien": "https://www.it-connect.fr/faille-php-mod-php-cve-2026-151113-cve-2026-150630/",
+   "date": "2026-12-21T19:07:00+00:00",
+   "resume": "Deux failles critiques de mod_php (CVE-2026-151113 et CVE-2026-150630) sont corrigées dans PHP. Voici comment savoir si votre serveur Apache est concerné.",
+   "source": "itconnect",
+   "sujet": false
+  },
+  {
+   "titre": "Proton Translate : le traducteur gratuit et sans logs de Proton face à Google Traduction et DeepL",
+   "lien": "https://www.it-connect.fr/proton-translate-traducteur-ia-gratuit/",
+   "date": "2026-12-21T18:10:00+00:00",
+   "resume": "Proton lance Proton Translate, un traducteur gratuit basé sur son IA Lumo, utilisable sans compte et sans logs. Découvrez cette alternative à DeepL et Google.",
+   "source": "itconnect",
+   "sujet": false
+  },
+  {
+   "titre": "Cyberattaques en série contre des médias et la Commission de la carte de presse",
+   "lien": "https://next.ink/275111/cyberattaques-en-serie-contre-des-medias-et-la-commission-de-la-carte-de-presse/",
+   "date": "2026-12-21T18:01:51+00:00",
+   "resume": "Plusieurs cyberattaques ont été menées ces derniers jours contre des médias en ligne, d’abord contre Les Jours, média connu pour sa critique du système Bolloré, puis contre le JDD, propriété du même Bolloré, dont la…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "Keycloak : la faille critique CVE-2026-127227 serait exploitée pour pirater des comptes",
+   "lien": "https://www.it-connect.fr/keycloak-cve-2026-127227-faille-exploitee/",
+   "date": "2026-12-21T17:30:53+00:00",
+   "resume": "La faille critique CVE-2026-127227 permet de prendre le contrôle de comptes Keycloak, admins compris, sans mot de passe ni MFA. Voici l'essentiel à savoir.",
+   "source": "itconnect",
+   "sujet": false
+  },
+  {
+   "titre": "Carte de presse - Une fuite expose adresses et pseudos de journalistes",
+   "lien": "https://korben.info/fuite-ccijp-carte-de-presse.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-12-21T17:04:29+00:00",
+   "resume": "Publiée le 21 décembre sur un forum, une base attribuée à la CCIJP relie noms, pseudonymes, adresses et numéros de carte de presse. ZATAZ en authentifie une partie.",
+   "source": "korben",
+   "sujet": false
+  },
+  {
+   "titre": "NAS Synology : comment le connecter à un réseau NetBird avec Docker ?",
+   "lien": "https://www.it-connect.fr/netbird-synology-client-docker/",
+   "date": "2026-12-21T17:01:35+00:00",
+   "resume": "Installez le client NetBird sur un NAS Synology avec Docker : module TUN, setup key, accès à DSM sans port ouvert et NAS en routing peer.",
+   "source": "itconnect",
+   "sujet": false
+  },
+  {
+   "titre": "Neuf mises en examen dans le piratage du Crédit Mutuel Arkéa",
+   "lien": "https://www.zataz.com/piratage-du-credit-mutuel-arkea-neuf-mises-en-examen/",
+   "date": "2026-12-21T16:25:33+00:00",
+   "resume": "Piratage du Crédit Mutuel Arkéa : neuf mises en examen. Des pirates d'à peine 20 ans, spécialistes de la crypto.",
+   "source": "zataz",
+   "sujet": false
+  },
+  {
+   "titre": "Interdiction des réseaux sociaux aux mineurs : l’avis mitigé du Conseil d’État",
+   "lien": "https://next.ink/275088/interdiction-des-reseaux-sociaux-aux-mineurs-lavis-mitige-du-conseil-detat/",
+   "date": "2026-12-21T16:04:00+00:00",
+   "resume": "Si Emmanuel Macron « ne lâche rien » concernant sa volonté d’imposer une loi française sur l’interdiction des réseaux sociaux aux mineurs, l’avis du Conseil d’État sur le nouveau projet est mitigé mais pourrait se…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "Le PDG de Microsoft alerte sur le coût croissant de la cybersécurité face à l'IA",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/le-pdg-de-microsoft-alerte-sur-le-cout-croissant-de-la-cybersecurite-face-a-l-ia",
+   "date": "2026-12-21T16:00:57+00:00",
+   "resume": "Le développement de l'IA facilite la découverte et l'exploitation des vulnérabilités informatiques, accélérant le rythme des cyberattaques. Le patron de Microsoft appelle les acteurs de l'IA à renforcer les capacités de…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "Carte de presse : une fuite menace les journalistes",
+   "lien": "https://www.zataz.com/carte-de-presse-une-fuite-menace-les-journalistes/",
+   "date": "2026-12-21T15:45:30+00:00",
+   "resume": "Fuite de données de la CCIJP : 156 242 personnes exposées et de nouveaux risques pour les journalistes français.",
+   "source": "zataz",
+   "sujet": false
+  },
+  {
+   "titre": "Avec GPT-Ada, OpenAI réserve ses modèles d'IA de pointe à des partenaires sélectionnés",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/avec-gpt-ada-openai-reserve-ses-modeles-d-ia-de-pointe-a-des-partenaires-selectionnes",
+   "date": "2026-12-21T15:37:27+00:00",
+   "resume": "OpenAI lance Voyager, un programme donnant à certaines entreprises et organisations de recherche accès à ses modèles d'IA les plus avancés avant leur éventuelle commercialisation. Les premières expérimentations de…",
+   "source": "lmi",
+   "sujet": false
+  },
   {
    "titre": "Fnac Darty victime d'une cyberattaque : les données personnelles de clients dérobées",
    "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/fnac-darty-victime-d-une-cyberattaque-les-donnees-personnelles-de-clients-derobees",
@@ -275,6 +435,14 @@
    "sujet": false
   },
   {
+   "titre": "Menace associée aux environnements agentiques offensifs et recommandations (21 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-011/",
+   "date": "2026-12-21T00:00:00+00:00",
+   "resume": "Les membres du Centre de Coordination des Crises Cyber (C4*) ont connaissance de plusieurs incidents de sécurité liés à l’utilisation par les attaquants d’outils exploitant le potentiel de l’intelligence artificielle…",
+   "source": "certfr",
+   "sujet": false
+  },
+  {
    "titre": "Qu'est-ce que je fais en ce moment ?",
    "lien": "https://korben.info/now/?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
    "date": "2026-12-20T19:25:22+00:00",
@@ -387,70 +555,6 @@
    "sujet": false
   },
   {
-   "titre": "Leocare piraté : les données d’assurés dérobées",
-   "lien": "https://www.zataz.com/leocare-pirate-les-donnees-dassures-derobees/",
-   "date": "2026-12-19T13:38:13+00:00",
-   "resume": "Leocare victime d'un piratage : données personnelles, IBAN et immatriculations dérobés.",
-   "source": "zataz",
-   "sujet": false
-  },
-  {
-   "titre": "Jacquie et Michel : deux fuites affichées !",
-   "lien": "https://www.zataz.com/jacquie-et-michel-deux-fuites-affichees/",
-   "date": "2026-12-19T13:05:38+00:00",
-   "resume": "Jacquie et Michel : deux fuites revendiquées, avec des risques de sextorsion.",
-   "source": "zataz",
-   "sujet": false
-  },
-  {
-   "titre": "Auchan et Waltio : la vengeance d’un pirate informatique",
-   "lien": "https://www.zataz.com/pirate-informatique-waltio-auchan/",
-   "date": "2026-12-19T12:51:40+00:00",
-   "resume": "Pirate informatique : Auchan et Waltio voient leurs données ressurgir, sur fond de règlement de comptes.",
-   "source": "zataz",
-   "sujet": false
-  },
-  {
-   "titre": "Flock : au pied l’IA !",
-   "lien": "https://next.ink/274925/flock-au-pied-lia/",
-   "date": "2026-12-19T12:37:00+00:00",
-   "resume": "Amodei ne manque pas de mordant pour vendre sa portée de modèles, même si tout le monde s’inquiète encore et toujours que la marmaille numérique un tantinet joueuse ne se fasse la malle, au point que même Microsoft se…",
-   "source": "next",
-   "sujet": false
-  },
-  {
-   "titre": "Magic Box : quand les pirates jouent à la boîte mystère",
-   "lien": "https://www.zataz.com/magic-box-quand-les-pirates-jouent-a-la-boite-mystere/",
-   "date": "2026-12-19T12:29:11+00:00",
-   "resume": "Magic box : une boîte mystère cybercriminelle expose des données personnelles.",
-   "source": "zataz",
-   "sujet": false
-  },
-  {
-   "titre": "Banque alimentaire : une fuite de données revendiquée",
-   "lien": "https://www.zataz.com/banque-alimentaire-pirate/",
-   "date": "2026-12-19T11:42:24+00:00",
-   "resume": "Une fuite présumée expose des données personnelles et sociales attribuées aux bénéficiaires de la Banque alimentaire.",
-   "source": "zataz",
-   "sujet": false
-  },
-  {
-   "titre": "Manifestations : les réseaux sociaux sous surveillance",
-   "lien": "https://www.zataz.com/manifestations-les-reseaux-sociaux-sous-surveillance/",
-   "date": "2026-12-19T11:19:45+00:00",
-   "resume": "Manifestations du 19 décembre : comment le cyber-renseignement détecte les appels à la violence sur les réseaux sociaux.",
-   "source": "zataz",
-   "sujet": false
-  },
-  {
-   "titre": "Rachat de SFR : engagements signés, y compris avec les syndicats",
-   "lien": "https://next.ink/274965/rachat-de-sfr-engagements-signes-y-compris-avec-les-syndicats/",
-   "date": "2026-12-19T09:07:37+00:00",
-   "resume": "Une nouvelle étape importante est franchie dans la vente de SFR (2e opérateur français) avec la signature de deux accords. Le premier engageant avec Bouygues Telecom, Free et Orange pour les activités télécoms, le…",
-   "source": "next",
-   "sujet": false
-  },
-  {
    "titre": "Origami Studio est libre, mais pas encore dispo ailleurs que sous Mac",
    "lien": "https://korben.info/origami-studio-open-source.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
    "date": "2026-12-19T07:30:08+00:00",
@@ -496,30 +600,6 @@
    "date": "2026-12-18T15:04:25+00:00",
    "resume": "TableTop-Beamer anime vos plateaux avec un projecteur courte focale au plafond, un Raspberry Pi et un PC sous Linux ou Windows. Caméra et adversaire IA sont réservés à Nemesis et Nemesis: Lockdown.",
    "source": "korben",
-   "sujet": false
-  },
-  {
-   "titre": "Enshittification Index - Quand les services web empirent",
-   "lien": "https://korben.info/everything-is-shit-now-enshittification.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-12-18T14:49:21+00:00",
-   "resume": "Un site recense 477 dégradations de services en ligne, datées et sourcées avec des liens d'archives. Six fiches tirées au hasard tiennent face à leurs sources.",
-   "source": "korben",
-   "sujet": false
-  },
-  {
-   "titre": "Vsora, la puce IA française qui veut bousculer Nvidia sur le marché de l'inférence",
-   "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/vsora-la-puce-ia-francaise-qui-veut-bousculer-nvidia-sur-le-marche-de-l-inference",
-   "date": "2026-12-18T14:37:28+00:00",
-   "resume": "Basée à Meudon, la jeune pousse française Vsora prépare la commercialisation de Jotunn8, un processeur conçu pour accélérer l'inférence IA dans les data centers. Soutenue par plusieurs investisseurs et désormais…",
-   "source": "lmi",
-   "sujet": true
-  },
-  {
-   "titre": "Régulation numérique : Meta débouté par la justice britannique face à Ofcom",
-   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/regulation-numerique-meta-deboute-par-la-justice-britannique-face-a-ofcom",
-   "date": "2026-12-18T13:34:46+00:00",
-   "resume": "Le groupe de Mark Zuckerberg a perdu son recours devant la Haute Cour de Londres contre Ofcom, le régulateur britannique des médias et des télécommunications.",
-   "source": "lmi",
    "sujet": false
   },
   {
@@ -651,78 +731,6 @@
    "sujet": false
   },
   {
-   "titre": "Sécurité Active Directory : 7 bonnes résolutions pour 2027 à mettre en œuvre dès maintenant",
-   "lien": "https://www.it-connect.fr/securite-active-directory-resolutions-2027/",
-   "date": "2026-12-16T16:24:13+00:00",
-   "resume": "Audit, mots de passe compromis, retour de congés, helpdesk, onboarding : 7 actions concrètes pour sécuriser votre Active Directory avant de démarrer 2027.",
-   "source": "itconnect",
-   "sujet": false
-  },
-  {
-   "titre": "Bon plan Noël 2026 : jusqu’à 60 € de remise sur les serrures connectées WELOCK",
-   "lien": "https://www.it-connect.fr/bon-plan-welock-noel-nouvel-an-2026/",
-   "date": "2026-12-16T16:00:00+00:00",
-   "resume": "Pour les fêtes, WELOCK propose jusqu'à 60 € de remise sur trois serrures connectées : U81, ToucA51 Pro et PCB41 Plus. Codes promo, prix et conseils de choix.",
-   "source": "itconnect",
-   "sujet": false
-  },
-  {
-   "titre": "Sysmon : Microsoft réécrit son outil de journalisation en Rust avec l’aide de l’IA",
-   "lien": "https://www.it-connect.fr/sysmon-15-3-rust-sysinternals/",
-   "date": "2026-12-16T15:17:26+00:00",
-   "resume": "Sysmon 15.3 repose sur une nouvelle implémentation en Rust, réalisée en grande partie avec l'IA agentique. D'autres outils Sysinternals suivront.",
-   "source": "itconnect",
-   "sujet": false
-  },
-  {
-   "titre": "NIS 2 : la loi Résilience est définitivement adoptée, voici ce qui attend plus de 15 000 organisations",
-   "lien": "https://www.it-connect.fr/nis-2-loi-resilience-adoptee/",
-   "date": "2026-12-16T11:12:00+00:00",
-   "resume": "Le Parlement a définitivement adopté la loi Résilience, qui transpose NIS 2 avec plus de deux ans de retard. Qui est concerné et que faire ? Voici l'essentiel.",
-   "source": "itconnect",
-   "sujet": false
-  },
-  {
-   "titre": "Le top du mini-PC chez VZMORE : les offres de Noël jusqu’à -27 % sur l’iX9 Max et l’AX9 Max",
-   "lien": "https://www.it-connect.fr/bon-plan-vzmore-ix9-max-ax9-max-noel-2026/",
-   "date": "2026-12-16T10:35:02+00:00",
-   "resume": "Pour Noël, le mini PC VZMORE iX9 Max passe à 839,16 € au lieu de 1 149 € (-27 %) et l'AX9 Max descend à 1 310 €. Voici les codes promo à utiliser sur Amazon.",
-   "source": "itconnect",
-   "sujet": false
-  },
-  {
-   "titre": "NemesIIS Autohunt : ce ver informatique pirate tout seul les serveurs IIS non patchés",
-   "lien": "https://www.it-connect.fr/nemesiis-autohunt-ver-serveurs-iis/",
-   "date": "2026-12-16T06:58:00+00:00",
-   "resume": "NemesIIS Autohunt, un ver repéré par ESET, exploite la faille CVE-2026-142748 pour pirater les serveurs IIS. La France fait partie de ses cibles prioritaires.",
-   "source": "itconnect",
-   "sujet": false
-  },
-  {
-   "titre": "Lyria 4 : Google veut faire de son IA un vrai producteur de musique",
-   "lien": "https://www.it-connect.fr/lyria-4-google-ia-musique/",
-   "date": "2026-12-16T06:29:00+00:00",
-   "resume": "Lyria 4, le nouveau modèle d'IA musique de Google, compose à partir de vos enregistrements et retouche un seul passage d'un morceau. Voici les nouveautés.",
-   "source": "itconnect",
-   "sujet": false
-  },
-  {
-   "titre": "ONLYOFFICE Workspace : la faille CVE-2026-142119 est exploitée pour pirater les serveurs Linux",
-   "lien": "https://www.it-connect.fr/cve-2026-142119-onlyoffice-workspace-faille-exploitee/",
-   "date": "2026-12-16T05:53:40+00:00",
-   "resume": "La faille CVE-2026-142119 d'ONLYOFFICE Workspace permet d'exécuter des commandes sans authentification sous Linux. Elle est exploitée : voici comment réagir.",
-   "source": "itconnect",
-   "sujet": false
-  },
-  {
-   "titre": "Alimentation d’un PC : pourquoi le nombre de watts ne suffit pas à dimensionner",
-   "lien": "https://www.it-connect.fr/alimentation-pc-watts-dimensionner/",
-   "date": "2026-12-16T05:00:00+00:00",
-   "resume": "Pics transitoires, norme ATX 3.1, rendement 80 PLUS, protections : pourquoi le nombre de watts ne suffit pas pour choisir l'alimentation de votre PC.",
-   "source": "itconnect",
-   "sujet": false
-  },
-  {
    "titre": "Vulnérabilité dans Oracle Database Server (Oracle24Shell) (16 décembre 2026)",
    "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1739/",
    "date": "2026-12-16T00:00:00+00:00",
@@ -767,14 +775,6 @@
    "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1737/",
    "date": "2026-12-14T00:00:00+00:00",
    "resume": "De multiples vulnérabilités ont été découvertes dans Xen. Elles permettent à un attaquant de provoquer un déni de service à distance.",
-   "source": "certfr",
-   "sujet": false
-  },
-  {
-   "titre": "Multiples vulnérabilités dans le noyau Linux de Debian (11 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1725/",
-   "date": "2026-12-11T00:00:00+00:00",
-   "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian. Elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et un déni de…",
    "source": "certfr",
    "sujet": false
   },
