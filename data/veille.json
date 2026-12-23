@@ -1,5 +1,5 @@
 {
- "miseAJour": "2026-12-23T13:56:21+00:00",
+ "miseAJour": "2026-12-23T23:05:50+00:00",
  "sources": [
   {
    "id": "nvidia",
@@ -82,6 +82,118 @@
   }
  ],
  "articles": [
+  {
+   "titre": "Télé Noël - Entourez vos films au stylo comme avant l'an 2000",
+   "lien": "https://korben.info/telenoel-magazine-tele-noel.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-12-23T22:43:58+00:00",
+   "resume": "Télé Noël remet le magazine télé à 7,50 F dans votre navigateur, avec les programmes des vacances 2026, un Minitel et 164 secrets. Pensez juste à recontrôler l'horaire le jour même.",
+   "source": "korben",
+   "sujet": false
+  },
+  {
+   "titre": "Microsoft Edge pourra synchroniser vos mots de passe avec Copilot à partir de janvier 2027",
+   "lien": "https://www.it-connect.fr/edge-copilot-synchronisation-mots-de-passe/",
+   "date": "2026-12-23T21:17:24+00:00",
+   "resume": "Microsoft va proposer de synchroniser les mots de passe d'Edge avec l'application Copilot dès mi-janvier 2027. Voici les réglages à vérifier en entreprise.",
+   "source": "itconnect",
+   "sujet": false
+  },
+  {
+   "titre": "Un employé de Tailscale bricole un client pour Windows 98",
+   "lien": "https://korben.info/tailscale-windows-98-hack-week.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-12-23T18:38:38+00:00",
+   "resume": "TS98 a été montré pendant la Hack Week de Tailscale, sans lien de téléchargement. Mais vous pouvez déjà joindre un vieux PC autrement.",
+   "source": "korben",
+   "sujet": false
+  },
+  {
+   "titre": "Noyau Linux : 548 CVE publiées en une journée, dont une faille vieille de 14 ans",
+   "lien": "https://www.it-connect.fr/noyau-linux-548-cve-faille-tun-cve-2026-146388/",
+   "date": "2026-12-23T18:20:00+00:00",
+   "resume": "548 CVE pour le noyau Linux en une seule journée, dont une faille vieille de 14 ans dans TUN et un bug iSCSI. Voici les versions à installer.",
+   "source": "itconnect",
+   "sujet": false
+  },
+  {
+   "titre": "Des centaines de fuites de données en 2026, annus horribilis de la cybersécurité",
+   "lien": "https://next.ink/275357/des-centaines-de-fuites-de-donnees-en-2026-annus-horribilis-de-la-cybersecurite/",
+   "date": "2026-12-23T17:05:08+00:00",
+   "resume": "En 2026, des centaines de services (au bas mot) ont été piratés et des centaines de millions de données personnelles dérobées. Difficile d’être précis entre les pirates qui ont tendance à gonfler les chiffres et les…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "Claude Code : comment connecter votre compte Canva via MCP ?",
+   "lien": "https://www.it-connect.fr/claude-code-comment-connecter-votre-compte-canva-via-mcp/",
+   "date": "2026-12-23T17:00:00+00:00",
+   "resume": "Envie de créer des designs Canva depuis votre terminal ? Suivez ce guide pour configurer le serveur MCP officiel avec Claude Code.",
+   "source": "itconnect",
+   "sujet": false
+  },
+  {
+   "titre": "Les vrais experts de Grammarly obtiennent réparation pour leurs doubles IA",
+   "lien": "https://next.ink/275453/les-vrais-experts-de-grammarly-obtiennent-reparation-pour-leurs-doubles-ia/",
+   "date": "2026-12-23T16:34:09+00:00",
+   "resume": "Grammarly, le correcteur grammatical et orthographique en ligne, a accepté un accord à l’amiable avec des auteurs spoliés par sa fonction de révision de textes par IA. L’entreprise va débourser jusqu’à 3,5 millions de…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "Nvidia prépare une direction collégiale en cas de départ de Jensen Huang",
+   "lien": "https://www.lemondeinformatique.fr/it-direction/nvidia-prepare-une-direction-collegiale-en-cas-de-depart-de-jensen-huang",
+   "date": "2026-12-23T16:11:09+00:00",
+   "resume": "La démission temporaire de Jensen Huang en novembre a conduit Nvidia à revoir son plan de succession. Une équipe de dirigeants assurera la continuité des activités en cas de départ soudain de son cofondateur. Le…",
+   "source": "lmi",
+   "sujet": true
+  },
+  {
+   "titre": "Apollo Ambient - Houston vous tient compagnie au boulot",
+   "lien": "https://korben.info/apollo-ambient.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-12-23T15:05:14+00:00",
+   "resume": "Un fond sonore gratuit dans le navigateur, qui mêle musique générée en direct et vraies voix du centre de contrôle d'Apollo 11. Et les voix se coupent.",
+   "source": "korben",
+   "sujet": false
+  },
+  {
+   "titre": "Le Portugal passe en « mode alerte » face aux cyberattaques et pointe l’IA du doigt",
+   "lien": "https://next.ink/275365/le-portugal-passe-en-mode-alerte-face-aux-cyberattaques-et-pointe-lia-du-doigt/",
+   "date": "2026-12-23T15:04:12+00:00",
+   "resume": "La France n’est pas le seul pays européen à crouler sous les cyberattaques et les fuites de données. C’est le cas également du Portugal qui, ce 22 décembre, a décidé d’activer sa cellule nationale de crise en matière de…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "Une seule appli pour virer toutes vos applis sous Ubuntu / ZorinOS",
+   "lien": "https://korben.info/desinstalleur-linux-ubuntu.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-12-23T14:53:42+00:00",
+   "resume": "Florian, un lecteur, a développé un désinstalleur en français pour Ubuntu qui réunit APT, Snap, Flatpak, AppImage et Pipx. Attention à ce que chaque mode efface.",
+   "source": "korben",
+   "sujet": false
+  },
+  {
+   "titre": "Syncthing - Mettez à jour, vos dossiers pouvaient fuiter",
+   "lien": "https://korben.info/syncthing-faille-isolation-dossiers.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-12-23T14:46:00+00:00",
+   "resume": "Un appareil invité sur un seul dossier Syncthing pouvait lire des données des autres. La 2.2.0 corrige ça, mais elle n'arrive pas toute seule partout.",
+   "source": "korben",
+   "sujet": false
+  },
+  {
+   "titre": "LiteBox - Pourquoi ça ne remplacera pas encore WSL",
+   "lien": "https://korben.info/litebox-microsoft-linux-windows.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-12-23T14:30:40+00:00",
+   "resume": "LiteBox, projet open source de Microsoft, lance des programmes Linux sous Windows sans machine virtuelle. Sa version 0.2 n'y gère encore ni fork ni réseau.",
+   "source": "korben",
+   "sujet": false
+  },
+  {
+   "titre": "☕️ Le rachat de Hugging Face sera examiné par Bruxelles à la demande de NVIDIA",
+   "lien": "https://next.ink/brief-article/le-rachat-de-hugging-face-sera-examine-par-bruxelles-a-la-demande-de-nvidia/",
+   "date": "2026-12-23T14:20:11+00:00",
+   "resume": "La Commission européenne va avoir son mot à dire sur l’acquisition de Hugging Face par NVIDIA. La transaction à 12,9 milliards de dollars annoncée en septembre n’atteint pas les seuils de notification fixés dans le…",
+   "source": "next",
+   "sujet": true
+  },
   {
    "titre": "J'ai remplacé mon fidèle Apple Studio Display par cet écran 6K de 31,5 pouces à prix canon",
    "lien": "https://korben.info/jai-remplace-mon-fidele-apple-studio-display-par-cet-ecran-6k-de-315-pouces-a-prix-canon.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
@@ -283,6 +395,22 @@
    "sujet": false
   },
   {
+   "titre": "Vulnérabilité dans Evidian Web Access Manager (23 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1751/",
+   "date": "2026-12-23T00:00:00+00:00",
+   "resume": "Une vulnérabilité a été découverte dans Evidian Web Access Manager. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+   "source": "certfr",
+   "sujet": false
+  },
+  {
+   "titre": "Vulnérabilité dans MongoDB Ops Manager (23 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1752/",
+   "date": "2026-12-23T00:00:00+00:00",
+   "resume": "Une vulnérabilité a été découverte dans MongoDB Ops Manager. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+   "source": "certfr",
+   "sujet": false
+  },
+  {
    "titre": "Proxmox VE : un simple accès à la console suffit pour prendre le contrôle de l’hyperviseur (CVE-2026-157312)",
    "lien": "https://www.it-connect.fr/proxmox-ve-cve-2026-157312-console-acces-root/",
    "date": "2026-12-22T23:15:02+00:00",
@@ -347,27 +475,11 @@
    "sujet": false
   },
   {
-   "titre": "Offres de Noël chez GoDeal24 : Office 2024 Standard à 20.99€ et Windows 11 Pro à 12.25€",
-   "lien": "https://www.it-connect.fr/bon-plan-des-promos-sur-les-licences-office-2021-windows-10-et-windows-11/",
-   "date": "2026-12-22T15:52:17+00:00",
-   "resume": "Notre partenaire GoDeal24 propose une nouvelle vente flash avec des prix très intéressants sur les licences Windows 11, Office 2024 et même Windows 10 LTSC.",
-   "source": "itconnect",
-   "sujet": false
-  },
-  {
    "titre": "ASML maintient sa montée en puissance industrielle malgré les restrictions américaines sur la Chine",
    "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/asml-maintient-sa-montee-en-puissance-industrielle-malgre-les-restrictions-americaines-sur-la-chine",
    "date": "2026-12-22T15:50:24+00:00",
    "resume": "Le groupe néerlandais ne compte pas revoir ses objectifs industriels après l'adoption du MATCH Act par le Congrès américain. Il prévoit toujours d'augmenter de 30 % sa capacité de production de machines de lithographie…",
    "source": "lmi",
-   "sujet": false
-  },
-  {
-   "titre": "iOS 27.3.1 : Apple corrige une faille zero-day dans l’outil de sauvegarde de l’iPhone (CVE-2026-145459)",
-   "lien": "https://www.it-connect.fr/ios-27-3-1-faille-zero-day-cve-2026-145459/",
-   "date": "2026-12-22T15:30:27+00:00",
-   "resume": "Apple a publié iOS 27.3.1 pour corriger la CVE-2026-145459, une faille zero-day dans l'outil de sauvegardes de l'iPhone et de l'iPad. Elle a été exploitée.",
-   "source": "itconnect",
    "sujet": false
   },
   {
@@ -443,14 +555,6 @@
    "sujet": false
   },
   {
-   "titre": "Box étend les capacités agentiques de Claude aux contenus d'entreprise",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/box-etend-les-capacites-agentiques-de-claude-aux-contenus-d-entreprise",
-   "date": "2026-12-22T11:44:32+00:00",
-   "resume": "Box enrichit son plugin pour Claude afin de permettre aux agents IA de traiter des fichiers complexes et d'enregistrer leurs productions dans sa plateforme de gestion documentaire. Le fournisseur s'appuie sur une…",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
    "titre": "Jolla tente une tablette avec écran e-ink optionnel",
    "lien": "https://next.ink/275214/jolla-tente-une-tablette-avec-ecran-e-ink-optionnel/",
    "date": "2026-12-22T11:41:08+00:00",
@@ -467,67 +571,11 @@
    "sujet": false
   },
   {
-   "titre": "Les US adoptent la loi sur le contrôle des puces à l’export, l’Europe et ASML grincent des dents",
-   "lien": "https://next.ink/275197/les-us-adoptent-la-loi-sur-le-controle-des-puces-a-lexport-leurope-et-asml-grincent-des-dents/",
-   "date": "2026-12-22T10:06:29+00:00",
-   "resume": "Le Congrès des États-Unis a adopté sans amendement la nouvelle loi sur le contrôle des exportations qui considère la puissance de calcul comme une ressource stratégique et encadre strictement les relations commerciales…",
-   "source": "next",
-   "sujet": false
-  },
-  {
    "titre": "Le lecteur AVI de Windows NT 4.0 cachait un secret",
    "lien": "https://korben.info/easter-egg-windows-nt4-pilote-avi.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
    "date": "2026-12-22T09:49:11+00:00",
    "resume": "Un écran de crédits dort dans le pilote AVI de Windows NT 4.0. L'auteur du signalement publie le déclencheur et la ressource à décoder, que nous n'avons pas testés.",
    "source": "korben",
-   "sujet": false
-  },
-  {
-   "titre": "GPT-6.2 Cyber retrouve les failles corrigées",
-   "lien": "https://korben.info/openai-gpt-6-2-cyber-binaires.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-12-22T09:30:55+00:00",
-   "resume": "Sur le test Binary ExploitBench, GPT-6.2 Cyber compare deux versions compilées d'un logiciel, avant et après correctif, puis exploite la faille dans 93,3 % des tentatives, selon OpenAI. Il est réservé à des…",
-   "source": "korben",
-   "sujet": false
-  },
-  {
-   "titre": "Une balade virtuelle dans les vieux bureaux d'Apple",
-   "lien": "https://korben.info/apple-premiers-bureaux-3d.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-12-22T09:11:36+00:00",
-   "resume": "Visitez en 3D les locaux d'Apple de 1977 et 1978, gratuitement et sans rien installer. À faire en premier : le trajet du bureau de Jobs à celui de Woz.",
-   "source": "korben",
-   "sujet": false
-  },
-  {
-   "titre": "Swaks : le couteau suisse pour tester un serveur SMTP en ligne de commande",
-   "lien": "https://www.it-connect.fr/swaks-tester-serveur-smtp/",
-   "date": "2026-12-22T08:45:00+00:00",
-   "resume": "Découvrez Swaks sur Linux pour tester un serveur SMTP en ligne de commande : envoyer un e-mail de test, avec ou sans pièce jointe, authentification, etc.",
-   "source": "itconnect",
-   "sujet": false
-  },
-  {
-   "titre": "Google contredit Google sur les conséquences des aperçus IA pour le trafic web",
-   "lien": "https://next.ink/275177/google-contredit-google-sur-les-consequences-des-apercus-ia-pour-le-trafic-web/",
-   "date": "2026-12-22T08:09:00+00:00",
-   "resume": "Les internautes cliquent beaucoup moins sur les liens quand l’IA leur fournit directement une réponse. Ce constat, partagé par bon nombre d’éditeurs de sites web, est aussi celui de Google… du moins le temps de publier…",
-   "source": "next",
-   "sujet": false
-  },
-  {
-   "titre": "De nouveaux modèles d’IA chez Anthropic et OpenAI, avec toujours plus de restrictions",
-   "lien": "https://next.ink/275183/de-nouveaux-modeles-dia-chez-anthropic-et-openai-avec-toujours-plus-de-restrictions/",
-   "date": "2026-12-22T07:34:00+00:00",
-   "resume": "À quelques jours de Noël, les LLM se ramassent à la pelle sous les sapins. Coup sur coup, Anthropic et OpenAI ont dévoilé de nouveaux modèles IA (n’en jetez plus !) : Claude Opus 5.6 et Sonnet 5.6 pour le premier,…",
-   "source": "next",
-   "sujet": false
-  },
-  {
-   "titre": "☕️ Proton lance son alternative à Google Traduction, la confidentialité en prime",
-   "lien": "https://next.ink/brief-article/proton-lance-son-alternative-a-google-traduction-la-confidentialite-en-prime/",
-   "date": "2026-12-22T07:09:00+00:00",
-   "resume": "Après une séquence pour le moins compliquée, Proton veut reprendre la main en ajoutant un nouveau service à son arsenal : la traduction. Ce nouvel outil disponible en ligne, sobrement baptisé Proton Translate, permet de…",
-   "source": "next",
    "sujet": false
   },
   {
@@ -595,14 +643,6 @@
    "sujet": false
   },
   {
-   "titre": "Carte de presse - Une fuite expose adresses et pseudos de journalistes",
-   "lien": "https://korben.info/fuite-ccijp-carte-de-presse.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-12-21T17:04:29+00:00",
-   "resume": "Publiée le 21 décembre sur un forum, une base attribuée à la CCIJP relie noms, pseudonymes, adresses et numéros de carte de presse. ZATAZ en authentifie une partie.",
-   "source": "korben",
-   "sujet": false
-  },
-  {
    "titre": "Neuf mises en examen dans le piratage du Crédit Mutuel Arkéa",
    "lien": "https://www.zataz.com/piratage-du-credit-mutuel-arkea-neuf-mises-en-examen/",
    "date": "2026-12-21T16:25:33+00:00",
@@ -619,35 +659,11 @@
    "sujet": false
   },
   {
-   "titre": "KORBEN DNS - Plus d'intermédiaire, résolvez vos DNS vous-même",
-   "lien": "https://korben.info/dns-local-unbound.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-12-21T13:54:23+00:00",
-   "resume": "KORBEN DNS fait tourner Unbound sur votre Mac, votre PC ou votre Linux pour résoudre les noms sans passer par le DNS du FAI ni par un DNS public. Filtres, noms privés, racine locale, et ce que ça ne cache pas au réseau.",
-   "source": "korben",
-   "sujet": false
-  },
-  {
-   "titre": "Saarbar - Le chien de garde de vos dépendances, chez vous",
-   "lien": "https://korben.info/saarbar-veille-vulnerabilites.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-12-21T08:00:00+00:00",
-   "resume": "J’ai fait passer Saarbar sur le code de mon nouveau projet : installation depuis les sources, accès en lecture seule au dépôt, sept avis remontés, et ce qu’il apporte face à npm audit et Dependabot.",
-   "source": "korben",
-   "sujet": false
-  },
-  {
    "titre": "Menace associée aux environnements agentiques offensifs et recommandations (21 décembre 2026)",
    "lien": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-011/",
    "date": "2026-12-21T00:00:00+00:00",
    "resume": "Les membres du Centre de Coordination des Crises Cyber (C4*) ont connaissance de plusieurs incidents de sécurité liés à l’utilisation par les attaquants d’outils exploitant le potentiel de l’intelligence artificielle…",
    "source": "certfr",
-   "sujet": false
-  },
-  {
-   "titre": "Qu'est-ce que je fais en ce moment ?",
-   "lien": "https://korben.info/now/?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-12-20T19:25:22+00:00",
-   "resume": "Dernière mise à jour : 20 décembre 2026 Bookmarkez cette page pour ne pas manquer mon actualité personnelle. NOËL APPROCHE ! (non pas lui) Et ici on a dû annuler tous nos plans pour cause de Covid... Ouin. Bref, cette…",
-   "source": "korben",
    "sujet": false
   },
   {
@@ -751,22 +767,6 @@
    "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1743/",
    "date": "2026-12-17T00:00:00+00:00",
    "resume": "De multiples vulnérabilités ont été découvertes dans PHP. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la…",
-   "source": "certfr",
-   "sujet": false
-  },
-  {
-   "titre": "Vulnérabilité dans Cisco ASA et FTD (17 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-023/",
-   "date": "2026-12-17T00:00:00+00:00",
-   "resume": "Le 16 décembre 2026, Cisco a publié un avis de sécurité concernant la vulnérabilité CVE-2026-131524. Celle-ci se trouve dans le serveur Web du VPN de Secure Firewall Adaptive Security Appliance (ASA) et de Secure…",
-   "source": "certfr",
-   "sujet": false
-  },
-  {
-   "titre": "Vulnérabilité dans Oracle Database Server (Oracle24Shell) (16 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1739/",
-   "date": "2026-12-16T00:00:00+00:00",
-   "resume": "Une vulnérabilité a été découverte dans Oracle Database Server (Oracle24Shell). Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
    "source": "certfr",
    "sujet": false
   },
