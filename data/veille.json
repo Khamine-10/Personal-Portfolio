@@ -1,5 +1,5 @@
 {
- "miseAJour": "2026-12-22T23:13:08+00:00",
+ "miseAJour": "2026-12-23T06:08:53+00:00",
  "sources": [
   {
    "id": "nvidia",
@@ -82,6 +82,38 @@
   }
  ],
  "articles": [
+  {
+   "titre": "Windows 11 : Microsoft va supprimer le BIOS Legacy, plus moyen de se passer de l’UEFI",
+   "lien": "https://www.it-connect.fr/windows-11-fin-bios-legacy-uefi/",
+   "date": "2026-12-23T06:00:00+00:00",
+   "resume": "La prochaine version de Windows 11 et de Windows Server ne démarrera plus en BIOS Legacy. PC, VM Hyper-V de génération 1, PXE : ce changement est impactant.",
+   "source": "itconnect",
+   "sujet": false
+  },
+  {
+   "titre": "RCS2Shell : des messages RCS piégés permettaient de pirater Google Messages, sans aucun clic",
+   "lien": "https://www.it-connect.fr/rcs2shell-faille-google-messages-rcs/",
+   "date": "2026-12-23T05:00:00+00:00",
+   "resume": "RCS2Shell permettait d'exécuter du code dans Google Messages avec de simples messages RCS, sans aucun clic. Voici comment vous protéger de cette faille.",
+   "source": "itconnect",
+   "sujet": false
+  },
+  {
+   "titre": "DigiCert : un script voleur de cartes bancaires découvert sur la page de paiement du site officiel",
+   "lien": "https://www.it-connect.fr/digicert-skimmer-cartes-bancaires-quickfetch/",
+   "date": "2026-12-23T04:25:00+00:00",
+   "resume": "Un script voleur de cartes bancaires a été découvert dans le panier d'achat de DigiCert, via un service de traduction piégé. Voici ce que l'on sait.",
+   "source": "itconnect",
+   "sujet": false
+  },
+  {
+   "titre": "Proxmox VE : un simple accès à la console suffit pour prendre le contrôle de l’hyperviseur (CVE-2026-157312)",
+   "lien": "https://www.it-connect.fr/proxmox-ve-cve-2026-157312-console-acces-root/",
+   "date": "2026-12-22T23:15:02+00:00",
+   "resume": "Des failles critiques dans Proxmox VE permettent de devenir root sur l'hyperviseur à partir d'une simple console, dont la CVE-2026-157312. Les patchs sont là.",
+   "source": "itconnect",
+   "sujet": false
+  },
   {
    "titre": "CCIJP : les adresses, photos et pseudos de journalistes dérobés lors d’une cyberattaque",
    "lien": "https://www.it-connect.fr/ccijp-cyberattaque-fuite-donnees-journalistes/",
@@ -419,14 +451,6 @@
    "sujet": false
   },
   {
-   "titre": "Ivanti ITSM : le Cloud suspendu après un vol d’identifiants, des tenants Microsoft 365 visés",
-   "lien": "https://www.it-connect.fr/ivanti-itsm-cyberattaque-microsoft-365/",
-   "date": "2026-12-22T00:39:00+00:00",
-   "resume": "Ivanti a suspendu son service ITSM dans le Cloud. Suite à une cyberattaque, des identifiants de clients ont été dérobés et utilisés contre Microsoft 365.",
-   "source": "itconnect",
-   "sujet": false
-  },
-  {
    "titre": "Telegram : 7,6 millions de données sur les cadeaux échangés",
    "lien": "https://www.zataz.com/telegram-76-millions-de-donnees-sur-les-cadeaux-echanges/",
    "date": "2026-12-22T00:07:00+00:00",
@@ -475,14 +499,6 @@
    "sujet": false
   },
   {
-   "titre": "Rattle : Anthropic dévoile un langage inspiré de Rust, mais pour quoi faire ?",
-   "lien": "https://www.it-connect.fr/anthropic-rattle-langage-programmation-rust/",
-   "date": "2026-12-21T23:32:52+00:00",
-   "resume": "Anthropic a publié Rattle, un langage open source inspiré de Rust, conçu pour prouver mathématiquement que le code respecte son contrat.",
-   "source": "itconnect",
-   "sujet": false
-  },
-  {
    "titre": "Cyberattaque : les données d’AlphaTango dérobées",
    "lien": "https://www.zataz.com/alphatango/",
    "date": "2026-12-21T23:11:33+00:00",
@@ -491,27 +507,11 @@
    "sujet": false
   },
   {
-   "titre": "GPT-6.2 Cyber : l’IA d’OpenAI patche des firmwares sans avoir le code source",
-   "lien": "https://www.it-connect.fr/openai-gpt-6-2-cyber-firmwares/",
-   "date": "2026-12-21T22:34:02+00:00",
-   "resume": "GPT-6.2 Cyber, la nouvelle IA d'OpenAI spécialisée en cybersécurité, trouve des failles dans des firmwares et les corrige sans le code source.",
-   "source": "itconnect",
-   "sujet": false
-  },
-  {
    "titre": "ShinyHunters : deux Français inculpés aux États-Unis",
    "lien": "https://www.zataz.com/shinyhunters-deux-francais-inculpes-aux-etats-unis/",
    "date": "2026-12-21T21:46:33+00:00",
    "resume": "ShinyHunters : deux Français inculpés aux États-Unis pour piratage, extorsion et exploitation de BreachForums.",
    "source": "zataz",
-   "sujet": false
-  },
-  {
-   "titre": "Linux 7.4 : Binder en Rust, ext4 plus rapide, fin d’Hyper-V 2012… Découvrez les nouveautés !",
-   "lien": "https://www.it-connect.fr/linux-7-4-nouveautes-rust-binder-ext4/",
-   "date": "2026-12-21T21:19:00+00:00",
-   "resume": "Linux 7.4 est disponible : le pilote Binder d'Android passe entièrement à Rust, ext4 accélère et Hyper-V 2012 est abandonné. Voici l'essentiel.",
-   "source": "itconnect",
    "sujet": false
   },
   {
