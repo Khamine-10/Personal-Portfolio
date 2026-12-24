@@ -1,5 +1,5 @@
 {
- "miseAJour": "2026-12-24T06:15:50+00:00",
+ "miseAJour": "2026-12-24T14:05:34+00:00",
  "sources": [
   {
    "id": "nvidia",
@@ -83,11 +83,123 @@
  ],
  "articles": [
   {
+   "titre": "Pays-Bas : la justice interdit à Meta de vendre ses lunettes connectées",
+   "lien": "https://next.ink/275629/pays-bas-la-justice-interdit-a-meta-de-vendre-ses-lunettes-connectees/",
+   "date": "2026-12-24T14:03:27+00:00",
+   "resume": "La justice néerlandaise a remis à Meta un cadeau empoisonné en cette veille de Noël : l’interdiction de vendre ses lunettes connectées. La décision, rendue en référé, est provisoire mais elle pourrait bien donner des…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "OpenAI met fin au support de ChatGPT et Codex sur les Mac Intel",
+   "lien": "https://www.lemondeinformatique.fr/applications-developpement/openai-met-fin-au-support-de-chatgpt-et-codex-sur-les-mac-intel",
+   "date": "2026-12-24T13:30:00+00:00",
+   "resume": "À compter du 15 janvier 2027, OpenAI ne garantira plus la compatibilité de ses logiciels avec les Mac Intel ni la correction des anomalies. Même les entreprises ayant achevé leur migration vers Apple Silicon peuvent…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "Cohere finalise sa fusion avec l'allemand Aleph Alpha",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/cohere-finalise-sa-fusion-avec-l-allemand-aleph-alpha",
+   "date": "2026-12-24T12:30:00+00:00",
+   "resume": "Huit mois après l'annonce de leur rapprochement, les deux spécialistes de l'IA réunissent leurs activités sous la marque Cohere. Le canadien renforce ses capacités de recherche en Allemagne et prévoit de déployer ses…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "Mistral AI lance Discovery, un laboratoire de recherche scientifique inspiré des Bell Labs",
+   "lien": "https://next.ink/275393/mistral-ai-lance-discovery-un-laboratoire-de-recherche-scientifique-inspire-des-bell-labs/",
+   "date": "2026-12-24T11:26:10+00:00",
+   "resume": "Mistral AI annonce le lancement d’une nouvelle équipe, inspirée des célèbres Bell Labs, dont l’objectif sera de faire progresser la recherche scientifique « grâce à des modèles d’IA ouverts, souverains et de pointe »,…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "Huit façons d’apprendre avec l’IA au travail",
+   "lien": "https://www.lemondeinformatique.fr/it-direction/huit-facons-d-apprendre-avec-l-ia-au-travail",
+   "date": "2026-12-24T10:45:00+00:00",
+   "resume": "L’intelligence est la capacité de comprendre une situation, de tirer parti de l’expérience et de s’adapter à l’imprévu. Comment exercer ces facultés avec l’IA ? Une équipe informatique peut s’entraîner sur un cas fictif…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "OpenAI va reprendre les tests de son modèle IA dont les agents avaient planifié un mariage",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/openai-va-reprendre-les-tests-de-son-modele-ia-dont-les-agents-avaient-planifie-un-mariage",
+   "date": "2026-12-24T10:00:00+00:00",
+   "resume": "Après avoir suspendu son modèle expérimental EIM1, OpenAI s'apprête à en reprendre l'utilisation interne sous des conditions plus restrictives. L'enquête du fournisseur révèle qu'un salarié avait délibérément neutralisé…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "IA générative : la quantification des LLM expliquée simplement, avec Qwen4-35B-A3B",
+   "lien": "https://next.ink/275480/ia-generative-la-quantification-des-llm-expliquee-simplement-avec-qwen4-35b-a3b/",
+   "date": "2026-12-24T09:26:05+00:00",
+   "resume": "La quantification consiste à réduire l’espace occupé en mémoire par les grands modèles de langage, permettant ainsi de les faire tourner sur des cartes graphiques plus raisonnables. Cette technique n’est par contre pas…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "Anthropic précise quelles données les entreprises peuvent extraire de Claude",
+   "lien": "https://www.lemondeinformatique.fr/it-direction/anthropic-precise-quelles-donnees-les-entreprises-peuvent-extraire-de-claude",
+   "date": "2026-12-24T09:05:17+00:00",
+   "resume": "Dans une mise à jour de sa documentation technique, Anthropic détaille les conditions d'export des données de Claude Meetings et de Claude Duet. L'éditeur précise notamment quelles informations peuvent rester…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "Kassis 1.2 - Nouveau look et des modèles locaux plus légers",
+   "lien": "https://korben.info/kassis-1-2-dictee-vocale-mac.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-12-24T08:50:30+00:00",
+   "resume": "Kassis 1.2.0, mon app de dictée vocale locale pour Mac, refait son interface et accueille Cohere Transcribe 2, Whisper Turbo Q5, Hy-MT3 et Qwen 3.5.",
+   "source": "korben",
+   "sujet": false
+  },
+  {
+   "titre": "Tables - Un mini-tableur inspiré d'Apple Notes",
+   "lien": "https://korben.info/tables-tableur-natif-macos.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-12-24T08:35:12+00:00",
+   "resume": "Tables est un petit tableur Mac inspiré d'Apple Notes. Dans la version 0.1.3 compilée sous Linux, quatre montants à virgule donnent un total de 0.",
+   "source": "korben",
+   "sujet": false
+  },
+  {
+   "titre": "Comment les cybercriminels délèguent leurs attaques à des agents IA",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/comment-les-cybercriminels-deleguent-leurs-attaques-a-des-agents-ia",
+   "date": "2026-12-24T08:00:00+00:00",
+   "resume": "En cinq jours, un attaquant a sollicité plus de 17 000 fois deux modèles de langage pour cibler des établissements financiers. Microsoft estime ses dépenses d'inférence à 30 dollars. Des conversations retrouvées sur des…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "Un Mac Classic passe deux ans sur un toit au Canada et il fonctionne toujours",
+   "lien": "https://next.ink/275476/un-mac-classic-passe-deux-ans-sur-un-toit-au-canada-et-il-fonctionne-toujours/",
+   "date": "2026-12-24T07:42:00+00:00",
+   "resume": "Il faut bien plus que le rude hiver canadien pour venir à bout d’un Mac Classic. Le Mac Classic est vraiment une machine increvable. John, l’animateur de la chaîne YouTube CelGenStudios, a eu l’idée de mettre à…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "☕️ #LIDD : la meilleure manière de jouer à GTA VI",
+   "lien": "https://next.ink/brief-article/lidd-la-meilleure-maniere-de-jouer-a-gta-vi/",
+   "date": "2026-12-24T06:50:22+00:00",
+   "resume": "Morph, youtubeur-bricoleur-codeur de son état, a trouvé comment profiter pleinement du souci maladif du détail des développeurs de Rockstar : en jouant à GTA VI sur un écran minuscule, placé dans un test de grossesse.…",
+   "source": "next",
+   "sujet": false
+  },
+  {
    "titre": "Windows XP : Microsoft remixe le fond d’écran Bliss pour Windows 11, avec une version nuit",
    "lien": "https://www.it-connect.fr/fond-ecran-bliss-windows-xp-windows-11/",
    "date": "2026-12-24T06:00:00+00:00",
    "resume": "Microsoft a publié deux fonds d'écran gratuits pour Windows 11, inspirés du Bliss de Windows XP : version jour, version nuit. Voici où les télécharger en 5K.",
    "source": "itconnect",
+   "sujet": false
+  },
+  {
+   "titre": "Vulnérabilité dans Apache Tomcat (24 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1753/",
+   "date": "2026-12-24T00:00:00+00:00",
+   "resume": "Une vulnérabilité a été découverte dans Apache Tomcat. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+   "source": "certfr",
    "sujet": false
   },
   {
@@ -347,14 +459,6 @@
    "sujet": false
   },
   {
-   "titre": "Proxmox - Un simple accès console menait au root sur l'hôte",
-   "lien": "https://korben.info/proxmox-cve-2026-157312-console-root.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-12-23T07:45:15+00:00",
-   "resume": "Un compte limité à la console d'un conteneur Proxmox pouvait devenir root sur l'hyperviseur. Le correctif est sorti le 22 décembre : qui est exposé, quelles versions vérifier et pourquoi n'utiliser que xterm.js ne…",
-   "source": "korben",
-   "sujet": false
-  },
-  {
    "titre": "☕️ GPT-Ada, le nouveau modèle IA d’OpenAI très VIP",
    "lien": "https://next.ink/brief-article/gpt-ada-le-nouveau-modele-ia-dopenai-tres-vip/",
    "date": "2026-12-23T07:18:00+00:00",
@@ -480,102 +584,6 @@
    "date": "2026-12-22T15:50:24+00:00",
    "resume": "Le groupe néerlandais ne compte pas revoir ses objectifs industriels après l'adoption du MATCH Act par le Congrès américain. Il prévoit toujours d'augmenter de 30 % sa capacité de production de machines de lithographie…",
    "source": "lmi",
-   "sujet": false
-  },
-  {
-   "titre": "Intel obtient des engagements d'achat de puces IA auprès des géants chinois",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/intel-obtient-des-engagements-d-achat-de-puces-ia-aupres-des-geants-chinois",
-   "date": "2026-12-22T15:25:19+00:00",
-   "resume": "ByteDance, Alibaba et Tencent se seraient engagés à acquérir plus de deux millions de processeurs IA Crescent Island d'Intel. Un marché potentiel estimé entre 16 et 22 Md$.",
-   "source": "lmi",
-   "sujet": true
-  },
-  {
-   "titre": "Pasqal va déployer un ordinateur quantique de 140 qubits au Vietnam",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/pasqal-va-deployer-un-ordinateur-quantique-de-140-qubits-au-vietnam",
-   "date": "2026-12-22T15:19:15+00:00",
-   "resume": "Le groupe vietnamien de services informatiques FPT a signé un accord de sept ans avec Pasqal pour intégrer un processeur quantique à son infrastructure GPU. Ce partenariat, qui marque la première vente d'un ordinateur…",
-   "source": "lmi",
-   "sujet": true
-  },
-  {
-   "titre": "☕️ Kimi K3.2 Flash, moins puissant mais beaucoup moins cher",
-   "lien": "https://next.ink/brief-article/kimi-k3-2-flash-moins-puissant-mais-beaucoup-moins-cher/",
-   "date": "2026-12-22T15:16:30+00:00",
-   "resume": "Depuis le lancement en fanfare de Kimi K3 cet été, Moonshot AI a décliné son modèle en octobre avec une version K3.1 Pro. L’entreprise chinoise remet le couvert avec une variante Flash, plus légère, plus rapide et moins…",
-   "source": "next",
-   "sujet": false
-  },
-  {
-   "titre": "Muse Network : les agents IA de Meta peuvent maintenant discuter entre eux",
-   "lien": "https://next.ink/275256/muse-network-les-agents-ia-de-meta-peuvent-maintenant-discuter-entre-eux/",
-   "date": "2026-12-22T14:19:56+00:00",
-   "resume": "Un Muse, c’est bien. Plusieurs, c’est mieux. Et plusieurs qui travaillent ensemble ? C’est encore meilleur ! C’est du moins le message que Meta veut faire passer avec cette nouvelle annonce concernant son agent IA. Pas…",
-   "source": "next",
-   "sujet": false
-  },
-  {
-   "titre": "Android, l'IA s'invite dans les logiciels malveillants, selon Zscaler",
-   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/android-l-ia-s-invite-dans-les-logiciels-malveillants-selon-zscaler",
-   "date": "2026-12-22T13:55:30+00:00",
-   "resume": "L'IA intervient désormais à plusieurs étapes des attaques visant les smartphones Android, de la conception des malwares à leur exécution. Le rapport 2026 de ThreatLabz relève notamment une hausse de 176,5 % des…",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
-   "titre": "SAP veut racheter Pigment pour accélérer dans l'IA d'entreprise",
-   "lien": "https://www.lemondeinformatique.fr/it-direction/sap-veut-racheter-pigment-pour-accelerer-dans-l-ia-d-entreprise",
-   "date": "2026-12-22T13:34:18+00:00",
-   "resume": "L'éditeur allemand SAP est entré en négociations exclusives pour acquérir Pigment, une start-up française spécialisée dans la planification d'entreprise et l'intelligence artificielle. La finalisation est envisagée au…",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
-   "titre": "Epic Games s’explique sur l’interdiction d’entraîner des IA sur Fortnite",
-   "lien": "https://next.ink/275123/epic-games-sexplique-sur-linterdiction-dentrainer-des-ia-sur-fortnite/",
-   "date": "2026-12-22T12:37:00+00:00",
-   "resume": "Lancé à fond de train dans l’IA générative, Epic Games interdit pourtant d’utiliser Fortnite pour entraîner des modèles d’IA. Accusé d’hypocrisie par des joueurs, le patron de l’éditeur, Tim Sweeney, s’est expliqué sur…",
-   "source": "next",
-   "sujet": false
-  },
-  {
-   "titre": "Agents IA : les entreprises face à une explosion des coûts difficile à maîtriser",
-   "lien": "https://www.lemondeinformatique.fr/it-direction/agents-ia-les-entreprises-face-a-une-explosion-des-couts-difficile-a-maitriser",
-   "date": "2026-12-22T12:31:20+00:00",
-   "resume": "Selon une étude de Bain & Company, 77 % des entreprises ayant expérimenté ou déployé des agents IA ont déjà subi des dépenses imprévues. Malgré cette dérive, les dispositifs de contrôle restent largement insuffisants",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
-   "titre": "SafePay revendique le vol de schémas techniques et de rapports de bugs d'Apple",
-   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/safepay-revendique-le-vol-de-schemas-techniques-et-de-rapports-de-bugs-d-apple",
-   "date": "2026-12-22T12:30:00+00:00",
-   "resume": "Le groupe cybercriminel SafePay affirme détenir des documents relatifs à des produits Apple en cours de développement ainsi que plus de 5 000 enregistrements issus du système interne de suivi des anomalies du…",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
-   "titre": "Jolla tente une tablette avec écran e-ink optionnel",
-   "lien": "https://next.ink/275214/jolla-tente-une-tablette-avec-ecran-e-ink-optionnel/",
-   "date": "2026-12-22T11:41:08+00:00",
-   "resume": "Le finlandais Jolla propose à la précommande une tablette équipée de son système d’exploitation maison, Sailfish OS, et dotée de composants censés permettre l’exploitation de modèles d’IA en local. Affichée à 649 euros,…",
-   "source": "next",
-   "sujet": false
-  },
-  {
-   "titre": "Les « mesures élémentaires » pour se parer des cyberattaques d’essaims d’agents IA",
-   "lien": "https://next.ink/275216/les-mesures-elementaires-pour-se-parer-des-cyberattaques-dessaims-dagents-ia/",
-   "date": "2026-12-22T11:13:49+00:00",
-   "resume": "Face à l’essor des environnements agentiques offensifs, le centre de coordination des crises cyber édicte six recommandations à l’attention des entités qui opèrent ou exploitent des applications, des services ou des…",
-   "source": "next",
-   "sujet": false
-  },
-  {
-   "titre": "Le lecteur AVI de Windows NT 4.0 cachait un secret",
-   "lien": "https://korben.info/easter-egg-windows-nt4-pilote-avi.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-12-22T09:49:11+00:00",
-   "resume": "Un écran de crédits dort dans le pilote AVI de Windows NT 4.0. L'auteur du signalement publie le déclencheur et la ressource à décoder, que nous n'avons pas testés.",
-   "source": "korben",
    "sujet": false
   },
   {
@@ -759,14 +767,6 @@
    "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1742/",
    "date": "2026-12-17T00:00:00+00:00",
    "resume": "De multiples vulnérabilités ont été découvertes dans les produits Cisco. Elles permettent à un attaquant de provoquer un déni de service à distance et un contournement de la politique de sécurité.",
-   "source": "certfr",
-   "sujet": false
-  },
-  {
-   "titre": "Multiples vulnérabilités dans PHP (17 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1743/",
-   "date": "2026-12-17T00:00:00+00:00",
-   "resume": "De multiples vulnérabilités ont été découvertes dans PHP. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la…",
    "source": "certfr",
    "sujet": false
   },
