@@ -1,5 +1,5 @@
 {
- "miseAJour": "2026-12-24T14:05:34+00:00",
+ "miseAJour": "2026-12-24T23:00:19+00:00",
  "sources": [
   {
    "id": "nvidia",
@@ -82,6 +82,86 @@
   }
  ],
  "articles": [
+  {
+   "titre": "Amendes.gouv.fr : un pirate revendique la fuite de 2,7 millions d'amendes et de données bancaires",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/amendes-gouv-fr-un-pirate-revendique-la-fuite-de-2-7-millions-d-amendes-et-de-donnees-bancaires",
+   "date": "2026-12-24T18:19:58+00:00",
+   "resume": "Plus de 21 ans de contraventions et des données de cartes bancaires, partiellement masquées, circuleraient sur un forum cybercriminel. Un pirate affirme les avoir extraites du portail de paiement des amendes de l'État.…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "MaQuestionMedicale : une fuite de données revendiquée",
+   "lien": "https://www.zataz.com/maquestionmedicale-une-fuite-de-donnees-revendiquee/",
+   "date": "2026-12-24T16:33:58+00:00",
+   "resume": "MaQuestionMedicale : un pirate revendique une fuite concernant 158 463 personnes et des pharmacies.",
+   "source": "zataz",
+   "sujet": false
+  },
+  {
+   "titre": "Next vous souhaite un joyeux réveillon de Noël !",
+   "lien": "https://next.ink/275626/next-vous-souhaite-un-joyeux-reveillon-de-noel/",
+   "date": "2026-12-24T16:17:00+00:00",
+   "resume": "L’ensemble de l’équipe vous souhaite de passer un excellent réveillon de Noël avec vos proches. C’est la dernière ligne droite avant de passer en 2027. On vous épargne le traditionnel chapelet sur l’année chargée, les…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "Maty : près de deux millions de personnes ciblées par une fuite présumée",
+   "lien": "https://www.zataz.com/maty-pres-de-deux-millions-de-personnes-ciblees-par-une-fuite-presumee/",
+   "date": "2026-12-24T16:12:01+00:00",
+   "resume": "Un pirate revendique la vente de près de deux millions de fiches personnelles attribuées au bijoutier Maty.",
+   "source": "zataz",
+   "sujet": false
+  },
+  {
+   "titre": "La justice néerlandaise ordonne à Meta de suspendre la vente de ses lunettes connectées",
+   "lien": "https://www.lemondeinformatique.fr/it-direction/la-justice-neerlandaise-ordonne-a-meta-de-suspendre-la-vente-de-ses-lunettes-connectees",
+   "date": "2026-12-24T16:00:00+00:00",
+   "resume": "Le tribunal d'Amsterdam estime que les lunettes connectées de Meta ne protègent pas suffisamment les personnes susceptibles d'être filmées à leur insu. Il interdit également au groupe d'exploiter certains…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "Amendes.gouv.fr : 2,7 millions d’amendes dans la nature ?",
+   "lien": "https://www.zataz.com/amendes-gouv-fr-27-millions-damendes-dans-la-nature/",
+   "date": "2026-12-24T15:46:14+00:00",
+   "resume": "Angel_Batista revendique la fuite de 2,7 millions d’amendes françaises et la divulgation d’informations bancaires.",
+   "source": "zataz",
+   "sujet": false
+  },
+  {
+   "titre": "BNP Paribas Factor suspend son portail après la détection d'opérations inhabituelles",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/bnp-paribas-factor-suspend-son-portail-apres-la-detection-d-operations-inhabituelles",
+   "date": "2026-12-24T15:21:41+00:00",
+   "resume": "La filiale de BNP Paribas spécialisée dans l'affacturage a suspendu l'accès à son portail de gestion des opérations par mesure de précaution. En décembre, deux autres entités du groupe, BGL BNP Paribas au Luxembourg et…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "Cyberattaques : au Canada comme en Europe, les autorités conseillent de garder du cash",
+   "lien": "https://next.ink/275647/cyberattaques-au-canada-comme-en-europe-les-autorites-conseillent-de-garder-du-liquide/",
+   "date": "2026-12-24T15:06:29+00:00",
+   "resume": "Le bon vieux billet de banque garde quelques avantages, à commencer par celui de ne pas avoir besoin d’être connecté à internet pour régler des achats. Face à la multiplication des cyberattaques, les autorités au Canada…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "Sam Altman propose une agence fédérale pour limiter les capacités des IA les plus avancées",
+   "lien": "https://www.lemondeinformatique.fr/it-direction/sam-altman-propose-une-agence-federale-pour-limiter-les-capacites-des-ia-les-plus-avancees",
+   "date": "2026-12-24T14:17:25+00:00",
+   "resume": "Les laboratoires développant les modèles d'IA les plus avancés devraient démontrer leur capacité à en maîtriser les risques avant de franchir certains seuils de performance. Le directeur général d'OpenAI souhaite…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "La quantification à l’épreuve : on a testé 12 versions de Qwen4-35B-A3B, de BF16 à Q1",
+   "lien": "https://next.ink/275542/la-quantification-a-lepreuve-on-a-teste-12-versions-de-qwen4-35b-a3b-de-bf16-a-q1/",
+   "date": "2026-12-24T14:15:16+00:00",
+   "resume": "Quantifier un modèle réduit de manière importante l’espace occupé en mémoire et permet de tourner sur des cartes plus petites. Diviser la taille des poids par deux, quatre voire quasiment 10 a-t-elle une incidence forte…",
+   "source": "next",
+   "sujet": false
+  },
   {
    "titre": "Pays-Bas : la justice interdit à Meta de vendre ses lunettes connectées",
    "lien": "https://next.ink/275629/pays-bas-la-justice-interdit-a-meta-de-vendre-ses-lunettes-connectees/",
@@ -199,6 +279,14 @@
    "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1753/",
    "date": "2026-12-24T00:00:00+00:00",
    "resume": "Une vulnérabilité a été découverte dans Apache Tomcat. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+   "source": "certfr",
+   "sujet": false
+  },
+  {
+   "titre": "Multiples vulnérabilités dans les produits Papercut (24 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/",
+   "date": "2026-12-24T00:00:00+00:00",
+   "resume": "Le 24 décembre 2026, l'éditeur PaperCut a publié une annonce anticipée d'une mise à jour de sécurité importante des produits PaperCut NG et MF, planifiée le 29 décembre 2026. Les identifiants CVE ainsi que les détails…",
    "source": "certfr",
    "sujet": false
   },
@@ -435,22 +523,6 @@
    "sujet": false
   },
   {
-   "titre": "Na-Young Choi (Microsoft France): « L'enjeu maintenant, c'est de faire rentrer l'IA dans les processus métiers »",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/na-young-choi-l-enjeu-maintenant-c-est-de-faire-rentrer-l-ia-dans-les-processus-metiers",
-   "date": "2026-12-23T08:00:00+00:00",
-   "resume": "L'IA générative a beau avoir fait son entrée dans les entreprises, son intégration dans les opérations quotidiennes reste encore limitée. Le passage de l'expérimentation à des usages réellement ancrés dans les métiers…",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
-   "titre": "Anthropic peine à contrôler ses propres agents IA, selon une évaluation indépendante",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-peine-a-controler-ses-propres-agents-ia-selon-une-evaluation-independante",
-   "date": "2026-12-23T07:53:57+00:00",
-   "resume": "Après avoir passé près de trois mois chez Anthropic, les chercheurs de METR ont relevé plusieurs défaillances dans la supervision des agents IA. Certains modèles chargés de surveiller d'autres agents ont notamment…",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
    "titre": "immich 4.0 est là : connexion par passkey, photos HDR… Quelles sont les nouveautés ?",
    "lien": "https://www.it-connect.fr/immich-4-0-nouveautes/",
    "date": "2026-12-23T07:50:00+00:00",
@@ -463,22 +535,6 @@
    "lien": "https://next.ink/brief-article/gpt-ada-le-nouveau-modele-ia-dopenai-tres-vip/",
    "date": "2026-12-23T07:18:00+00:00",
    "resume": "OpenAI segmente un peu plus son offre avec un nouveau modèle frontière. GPT-Ada, dont le nom rend hommage à Ada Lovelace, est très exclusif : il n’est en effet proposé qu’aux membres du programme Voyager. Les…",
-   "source": "next",
-   "sujet": false
-  },
-  {
-   "titre": "La 6G devra atteindre 36 Gbit/s et détecter des objets non connectés",
-   "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/la-6g-devra-atteindre-36-gbit-s-et-detecter-des-objets-non-connectes",
-   "date": "2026-12-23T07:05:59+00:00",
-   "resume": "L'Union internationale des télécommunications a arrêté les exigences techniques qui serviront à évaluer les technologies candidates à la 6G. Au-delà des gains de débit, la prochaine génération de réseaux mobiles devra…",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
-   "titre": "Meta aurait partagé 90 To de livres piratés sur BitTorrent",
-   "lien": "https://next.ink/275292/meta-aurait-partage-90-to-de-livres-pirates-sur-bittorrent/",
-   "date": "2026-12-23T06:42:00+00:00",
-   "resume": "Meta aurait eu le sens du partage sur BitTorrent. Pour récupérer les livres piratés nécessaires à l’entraînement de ses modèles d’IA, le groupe aurait envoyé quelque 90 To de données à d’autres internautes. Une pratique…",
    "source": "next",
    "sujet": false
   },
@@ -560,30 +616,6 @@
    "date": "2026-12-22T19:00:00+00:00",
    "resume": "Que comprend la licence Microsoft 365 Copilot et quels services sont facturés en Copilot Credits ? Tarifs, modes d'achat, suivi des coûts : on fait le point.",
    "source": "itconnect",
-   "sujet": false
-  },
-  {
-   "titre": "☕️ AlphaTango, le portail officiel des utilisateurs de drones, est victime d’une cyberattaque",
-   "lien": "https://next.ink/brief-article/alphatango-le-portail-officiel-des-utilisateurs-de-drones-est-victime-dune-cyberattaque/",
-   "date": "2026-12-22T16:40:49+00:00",
-   "resume": "AlphaTango, le portail officiel destiné aux utilisateurs de drones de la Direction de la sécurité de l’aviation civile (DSAC), a été victime d’une cyberattaque. Le courriel envoyé aux utilisateurs prévient que des…",
-   "source": "next",
-   "sujet": false
-  },
-  {
-   "titre": "☕️ L’Italie s’attaque aux modifications unilatérales des abonnements de Google et Microsoft",
-   "lien": "https://next.ink/brief-article/litalie-sattaque-aux-modifications-unilaterales-des-abonnements-de-google-et-microsoft/",
-   "date": "2026-12-22T15:59:15+00:00",
-   "resume": "L’Autorité de la concurrence italienne (AGCM) a ouvert une enquête sur Google et Microsoft. Dans le viseur du régulateur transalpin : les modifications unilatérales des conditions d’abonnement pour respectivement Gemini…",
-   "source": "next",
-   "sujet": false
-  },
-  {
-   "titre": "ASML maintient sa montée en puissance industrielle malgré les restrictions américaines sur la Chine",
-   "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/asml-maintient-sa-montee-en-puissance-industrielle-malgre-les-restrictions-americaines-sur-la-chine",
-   "date": "2026-12-22T15:50:24+00:00",
-   "resume": "Le groupe néerlandais ne compte pas revoir ses objectifs industriels après l'adoption du MATCH Act par le Congrès américain. Il prévoit toujours d'augmenter de 30 % sa capacité de production de machines de lithographie…",
-   "source": "lmi",
    "sujet": false
   },
   {
@@ -683,30 +715,6 @@
    "sujet": false
   },
   {
-   "titre": "Toyota France : 15 000 données B2B revendiquées par un pirate",
-   "lien": "https://www.zataz.com/toyota-france-15-000-donnees-b2b-revendiquees-par-un-pirate/",
-   "date": "2026-12-20T09:19:00+00:00",
-   "resume": "Toyota France visé par une revendication de fuite de 15 000 données personnelles, commerciales et transactionnelles.",
-   "source": "zataz",
-   "sujet": false
-  },
-  {
-   "titre": "Leboncoin : pourquoi changer votre mot de passe ?",
-   "lien": "https://www.zataz.com/leboncoin-pourquoi-changer-votre-mot-de-passe/",
-   "date": "2026-12-20T09:17:55+00:00",
-   "resume": "ZATAZ découvre une annonce cybercriminelle ciblant les utilisateurs de Leboncoin. Voici comment sécuriser votre compte.",
-   "source": "zataz",
-   "sujet": false
-  },
-  {
-   "titre": "Fuites de données : la NBA et la LNB dans le viseur",
-   "lien": "https://www.zataz.com/fuites-de-donnees-la-nba-et-la-lnb-dans-le-viseur/",
-   "date": "2026-12-20T08:54:02+00:00",
-   "resume": "NBA et LNB : des pirates revendiquent des documents confidentiels du basketball professionnel.",
-   "source": "zataz",
-   "sujet": false
-  },
-  {
    "titre": "Vulnérabilité dans le noyau Linux (DirtyWrap) (18 décembre 2026)",
    "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1746/",
    "date": "2026-12-18T00:00:00+00:00",
@@ -759,14 +767,6 @@
    "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1744/",
    "date": "2026-12-17T00:00:00+00:00",
    "resume": "Une vulnérabilité a été découverte dans Keycloak. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
-   "source": "certfr",
-   "sujet": false
-  },
-  {
-   "titre": "Multiples vulnérabilités dans les produits Cisco (17 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1742/",
-   "date": "2026-12-17T00:00:00+00:00",
-   "resume": "De multiples vulnérabilités ont été découvertes dans les produits Cisco. Elles permettent à un attaquant de provoquer un déni de service à distance et un contournement de la politique de sécurité.",
    "source": "certfr",
    "sujet": false
   },
