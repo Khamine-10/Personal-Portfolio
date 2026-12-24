@@ -1,5 +1,5 @@
 {
- "miseAJour": "2026-12-23T23:05:50+00:00",
+ "miseAJour": "2026-12-24T06:15:50+00:00",
  "sources": [
   {
    "id": "nvidia",
@@ -82,6 +82,14 @@
   }
  ],
  "articles": [
+  {
+   "titre": "Windows XP : Microsoft remixe le fond d’écran Bliss pour Windows 11, avec une version nuit",
+   "lien": "https://www.it-connect.fr/fond-ecran-bliss-windows-xp-windows-11/",
+   "date": "2026-12-24T06:00:00+00:00",
+   "resume": "Microsoft a publié deux fonds d'écran gratuits pour Windows 11, inspirés du Bliss de Windows XP : version jour, version nuit. Voici où les télécharger en 5K.",
+   "source": "itconnect",
+   "sujet": false
+  },
   {
    "titre": "Télé Noël - Entourez vos films au stylo comme avant l'an 2000",
    "lien": "https://korben.info/telenoel-magazine-tele-noel.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
@@ -456,14 +464,6 @@
    "date": "2026-12-22T16:40:49+00:00",
    "resume": "AlphaTango, le portail officiel destiné aux utilisateurs de drones de la Direction de la sécurité de l’aviation civile (DSAC), a été victime d’une cyberattaque. Le courriel envoyé aux utilisateurs prévient que des…",
    "source": "next",
-   "sujet": false
-  },
-  {
-   "titre": "OpenWrt : cette faille vieille de 13 ans permet de prendre le contrôle d’un routeur sans mot de passe",
-   "lien": "https://www.it-connect.fr/faille-openwrt-uhttpd-acces-root/",
-   "date": "2026-12-22T16:15:00+00:00",
-   "resume": "Une faille critique vieille de 13 ans permet de prendre le contrôle d'un routeur OpenWrt sans mot de passe. Versions concernées, correctif : voici l'essentiel.",
-   "source": "itconnect",
    "sujet": false
   },
   {
