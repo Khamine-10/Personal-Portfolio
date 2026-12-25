@@ -1,5 +1,5 @@
 {
- "miseAJour": "2026-12-25T14:01:29+00:00",
+ "miseAJour": "2026-12-25T23:00:08+00:00",
  "sources": [
   {
    "id": "nvidia",
@@ -82,6 +82,14 @@
   }
  ],
  "articles": [
+  {
+   "titre": "Cyberattaques en série à Noël, de la place Beauvau à Suez et TotalEnergies",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-a-noel-de-la-place-beauvau-a-suez-et-totalenergies",
+   "date": "2026-12-25T15:27:38+00:00",
+   "resume": "Deux enquêtes judiciaires ouvertes après des attaques contre un système du ministère de l'Intérieur et le télépaiement des amendes, au moins 24 portails clients suspendus chez Suez, des données personnelles touchées à…",
+   "source": "lmi",
+   "sujet": false
+  },
   {
    "titre": "Amendes.gouv.fr : un pirate revendique la fuite de 2,7 millions d'amendes et de données bancaires",
    "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/amendes-gouv-fr-un-pirate-revendique-la-fuite-de-2-7-millions-d-amendes-et-de-donnees-bancaires",
@@ -487,14 +495,6 @@
    "lien": "https://www.lemondeinformatique.fr/donnees-ia/identite-numerique-europeenne-le-portefeuille-eudi-attendu-en-france-courant-2027",
    "date": "2026-12-23T09:34:43+00:00",
    "resume": "L'Union européenne impose aux États membres de proposer un portefeuille d'identité numérique d'ici au 24 décembre 2026. Si cette échéance approche, les particuliers français devront encore patienter jusqu'en 2027 pour…",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
-   "titre": "Bpifrance crée un laboratoire de recherche en IA appliquée aux métiers bancaires",
-   "lien": "https://www.lemondeinformatique.fr/it-direction/bpifrance-cree-un-laboratoire-de-recherche-en-ia-appliquee-aux-metiers-bancaires",
-   "date": "2026-12-23T09:08:47+00:00",
-   "resume": "La banque publique d’investissement a déjà entraîné des modèles de fondation pour anticiper les difficultés de paiement des entreprises et testé un assistant IA auprès de ses clients. Rattaché à la direction générale…",
    "source": "lmi",
    "sujet": false
   },
