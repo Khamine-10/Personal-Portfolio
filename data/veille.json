@@ -1,5 +1,5 @@
 {
- "miseAJour": "2026-12-26T06:02:53+00:00",
+ "miseAJour": "2026-12-26T13:17:06+00:00",
  "sources": [
   {
    "id": "nvidia",
@@ -82,6 +82,46 @@
   }
  ],
  "articles": [
+  {
+   "titre": "Flock : Petit Best-of Vol.1",
+   "lien": "https://next.ink/274046/flock-petit-best-of-vol-1/",
+   "date": "2026-12-26T12:37:00+00:00",
+   "resume": "L’heure est au bilan de cette année particulièrement chargée en événements surréalistes mais pourtant bien réels. La première BD vous est offerte en consultation directe, pour les autres il vous faudra cliquer sur les…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "5 minutes d'IA pour faire douter tonton Je-sais-tout",
+   "lien": "https://korben.info/ia-idees-fausses-cinq-minutes.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-12-26T08:40:03+00:00",
+   "resume": "Après cinq minutes avec GPT-4o, 29 % des participants d'une étude ont lâché une idée fausse ou bancale. Avec la consigne inverse, l'IA sait aussi nourrir les complots.",
+   "source": "korben",
+   "sujet": false
+  },
+  {
+   "titre": "Distrobox - Toutes les distros Linux dans votre terminal",
+   "lien": "https://korben.info/distrobox-linux-dans-terminal-linux.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-12-26T08:25:18+00:00",
+   "resume": "Distrobox 2.0, réécrit en Go, lance Fedora, Alpine, openSUSE ou Rocky Linux dans un conteneur Podman ou Docker, directement depuis votre terminal Linux.",
+   "source": "korben",
+   "sujet": false
+  },
+  {
+   "titre": "Pour ne plus manquer les jeux gratuits d'Epic Games, Steam, GOG et itch.io",
+   "lien": "https://korben.info/page-jeux-gratuits-epic-steam-gog.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-12-26T07:43:25+00:00",
+   "resume": "Epic Games, Steam, GOG, itch.io : la page Jeux gratuits de korben.info classe les jeux offerts par heure de fin et se filtre selon votre machine.",
+   "source": "korben",
+   "sujet": false
+  },
+  {
+   "titre": "Microsoft Patch Tuesday : retour sur 2026, une année exceptionnelle avec 6 498 failles corrigées",
+   "lien": "https://www.it-connect.fr/patch-tuesday-bilan-2026/",
+   "date": "2026-12-26T07:00:00+00:00",
+   "resume": "En 2026, Microsoft a corrigé 6 498 failles lors de ses Patch Tuesday, près de six fois plus qu'en 2025. Bilan chiffré, graphiques et prévisions pour 2027.",
+   "source": "itconnect",
+   "sujet": false
+  },
   {
    "titre": "Cyberattaques en série à Noël, de la place Beauvau à Suez et TotalEnergies",
    "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-a-noel-de-la-place-beauvau-a-suez-et-totalenergies",
@@ -467,28 +507,12 @@
    "sujet": false
   },
   {
-   "titre": "UTM 5 - Cassez vos VM sur Mac, puis revenez en arrière",
-   "lien": "https://korben.info/utm-5-snapshots-vm-jetables.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-12-23T09:53:16+00:00",
-   "resume": "UTM 5 permet de revenir en arrière dans vos VM sur Mac. Avec le moteur d'Apple, snapshots et mode jetable exigent macOS 27, et le premier snapshot vous engage.",
-   "source": "korben",
-   "sujet": false
-  },
-  {
    "titre": "Mistral 5 Nano pour coder : notre comparatif maison face à Opus 5.5 et GPT-6.1 Terra",
    "lien": "https://next.ink/275296/mistral-5-nano-pour-coder-notre-comparatif-maison-face-a-opus-5-5-et-gpt-6-1-terra/",
    "date": "2026-12-23T09:44:08+00:00",
    "resume": "Comment se place Mistral 5 Nano par rapport à Opus 5.5 et GPT-6.1 Terra, les deux grands modèles de langage du moment grand public ayant pignon sur rue ? Nous avons passé les trois modèles à notre moulinette maison pour…",
    "source": "next",
    "sujet": false
-  },
-  {
-   "titre": "NVIDIA App - Quand une simple capture d'écran matraque votre SSD",
-   "lien": "https://korben.info/nvidia-app-capture-reindexation.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-12-23T09:34:46+00:00",
-   "resume": "Après une capture, l'overlay de NVIDIA App peut réindexer toute votre galerie au lancement suivant. Voici comment vérifier et limiter la casse.",
-   "source": "korben",
-   "sujet": true
   },
   {
    "titre": "Identité numérique européenne : le portefeuille EUDI attendu en France courant 2027",
@@ -507,14 +531,6 @@
    "sujet": false
   },
   {
-   "titre": "USTM-1 - Le chatbot grognon qui tient dans une Casio",
-   "lien": "https://korben.info/ustm-1-chatbot-tsundere-calculatrice-casio.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-12-23T08:54:17+00:00",
-   "resume": "USTM-1 loge 155 472 paramètres dans une Casio fx-9750GIII. À l'essai sur PC, il râle très bien, mais n'a jamais su redire un prénom donné juste avant.",
-   "source": "korben",
-   "sujet": false
-  },
-  {
    "titre": "L’Allemagne adopte la conservation des adresses IP pendant trois mois",
    "lien": "https://next.ink/274855/lallemagne-adopte-la-conservation-des-adresses-ip-pendant-trois-mois/",
    "date": "2026-12-23T08:15:49+00:00",
@@ -528,14 +544,6 @@
    "date": "2026-12-23T07:50:00+00:00",
    "resume": "immich 4.0 ajoute la connexion par passkey, les aperçus HDR et les notifications Apprise. Voici les nouveautés et les breaking changes à connaître.",
    "source": "itconnect",
-   "sujet": false
-  },
-  {
-   "titre": "☕️ GPT-Ada, le nouveau modèle IA d’OpenAI très VIP",
-   "lien": "https://next.ink/brief-article/gpt-ada-le-nouveau-modele-ia-dopenai-tres-vip/",
-   "date": "2026-12-23T07:18:00+00:00",
-   "resume": "OpenAI segmente un peu plus son offre avec un nouveau modèle frontière. GPT-Ada, dont le nom rend hommage à Ada Lovelace, est très exclusif : il n’est en effet proposé qu’aux membres du programme Voyager. Les…",
-   "source": "next",
    "sujet": false
   },
   {
@@ -607,14 +615,6 @@
    "lien": "https://www.it-connect.fr/whatsapp-chiffrement-post-quantique/",
    "date": "2026-12-22T19:32:00+00:00",
    "resume": "Meta commence à intégrer le chiffrement post-quantique aux messages WhatsApp. Messages concernés, calendrier et raisons : voici ce qu'il faut savoir.",
-   "source": "itconnect",
-   "sujet": false
-  },
-  {
-   "titre": "Licence Microsoft 365 Copilot : ce qui est inclus et ce qui est facturé en Copilot Credits",
-   "lien": "https://www.it-connect.fr/licence-microsoft-365-copilot-credits/",
-   "date": "2026-12-22T19:00:00+00:00",
-   "resume": "Que comprend la licence Microsoft 365 Copilot et quels services sont facturés en Copilot Credits ? Tarifs, modes d'achat, suivi des coûts : on fait le point.",
    "source": "itconnect",
    "sujet": false
   },
