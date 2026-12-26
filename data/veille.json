@@ -1,5 +1,5 @@
 {
- "miseAJour": "2026-12-26T13:17:06+00:00",
+ "miseAJour": "2026-12-26T21:57:09+00:00",
  "sources": [
   {
    "id": "nvidia",
@@ -82,6 +82,22 @@
   }
  ],
  "articles": [
+  {
+   "titre": "Linux : une porte dérobée est restée cachée un an dans Anacron, êtes-vous concerné ?",
+   "lien": "https://www.it-connect.fr/anacron-porte-derobee-linux-cve-2026-159651/",
+   "date": "2026-12-26T20:50:00+00:00",
+   "resume": "Google a découvert une porte dérobée dans Anacron (CVE-2026-159651). Debian testing, Ubuntu 26.10 et Kali Linux sont touchés : êtes-vous concerné ?",
+   "source": "itconnect",
+   "sujet": false
+  },
+  {
+   "titre": "ZeroTier piraté : pourquoi il faut recréer vos réseaux VPN ?",
+   "lien": "https://www.it-connect.fr/zerotier-piratage-cles-controleur/",
+   "date": "2026-12-26T20:08:49+00:00",
+   "resume": "ZeroTier a subi une intrusion : les clés qui servent à gérer vos réseaux virtuels ont pu être exposées. Voici pourquoi il est conseillé de les recréer.",
+   "source": "itconnect",
+   "sujet": false
+  },
   {
    "titre": "Flock : Petit Best-of Vol.1",
    "lien": "https://next.ink/274046/flock-petit-best-of-vol-1/",
@@ -599,22 +615,6 @@
    "lien": "https://www.it-connect.fr/ccijp-cyberattaque-fuite-donnees-journalistes/",
    "date": "2026-12-22T21:59:00+00:00",
    "resume": "La CCIJP confirme une cyberattaque : adresses, photos et pseudonymes de journalistes ont été volés. 156 839 comptes sont touchés, voici ce que l'on sait.",
-   "source": "itconnect",
-   "sujet": false
-  },
-  {
-   "titre": "Test VZMORE iX9 Max : un mini PC Intel Core Ultra 9 par une marque prometteuse",
-   "lien": "https://www.it-connect.fr/test-vzmore-ix9-max/",
-   "date": "2026-12-22T20:00:00+00:00",
-   "resume": "Test complet du VZMORE iX9 Max : Core Ultra 9 185H, 24 Go de LPDDR5, SSD 1 To PCIe 4.0, double 2,5 GbE et USB4. Performances, IA locale et avis.",
-   "source": "itconnect",
-   "sujet": false
-  },
-  {
-   "titre": "WhatsApp : Meta commence à déployer le chiffrement post-quantique pour vos messages",
-   "lien": "https://www.it-connect.fr/whatsapp-chiffrement-post-quantique/",
-   "date": "2026-12-22T19:32:00+00:00",
-   "resume": "Meta commence à intégrer le chiffrement post-quantique aux messages WhatsApp. Messages concernés, calendrier et raisons : voici ce qu'il faut savoir.",
    "source": "itconnect",
    "sujet": false
   },
