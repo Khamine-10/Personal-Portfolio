@@ -1,5 +1,5 @@
 {
- "miseAJour": "2026-12-26T21:57:09+00:00",
+ "miseAJour": "2026-12-27T05:53:23+00:00",
  "sources": [
   {
    "id": "nvidia",
@@ -82,6 +82,22 @@
   }
  ],
  "articles": [
+  {
+   "titre": "Bienvenue sur le nouveau Korben.info !",
+   "lien": "https://korben.info/bienvenue-nouveau-korben-info.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-12-27T01:09:00+00:00",
+   "resume": "Nouveau look, plein de nouveaux services, un dock imaginé par mon fiston et un robot à qui poser vos questions. Petit tour de ce qui change sur le site.",
+   "source": "korben",
+   "sujet": false
+  },
+  {
+   "titre": "Kali Linux 2026.4 : GNOME 51, cinq nouveaux outils… Découvrez les nouveautés !",
+   "lien": "https://www.it-connect.fr/kali-linux-2026-4-nouveautes/",
+   "date": "2026-12-26T22:00:00+00:00",
+   "resume": "Kali Linux 2026.4 est disponible avec GNOME 51, un menu des applications repensé et cinq nouveaux outils. Voici les nouveautés et la mise à jour à faire.",
+   "source": "itconnect",
+   "sujet": false
+  },
   {
    "titre": "Linux : une porte dérobée est restée cachée un an dans Anacron, êtes-vous concerné ?",
    "lien": "https://www.it-connect.fr/anacron-porte-derobee-linux-cve-2026-159651/",
@@ -515,14 +531,6 @@
    "sujet": false
   },
   {
-   "titre": "ShieldBattery - Enfin un StarCraft en ligne sans lag",
-   "lien": "https://korben.info/shieldbattery-starcraft.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-12-23T10:08:05+00:00",
-   "resume": "Des fans ont ajouté à StarCraft le rollback des jeux de baston pour réduire le délai en ligne. C'est gratuit, et la version offerte du jeu suffit.",
-   "source": "korben",
-   "sujet": false
-  },
-  {
    "titre": "Mistral 5 Nano pour coder : notre comparatif maison face à Opus 5.5 et GPT-6.1 Terra",
    "lien": "https://next.ink/275296/mistral-5-nano-pour-coder-notre-comparatif-maison-face-a-opus-5-5-et-gpt-6-1-terra/",
    "date": "2026-12-23T09:44:08+00:00",
@@ -607,14 +615,6 @@
    "lien": "https://www.it-connect.fr/proxmox-ve-cve-2026-157312-console-acces-root/",
    "date": "2026-12-22T23:15:02+00:00",
    "resume": "Des failles critiques dans Proxmox VE permettent de devenir root sur l'hyperviseur à partir d'une simple console, dont la CVE-2026-157312. Les patchs sont là.",
-   "source": "itconnect",
-   "sujet": false
-  },
-  {
-   "titre": "CCIJP : les adresses, photos et pseudos de journalistes dérobés lors d’une cyberattaque",
-   "lien": "https://www.it-connect.fr/ccijp-cyberattaque-fuite-donnees-journalistes/",
-   "date": "2026-12-22T21:59:00+00:00",
-   "resume": "La CCIJP confirme une cyberattaque : adresses, photos et pseudonymes de journalistes ont été volés. 156 839 comptes sont touchés, voici ce que l'on sait.",
    "source": "itconnect",
    "sujet": false
   },
