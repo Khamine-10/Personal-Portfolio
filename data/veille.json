@@ -1,5 +1,5 @@
 {
- "miseAJour": "2026-12-27T13:28:19+00:00",
+ "miseAJour": "2026-12-27T22:22:47+00:00",
  "sources": [
   {
    "id": "nvidia",
@@ -82,6 +82,46 @@
   }
  ],
  "articles": [
+  {
+   "titre": "Les créateurs d’OpenCode lancent Blood, un langage de programmation à l’heure des agents IA",
+   "lien": "https://www.it-connect.fr/blood-langage-programmation-opencode/",
+   "date": "2026-12-27T18:39:00+00:00",
+   "resume": "Anomaly, l'équipe derrière OpenCode, lance Blood, un langage système open source proche de Rust. Fonctionnement, outils et limites, voici ce que l'on sait.",
+   "source": "itconnect",
+   "sujet": false
+  },
+  {
+   "titre": "Mac M5 : Asahi Linux démarre, mais ne dites pas encore adieu à macOS",
+   "lien": "https://www.it-connect.fr/asahi-linux-mac-m5-noyau-linux-7-5/",
+   "date": "2026-12-27T17:16:50+00:00",
+   "resume": "Les Mac M5 arrivent dans le noyau Linux 7.5 grâce à Asahi Linux, et les Mac M3 profitent des VM accélérées. Voici l'essentiel à savoir sur ces nouveautés.",
+   "source": "itconnect",
+   "sujet": false
+  },
+  {
+   "titre": "Caviar - Censurez vos PDF sans laisser le texte dessous",
+   "lien": "https://korben.info/caviar-caviardage-pdf-mac.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-12-27T16:34:26+00:00",
+   "resume": "Un rectangle noir dessiné sur un PDF peut laisser le texte copiable. Caviar refait chaque page en image sur Mac, mais la relecture vous revient.",
+   "source": "korben",
+   "sujet": false
+  },
+  {
+   "titre": "eMule Qt - Le Low ID n'est plus une fatalité",
+   "lien": "https://korben.info/emule-qt-nat-traversal.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-12-27T16:04:15+00:00",
+   "resume": "Ce portage d'eMule relie deux clients Low ID compatibles sans ouvrir de port. Si vous y ajoutez un compte premium d'hébergeur, une case est à décocher.",
+   "source": "korben",
+   "sujet": false
+  },
+  {
+   "titre": "Cette faille corrigée par iOS 27.3.1 permettait de pirater un iPhone via AirDrop",
+   "lien": "https://www.it-connect.fr/airdrop-faille-zero-click-iphone-cve-2026-114015/",
+   "date": "2026-12-27T16:00:00+00:00",
+   "resume": "Un fichier tel qu'un PDF envoyé par AirDrop pouvait mener à la prise de contrôle d'un iPhone, sans aucun clic. iOS 27.3.1 corrige la faille : patchez.",
+   "source": "itconnect",
+   "sujet": false
+  },
   {
    "titre": "MongoDB (CVE-2026-155101) : cette faille critique permet de changer le mot de passe de l’administrateur",
    "lien": "https://www.it-connect.fr/faille-mongodb-ops-manager-cve-2026-155101/",
@@ -499,22 +539,6 @@
    "sujet": false
   },
   {
-   "titre": "Une seule appli pour virer toutes vos applis sous Ubuntu / ZorinOS",
-   "lien": "https://korben.info/desinstalleur-linux-ubuntu.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-12-23T14:53:42+00:00",
-   "resume": "Florian, un lecteur, a développé un désinstalleur en français pour Ubuntu qui réunit APT, Snap, Flatpak, AppImage et Pipx. Attention à ce que chaque mode efface.",
-   "source": "korben",
-   "sujet": false
-  },
-  {
-   "titre": "Syncthing - Mettez à jour, vos dossiers pouvaient fuiter",
-   "lien": "https://korben.info/syncthing-faille-isolation-dossiers.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-12-23T14:46:00+00:00",
-   "resume": "Un appareil invité sur un seul dossier Syncthing pouvait lire des données des autres. La 2.2.0 corrige ça, mais elle n'arrive pas toute seule partout.",
-   "source": "korben",
-   "sujet": false
-  },
-  {
    "titre": "☕️ Le rachat de Hugging Face sera examiné par Bruxelles à la demande de NVIDIA",
    "lien": "https://next.ink/brief-article/le-rachat-de-hugging-face-sera-examine-par-bruxelles-a-la-demande-de-nvidia/",
    "date": "2026-12-23T14:20:11+00:00",
@@ -576,30 +600,6 @@
    "date": "2026-12-23T08:15:49+00:00",
    "resume": "Le Parlement allemand a adopté vendredi l’obligation, pour les fournisseurs d’accès à Internet, de conserver les adresses IP de toutes les connexions de leurs clients, sans qu’un soupçon d’infraction préalable soit…",
    "source": "next",
-   "sujet": false
-  },
-  {
-   "titre": "immich 4.0 est là : connexion par passkey, photos HDR… Quelles sont les nouveautés ?",
-   "lien": "https://www.it-connect.fr/immich-4-0-nouveautes/",
-   "date": "2026-12-23T07:50:00+00:00",
-   "resume": "immich 4.0 ajoute la connexion par passkey, les aperçus HDR et les notifications Apprise. Voici les nouveautés et les breaking changes à connaître.",
-   "source": "itconnect",
-   "sujet": false
-  },
-  {
-   "titre": "Windows 11 : Microsoft va supprimer le BIOS Legacy, plus moyen de se passer de l’UEFI",
-   "lien": "https://www.it-connect.fr/windows-11-fin-bios-legacy-uefi/",
-   "date": "2026-12-23T06:00:00+00:00",
-   "resume": "La prochaine version de Windows 11 et de Windows Server ne démarrera plus en BIOS Legacy. PC, VM Hyper-V de génération 1, PXE : ce changement est impactant.",
-   "source": "itconnect",
-   "sujet": false
-  },
-  {
-   "titre": "RCS2Shell : des messages RCS piégés permettaient de pirater Google Messages, sans aucun clic",
-   "lien": "https://www.it-connect.fr/rcs2shell-faille-google-messages-rcs/",
-   "date": "2026-12-23T05:00:00+00:00",
-   "resume": "RCS2Shell permettait d'exécuter du code dans Google Messages avec de simples messages RCS, sans aucun clic. Voici comment vous protéger de cette faille.",
-   "source": "itconnect",
    "sujet": false
   },
   {
