@@ -1,5 +1,5 @@
 {
- "miseAJour": "2026-12-27T22:22:47+00:00",
+ "miseAJour": "2026-12-28T06:48:09+00:00",
  "sources": [
   {
    "id": "nvidia",
@@ -82,6 +82,22 @@
   }
  ],
  "articles": [
+  {
+   "titre": "Home Assistant Installer : l’outil officiel pour créer votre serveur domotique",
+   "lien": "https://www.it-connect.fr/home-assistant-installer-application-officielle/",
+   "date": "2026-12-28T06:15:00+00:00",
+   "resume": "Home Assistant Installer 1.0 est disponible pour Windows, macOS et Linux. Raspberry Pi, mini PC, VM sur Proxmox VE : voici l'essentiel à savoir.",
+   "source": "itconnect",
+   "sujet": false
+  },
+  {
+   "titre": "authentik (CVE-2026-160086) : des exploits circulent, avez-vous installé le correctif de novembre ?",
+   "lien": "https://www.it-connect.fr/faille-authentik-cve-2026-160086/",
+   "date": "2026-12-28T05:00:00+00:00",
+   "resume": "Une faille critique dans authentik (CVE-2026-160086) permet d'accéder à une application protégée, sans compte. Voici les versions à installer.",
+   "source": "itconnect",
+   "sujet": false
+  },
   {
    "titre": "Les créateurs d’OpenCode lancent Blood, un langage de programmation à l’heure des agents IA",
    "lien": "https://www.it-connect.fr/blood-langage-programmation-opencode/",
@@ -555,14 +571,6 @@
    "sujet": true
   },
   {
-   "titre": "PowerToys 0.103 est disponible : Microsoft améliore la stabilité et la Palette de commandes",
-   "lien": "https://www.it-connect.fr/powertoys-0-103-nouveautes/",
-   "date": "2026-12-23T10:25:00+00:00",
-   "resume": "PowerToys 0.103 corrige plus de 24 bugs et blocages, ajoute un menu à la Palette de commandes et colle vos images en JPG. Voici les nouveautés.",
-   "source": "itconnect",
-   "sujet": false
-  },
-  {
    "titre": "ElevenLabs lance ElevenAI, un assistant IA pour automatiser les comptes rendus de réunion",
    "lien": "https://www.lemondeinformatique.fr/applications-developpement/elevenlabs-lance-elevenai-un-assistant-ia-pour-automatiser-les-comptes-rendus-de-reunion",
    "date": "2026-12-23T10:12:49+00:00",
@@ -584,14 +592,6 @@
    "date": "2026-12-23T09:34:43+00:00",
    "resume": "L'Union européenne impose aux États membres de proposer un portefeuille d'identité numérique d'ici au 24 décembre 2026. Si cette échéance approche, les particuliers français devront encore patienter jusqu'en 2027 pour…",
    "source": "lmi",
-   "sujet": false
-  },
-  {
-   "titre": "Magnolia : une future alternative européenne à Let’s Encrypt, avec des certificats post-quantiques gratuits",
-   "lien": "https://www.it-connect.fr/magnolia-alternative-europeenne-lets-encrypt-post-quantique/",
-   "date": "2026-12-23T08:55:00+00:00",
-   "resume": "Magnolia, une autorité de certification européenne, délivrera des certificats TLS post-quantiques gratuits via ACME. Voici ce qu'il faut savoir.",
-   "source": "itconnect",
    "sujet": false
   },
   {
