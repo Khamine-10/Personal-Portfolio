@@ -1,5 +1,5 @@
 {
- "miseAJour": "2026-12-28T06:48:09+00:00",
+ "miseAJour": "2026-12-28T22:34:54+00:00",
  "sources": [
   {
    "id": "nvidia",
@@ -83,6 +83,262 @@
  ],
  "articles": [
   {
+   "titre": "Vim : un simple fichier texte peut exécuter des commandes à votre insu (CVE-2026-160591)",
+   "lien": "https://www.it-connect.fr/vim-faille-cve-2026-160591-fichier-texte/",
+   "date": "2026-12-28T22:18:00+00:00",
+   "resume": "Une faille dans Vim (CVE-2026-160591) permet à un simple fichier texte d'exécuter des commandes. Debian, Ubuntu, RHEL : voici comment vous protéger.",
+   "source": "itconnect",
+   "sujet": false
+  },
+  {
+   "titre": "Cyberattaque chez Mistral AI : le code et les secrets d’utilisateurs de Vibe potentiellement exposés",
+   "lien": "https://www.it-connect.fr/cyberattaque-mistral-ai-vibe/",
+   "date": "2026-12-28T21:35:52+00:00",
+   "resume": "Un pirate a accédé à des environnements de Mistral Vibe en novembre 2026. Code source, fichiers, clés API : voici ce que l'on sait et comment réagir.",
+   "source": "itconnect",
+   "sujet": false
+  },
+  {
+   "titre": "☕️ Nouvelle fuite de données à Bercy, cette fois au service de consultation du plan cadastral",
+   "lien": "https://next.ink/brief-article/nouvelle-fuite-de-donnees-a-bercy-cette-fois-au-service-de-consultation-du-plan-cadastral/",
+   "date": "2026-12-28T20:28:14+00:00",
+   "resume": "Arrêtez nous si vous avez déjà lu ou entendu ça quelque part : le ministère de l’Économie a de nouveau été la cible d’une intrusion qui a débouché sur un vol de données, rapporte l’AFP (via Le Monde). Bercy a révélé ce…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "Avantages Jeunes : 1,8 million de fiches revendiquées",
+   "lien": "https://www.zataz.com/avantages-jeunes-18-million-de-fiches-revendiquees/",
+   "date": "2026-12-28T17:02:42+00:00",
+   "resume": "Avantages Jeunes : un pirate revendique 1,8 million de fiches contenant notamment des données de mineurs.",
+   "source": "zataz",
+   "sujet": false
+  },
+  {
+   "titre": "Proxmox Backup Server (PBS) : le guide complet pour sauvegarder Proxmox VE",
+   "lien": "https://www.it-connect.fr/tuto-proxmox-backup-server/",
+   "date": "2026-12-28T17:00:00+00:00",
+   "resume": "Tutoriel complet Proxmox Backup Server : installez PBS en LXC ou sur Debian, connectez Proxmox VE, chiffrez vos sauvegardes et testez la restauration.",
+   "source": "itconnect",
+   "sujet": false
+  },
+  {
+   "titre": "Wasp : un nouveau groupe de rançonneurs entre en scène",
+   "lien": "https://www.zataz.com/wasp-un-nouveau-groupe-de-ranconneurs-entre-en-scene/",
+   "date": "2026-12-28T16:45:14+00:00",
+   "resume": "Wasp, nouveau groupe de rançonneurs, revendique 17 victimes, dont Lausanne, Waterloo et la société XEFI.",
+   "source": "zataz",
+   "sujet": false
+  },
+  {
+   "titre": "Anthropic collectait des données de configuration de certains ordinateurs via Claude",
+   "lien": "https://next.ink/275768/anthropic-collectait-des-donnees-de-configuration-de-certains-ordinateurs-via-claude/",
+   "date": "2026-12-28T16:03:00+00:00",
+   "resume": "Un développeur chinois a découvert, en faisant de la rétro-ingénierie sur Claude, qu‘Anthropic avait introduit un module capable de récupérer de nombreuses données sur le système sur lequel il est installé. Après…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "Coinbase piraté, 45 millions de données à vendre",
+   "lien": "https://www.zataz.com/coinbase-pirate-45-millions-de-donnees-a-vendre/",
+   "date": "2026-12-28T15:58:04+00:00",
+   "resume": "Coinbase piraté à Noël. ZATAZ découvre la vente de 109 millions de données revendiquées de Coinbase et Binance.",
+   "source": "zataz",
+   "sujet": false
+  },
+  {
+   "titre": "☕️ Un remaster pour le fond d’écran de Windows XP, sans IA ni réunion interminable",
+   "lien": "https://next.ink/brief-article/un-remaster-pour-le-fond-decran-de-windows-xp-sans-ia-ni-reunion-interminable/",
+   "date": "2026-12-28T15:36:11+00:00",
+   "resume": "« Bliss » est une des images les plus iconiques du petit monde PC : le fond d’écran de Windows XP a effectivement accompagné des millions d’utilisateurs pendant des années. Est-ce qu’il fallait pour autant une version…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "Microsoft Teams : vous pouvez enfin choisir les extensions de fichiers à bloquer",
+   "lien": "https://www.it-connect.fr/microsoft-teams-extensions-fichiers-bloquees/",
+   "date": "2026-12-28T15:36:00+00:00",
+   "resume": "Microsoft Teams laisse enfin les administrateurs choisir les extensions de fichiers à bloquer dans les messages. Voici ce qu'il faut savoir avant d'y toucher.",
+   "source": "itconnect",
+   "sujet": false
+  },
+  {
+   "titre": "Cyberattaque : les aéroports de la Côte d’Azur touchés",
+   "lien": "https://www.zataz.com/cyberattaque-les-aeroports-de-la-cote-dazur-touches/",
+   "date": "2026-12-28T15:28:00+00:00",
+   "resume": "Cyberattaque contre Isoskèle : Aéroports de la Côte d’Azur confirme une violation de données personnelles de clients.",
+   "source": "zataz",
+   "sujet": false
+  },
+  {
+   "titre": "XEFI visé par le groupe de hackers WASP, qui menace de publier des données",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/xefi-vise-par-le-groupe-de-hackers-wasp-qui-menace-de-publier-des-donnees",
+   "date": "2026-12-28T15:18:04+00:00",
+   "resume": "Le prestataire informatique français XEFI fait l'objet d'une revendication de cyberattaque par un nouveau groupe cybercriminel baptisé WASP. La société XEFI Grand Lyon SAS figure sur son site de divulgation de données,…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "CachyOS Server Edition est disponible : des images prêtes à l’emploi pour Proxmox et le cloud",
+   "lien": "https://www.it-connect.fr/cachyos-server-edition-images-proxmox-cloud/",
+   "date": "2026-12-28T14:57:16+00:00",
+   "resume": "CachyOS Server Edition est disponible : images pour Proxmox VE, le cloud et les conteneurs, noyau dédié, pare-feu à activer. Voici une démo sur Proxmox VE.",
+   "source": "itconnect",
+   "sujet": false
+  },
+  {
+   "titre": "PaperCut NG et MF : des attaques assistées par IA exploitent plusieurs failles",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/papercut-ng-et-mf-des-attaques-assistees-par-ia-exploitent-plusieurs-failles",
+   "date": "2026-12-28T14:32:02+00:00",
+   "resume": "Des attaquants exploitent en chaîne plusieurs vulnérabilités des serveurs de gestion d'impression PaperCut NG et MF avec l'aide de l'IA, selon l'éditeur. Celui-ci indique avoir été alerté par des spécialistes du…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "WhatsApp renforce son chiffrement avec une protection contre les futures attaques quantiques",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/whatsapp-renforce-son-chiffrement-avec-une-protection-contre-les-futures-attaques-quantiques",
+   "date": "2026-12-28T14:27:14+00:00",
+   "resume": "L'objectif est de protéger les échanges contre les futures capacités de déchiffrement des ordinateurs quantiques, mais aussi contre les attaques dites « collecter maintenant, déchiffrer plus tard ».",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "Chez Meta, une réponse de l’IA vaut mieux qu’une « chiée de liens »",
+   "lien": "https://next.ink/275800/chez-meta-une-reponse-de-lia-vaut-mieux-quune-chiee-de-liens/",
+   "date": "2026-12-28T14:23:39+00:00",
+   "resume": "Meta a bien conscience que les réponses générées par l’IA risquent de détourner les internautes des sites web ayant servi à entraîner ses modèles. Des échanges internes rendus publics à la faveur d’une procédure…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "Cyberattaques de Noël : les accès aux SI et les prestataires en première ligne",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-de-noel-les-acces-aux-si-et-les-prestataires-en-premiere-ligne",
+   "date": "2026-12-28T14:12:00+00:00",
+   "resume": "Intrusion dans des environnements cloud de Mistral AI, données clients exposées chez les prestataires de La Poste Mobile et Nexity : les cyberattaques révélées autour de Noël, en France et à l'étranger, soulignent les…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "Des fabricants de consoles rétro épinglés pour leur recours à des puces mémoire Flash usagées",
+   "lien": "https://next.ink/275753/des-fabricants-de-consoles-retro-epingles-pour-leur-recours-a-des-puces-memoire-flash-usagees/",
+   "date": "2026-12-28T13:26:34+00:00",
+   "resume": "Des acquéreurs de consoles rétro portables commercialisées par les marques Anbernic et Mangmi ont découvert que leurs appareils, pourtant récents, embarquaient des puces mémoire vieilles de plusieurs années, et parfois…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "Mario saute et c'est l'IA qui pilote",
+   "lien": "https://korben.info/reseaux-neurones-super-mario-bros.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-12-28T13:04:39+00:00",
+   "resume": "Will Echols a glissé un réseau de neurones dans la mémoire de Super Mario Bros. en passant par les ports manette. Mario finit le monde 1-1 tout seul, sur émulateur.",
+   "source": "korben",
+   "sujet": false
+  },
+  {
+   "titre": "Shellvetica - La police qui répond à vos commandes Unix",
+   "lien": "https://korben.info/shellvetica-unix-police-truetype.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-12-28T12:50:21+00:00",
+   "resume": "Tapez une commande et la police dessine la réponse. Shellvetica simule un petit Unix, et la démo s'essaie depuis une page web, sans rien installer.",
+   "source": "korben",
+   "sujet": false
+  },
+  {
+   "titre": "L’éditeur scientifique Springer Nature inaccessible depuis 4 jours après un incident cyber",
+   "lien": "https://next.ink/275699/lediteur-scientifique-springer-nature-inaccessible-depuis-4-jours-apres-un-incident-cyber/",
+   "date": "2026-12-28T11:05:26+00:00",
+   "resume": "Springer Nature, l’un des plus gros éditeurs scientifiques, a été touché par un « incident de cybersécurité ». Depuis le 24 décembre dernier, aucun article publié chez cet éditeur n’est accessible en ligne. Les outils…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "☕️ Le code source de Windows 3.1, truffé de blagues de dev’ de 1992, a fuité sur archive.org",
+   "lien": "https://next.ink/brief-article/le-code-source-de-windows-3-1-truffe-de-blagues-de-dev-de-1992-a-fuite-sur-archive-org/",
+   "date": "2026-12-28T10:37:33+00:00",
+   "resume": "34 ans après son lancement, en avril 1992, une copie brute d’un CD contenant le code source de l’implémentation de Windows 3.1 dans IBM OS/2 v2.x vient d’être mise en ligne, ce 25 décembre 2026, sur archive.org. Le code…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "Semi-conducteurs : Donald Trump s'apprête à renforcer les restrictions américaines sur les exportations de puces vers la Chine",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/semi-conducteurs-donald-trump-s-apprete-a-renforcer-les-restrictions-americaines-sur-les-exportations-de-puces-vers-la-chine",
+   "date": "2026-12-28T10:33:47+00:00",
+   "resume": "Le président américain Donald Trump a annoncé son intention de promulguer une nouvelle législation visant à limiter l'accès de la Chine aux semi-conducteurs les plus avancés dédiés à l'intelligence artificielle.",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "Adminer : cette faille critique permet d’exécuter du code depuis la page de connexion",
+   "lien": "https://www.it-connect.fr/faille-critique-adminer-6-3-4/",
+   "date": "2026-12-28T10:00:00+00:00",
+   "resume": "Une faille critique d'Adminer permet d'exécuter du code sur un serveur web, sans mot de passe. PHP, Docker, Debian : voici comment vous protéger.",
+   "source": "itconnect",
+   "sujet": false
+  },
+  {
+   "titre": "Amendes.gouv.fr toujours suspendu, quatre jours après une suspicion d’attaque",
+   "lien": "https://next.ink/275689/amendes-gouv-fr-toujours-suspendu-quatre-jours-apres-une-suspicion-dattaque/",
+   "date": "2026-12-28T09:52:25+00:00",
+   "resume": "Le site amendes.gouv.fr, dédié au télépaiement des contraventions, répond toujours aux abonnés absents lundi 28 décembre, quatre jours après une suspicion d’attaque survenue sur les infrastructures du prestataire en…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "☕️ Mistral AI a été brièvement piraté : des sandboxes Vibe touchées",
+   "lien": "https://next.ink/brief-article/mistral-ai-a-ete-brievement-pirate-des-sandboxes-vibe-touchees/",
+   "date": "2026-12-28T08:48:59+00:00",
+   "resume": "L’entreprise d’Arthur Mensch a subi un piratage en novembre dernier. Mistral a envoyé un mail ce 24 décembre à une partie de ses utilisateurs qui se servait de ses services Vibe Code et Vibe Work, comme l’a signalé l’un…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "Windows 3.1 - Le code source a fuité",
+   "lien": "https://korben.info/windows-3-1-code-source-fuite.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-12-28T08:44:53+00:00",
+   "resume": "Un CD présenté comme le code source de Windows 3.1 pour OS/2 est en ligne. Des bidouilleurs l'ont déjà compilé, mais il reste sous copyright.",
+   "source": "korben",
+   "sujet": false
+  },
+  {
+   "titre": "Odysseus - Retrouvez les colonnes du Finder sous Linux",
+   "lien": "https://korben.info/odysseus-gestionnaire-fichiers-linux.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-12-28T08:08:30+00:00",
+   "resume": "Odysseus combine l'allure de Nautilus, la vue en colonnes du Finder et un double panneau. Le projet est tout jeune : commencez par des copies.",
+   "source": "korben",
+   "sujet": false
+  },
+  {
+   "titre": "Starshield : SpaceX reconnaît avoir imposé des restrictions à l’armée ukrainienne",
+   "lien": "https://next.ink/275663/starshield-spacex-reconnait-avoir-impose-des-restrictions-a-larmee-ukrainienne/",
+   "date": "2026-12-28T08:08:23+00:00",
+   "resume": "Les drones ukrainiens allaient trop vite au goût de SpaceX. L’entreprise reconnaît avoir imposé une limite de vitesse à Starlink en Ukraine, au motif que le contrat souscrit par l’armée américaine pour le compte de Kiev…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "Calendrier de l’Avent 2026 : le récap’ des 24 outils open source à découvrir",
+   "lien": "https://www.it-connect.fr/calendrier-avent-2026-24-outils-open-source/",
+   "date": "2026-12-28T08:00:00+00:00",
+   "resume": "Sysadmin, cybersécurité, auto-hébergement : retrouvez les 24 outils open source présentés dans mon calendrier de l'Avent 2026, avec les liens utiles.",
+   "source": "itconnect",
+   "sujet": false
+  },
+  {
+   "titre": "Dope OS - Doom dans un GIF, et comment y mettre votre jeu",
+   "lien": "https://korben.info/dope-os-linux-doom-gif.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-12-28T07:44:27+00:00",
+   "resume": "Renommez le GIF de Dope OS en .html et un Linux avec Doom démarre dans votre navigateur. Voici comment mettre votre programme dans un GIF, mini-jeu Korben à l'appui.",
+   "source": "korben",
+   "sujet": false
+  },
+  {
+   "titre": "MATCH Act : Donald Trump dit non à une loi qu’il va laisser passer",
+   "lien": "https://next.ink/275665/match-act-donald-trump-dit-non-a-une-loi-quil-va-laisser-passer/",
+   "date": "2026-12-28T06:53:27+00:00",
+   "resume": "Donald Trump ne signera finalement pas la loi durcissant les restrictions à l’exportation vers la Chine des équipements de fabrication de puces. Mais le président américain ne s’opposera pas non plus à son entrée en…",
+   "source": "next",
+   "sujet": false
+  },
+  {
    "titre": "Home Assistant Installer : l’outil officiel pour créer votre serveur domotique",
    "lien": "https://www.it-connect.fr/home-assistant-installer-application-officielle/",
    "date": "2026-12-28T06:15:00+00:00",
@@ -96,6 +352,30 @@
    "date": "2026-12-28T05:00:00+00:00",
    "resume": "Une faille critique dans authentik (CVE-2026-160086) permet d'accéder à une application protégée, sans compte. Voici les versions à installer.",
    "source": "itconnect",
+   "sujet": false
+  },
+  {
+   "titre": "Vulnérabilité dans Forgejo (28 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1754/",
+   "date": "2026-12-28T00:00:00+00:00",
+   "resume": "Une vulnérabilité a été découverte dans Forgejo. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+   "source": "certfr",
+   "sujet": false
+  },
+  {
+   "titre": "Vulnérabilité dans HestiaCP (28 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1755/",
+   "date": "2026-12-28T00:00:00+00:00",
+   "resume": "Une vulnérabilité a été découverte dans HestiaCP. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+   "source": "certfr",
+   "sujet": false
+  },
+  {
+   "titre": "Multiples vulnérabilités dans easypanel (28 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1756/",
+   "date": "2026-12-28T00:00:00+00:00",
+   "resume": "De multiples vulnérabilités ont été découvertes dans easypanel. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et un contournement de la politique de sécurité.",
+   "source": "certfr",
    "sujet": false
   },
   {
@@ -203,22 +483,6 @@
    "sujet": false
   },
   {
-   "titre": "Linux : une porte dérobée est restée cachée un an dans Anacron, êtes-vous concerné ?",
-   "lien": "https://www.it-connect.fr/anacron-porte-derobee-linux-cve-2026-159651/",
-   "date": "2026-12-26T20:50:00+00:00",
-   "resume": "Google a découvert une porte dérobée dans Anacron (CVE-2026-159651). Debian testing, Ubuntu 26.10 et Kali Linux sont touchés : êtes-vous concerné ?",
-   "source": "itconnect",
-   "sujet": false
-  },
-  {
-   "titre": "ZeroTier piraté : pourquoi il faut recréer vos réseaux VPN ?",
-   "lien": "https://www.it-connect.fr/zerotier-piratage-cles-controleur/",
-   "date": "2026-12-26T20:08:49+00:00",
-   "resume": "ZeroTier a subi une intrusion : les clés qui servent à gérer vos réseaux virtuels ont pu être exposées. Voici pourquoi il est conseillé de les recréer.",
-   "source": "itconnect",
-   "sujet": false
-  },
-  {
    "titre": "Flock : Petit Best-of Vol.1",
    "lien": "https://next.ink/274046/flock-petit-best-of-vol-1/",
    "date": "2026-12-26T12:37:00+00:00",
@@ -248,14 +512,6 @@
    "date": "2026-12-26T07:43:25+00:00",
    "resume": "Epic Games, Steam, GOG, itch.io : la page Jeux gratuits de korben.info classe les jeux offerts par heure de fin et se filtre selon votre machine.",
    "source": "korben",
-   "sujet": false
-  },
-  {
-   "titre": "Microsoft Patch Tuesday : retour sur 2026, une année exceptionnelle avec 6 498 failles corrigées",
-   "lien": "https://www.it-connect.fr/patch-tuesday-bilan-2026/",
-   "date": "2026-12-26T07:00:00+00:00",
-   "resume": "En 2026, Microsoft a corrigé 6 498 failles lors de ses Patch Tuesday, près de six fois plus qu'en 2025. Bilan chiffré, graphiques et prévisions pour 2027.",
-   "source": "itconnect",
    "sujet": false
   },
   {
@@ -347,14 +603,6 @@
    "sujet": false
   },
   {
-   "titre": "Pays-Bas : la justice interdit à Meta de vendre ses lunettes connectées",
-   "lien": "https://next.ink/275629/pays-bas-la-justice-interdit-a-meta-de-vendre-ses-lunettes-connectees/",
-   "date": "2026-12-24T14:03:27+00:00",
-   "resume": "La justice néerlandaise a remis à Meta un cadeau empoisonné en cette veille de Noël : l’interdiction de vendre ses lunettes connectées. La décision, rendue en référé, est provisoire mais elle pourrait bien donner des…",
-   "source": "next",
-   "sujet": false
-  },
-  {
    "titre": "OpenAI met fin au support de ChatGPT et Codex sur les Mac Intel",
    "lien": "https://www.lemondeinformatique.fr/applications-developpement/openai-met-fin-au-support-de-chatgpt-et-codex-sur-les-mac-intel",
    "date": "2026-12-24T13:30:00+00:00",
@@ -368,14 +616,6 @@
    "date": "2026-12-24T12:30:00+00:00",
    "resume": "Huit mois après l'annonce de leur rapprochement, les deux spécialistes de l'IA réunissent leurs activités sous la marque Cohere. Le canadien renforce ses capacités de recherche en Allemagne et prévoit de déployer ses…",
    "source": "lmi",
-   "sujet": false
-  },
-  {
-   "titre": "Mistral AI lance Discovery, un laboratoire de recherche scientifique inspiré des Bell Labs",
-   "lien": "https://next.ink/275393/mistral-ai-lance-discovery-un-laboratoire-de-recherche-scientifique-inspire-des-bell-labs/",
-   "date": "2026-12-24T11:26:10+00:00",
-   "resume": "Mistral AI annonce le lancement d’une nouvelle équipe, inspirée des célèbres Bell Labs, dont l’objectif sera de faire progresser la recherche scientifique « grâce à des modèles d’IA ouverts, souverains et de pointe »,…",
-   "source": "next",
    "sujet": false
   },
   {
@@ -395,67 +635,11 @@
    "sujet": false
   },
   {
-   "titre": "IA générative : la quantification des LLM expliquée simplement, avec Qwen4-35B-A3B",
-   "lien": "https://next.ink/275480/ia-generative-la-quantification-des-llm-expliquee-simplement-avec-qwen4-35b-a3b/",
-   "date": "2026-12-24T09:26:05+00:00",
-   "resume": "La quantification consiste à réduire l’espace occupé en mémoire par les grands modèles de langage, permettant ainsi de les faire tourner sur des cartes graphiques plus raisonnables. Cette technique n’est par contre pas…",
-   "source": "next",
-   "sujet": false
-  },
-  {
    "titre": "Anthropic précise quelles données les entreprises peuvent extraire de Claude",
    "lien": "https://www.lemondeinformatique.fr/it-direction/anthropic-precise-quelles-donnees-les-entreprises-peuvent-extraire-de-claude",
    "date": "2026-12-24T09:05:17+00:00",
    "resume": "Dans une mise à jour de sa documentation technique, Anthropic détaille les conditions d'export des données de Claude Meetings et de Claude Duet. L'éditeur précise notamment quelles informations peuvent rester…",
    "source": "lmi",
-   "sujet": false
-  },
-  {
-   "titre": "Kassis 1.2 - Nouveau look et des modèles locaux plus légers",
-   "lien": "https://korben.info/kassis-1-2-dictee-vocale-mac.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-12-24T08:50:30+00:00",
-   "resume": "Kassis 1.2.0, mon app de dictée vocale locale pour Mac, refait son interface et accueille Cohere Transcribe 2, Whisper Turbo Q5, Hy-MT3 et Qwen 3.5.",
-   "source": "korben",
-   "sujet": false
-  },
-  {
-   "titre": "Tables - Un mini-tableur inspiré d'Apple Notes",
-   "lien": "https://korben.info/tables-tableur-natif-macos.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-12-24T08:35:12+00:00",
-   "resume": "Tables est un petit tableur Mac inspiré d'Apple Notes. Dans la version 0.1.3 compilée sous Linux, quatre montants à virgule donnent un total de 0.",
-   "source": "korben",
-   "sujet": false
-  },
-  {
-   "titre": "Comment les cybercriminels délèguent leurs attaques à des agents IA",
-   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/comment-les-cybercriminels-deleguent-leurs-attaques-a-des-agents-ia",
-   "date": "2026-12-24T08:00:00+00:00",
-   "resume": "En cinq jours, un attaquant a sollicité plus de 17 000 fois deux modèles de langage pour cibler des établissements financiers. Microsoft estime ses dépenses d'inférence à 30 dollars. Des conversations retrouvées sur des…",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
-   "titre": "Un Mac Classic passe deux ans sur un toit au Canada et il fonctionne toujours",
-   "lien": "https://next.ink/275476/un-mac-classic-passe-deux-ans-sur-un-toit-au-canada-et-il-fonctionne-toujours/",
-   "date": "2026-12-24T07:42:00+00:00",
-   "resume": "Il faut bien plus que le rude hiver canadien pour venir à bout d’un Mac Classic. Le Mac Classic est vraiment une machine increvable. John, l’animateur de la chaîne YouTube CelGenStudios, a eu l’idée de mettre à…",
-   "source": "next",
-   "sujet": false
-  },
-  {
-   "titre": "☕️ #LIDD : la meilleure manière de jouer à GTA VI",
-   "lien": "https://next.ink/brief-article/lidd-la-meilleure-maniere-de-jouer-a-gta-vi/",
-   "date": "2026-12-24T06:50:22+00:00",
-   "resume": "Morph, youtubeur-bricoleur-codeur de son état, a trouvé comment profiter pleinement du souci maladif du détail des développeurs de Rockstar : en jouant à GTA VI sur un écran minuscule, placé dans un test de grossesse.…",
-   "source": "next",
-   "sujet": false
-  },
-  {
-   "titre": "Windows XP : Microsoft remixe le fond d’écran Bliss pour Windows 11, avec une version nuit",
-   "lien": "https://www.it-connect.fr/fond-ecran-bliss-windows-xp-windows-11/",
-   "date": "2026-12-24T06:00:00+00:00",
-   "resume": "Microsoft a publié deux fonds d'écran gratuits pour Windows 11, inspirés du Bliss de Windows XP : version jour, version nuit. Voici où les télécharger en 5K.",
-   "source": "itconnect",
    "sujet": false
   },
   {
@@ -472,134 +656,6 @@
    "date": "2026-12-24T00:00:00+00:00",
    "resume": "Le 24 décembre 2026, l'éditeur PaperCut a publié une annonce anticipée d'une mise à jour de sécurité importante des produits PaperCut NG et MF, planifiée le 29 décembre 2026. Les identifiants CVE ainsi que les détails…",
    "source": "certfr",
-   "sujet": false
-  },
-  {
-   "titre": "Télé Noël - Entourez vos films au stylo comme avant l'an 2000",
-   "lien": "https://korben.info/telenoel-magazine-tele-noel.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-12-23T22:43:58+00:00",
-   "resume": "Télé Noël remet le magazine télé à 7,50 F dans votre navigateur, avec les programmes des vacances 2026, un Minitel et 164 secrets. Pensez juste à recontrôler l'horaire le jour même.",
-   "source": "korben",
-   "sujet": false
-  },
-  {
-   "titre": "Microsoft Edge pourra synchroniser vos mots de passe avec Copilot à partir de janvier 2027",
-   "lien": "https://www.it-connect.fr/edge-copilot-synchronisation-mots-de-passe/",
-   "date": "2026-12-23T21:17:24+00:00",
-   "resume": "Microsoft va proposer de synchroniser les mots de passe d'Edge avec l'application Copilot dès mi-janvier 2027. Voici les réglages à vérifier en entreprise.",
-   "source": "itconnect",
-   "sujet": false
-  },
-  {
-   "titre": "Un employé de Tailscale bricole un client pour Windows 98",
-   "lien": "https://korben.info/tailscale-windows-98-hack-week.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-12-23T18:38:38+00:00",
-   "resume": "TS98 a été montré pendant la Hack Week de Tailscale, sans lien de téléchargement. Mais vous pouvez déjà joindre un vieux PC autrement.",
-   "source": "korben",
-   "sujet": false
-  },
-  {
-   "titre": "Noyau Linux : 548 CVE publiées en une journée, dont une faille vieille de 14 ans",
-   "lien": "https://www.it-connect.fr/noyau-linux-548-cve-faille-tun-cve-2026-146388/",
-   "date": "2026-12-23T18:20:00+00:00",
-   "resume": "548 CVE pour le noyau Linux en une seule journée, dont une faille vieille de 14 ans dans TUN et un bug iSCSI. Voici les versions à installer.",
-   "source": "itconnect",
-   "sujet": false
-  },
-  {
-   "titre": "Des centaines de fuites de données en 2026, annus horribilis de la cybersécurité",
-   "lien": "https://next.ink/275357/des-centaines-de-fuites-de-donnees-en-2026-annus-horribilis-de-la-cybersecurite/",
-   "date": "2026-12-23T17:05:08+00:00",
-   "resume": "En 2026, des centaines de services (au bas mot) ont été piratés et des centaines de millions de données personnelles dérobées. Difficile d’être précis entre les pirates qui ont tendance à gonfler les chiffres et les…",
-   "source": "next",
-   "sujet": false
-  },
-  {
-   "titre": "Claude Code : comment connecter votre compte Canva via MCP ?",
-   "lien": "https://www.it-connect.fr/claude-code-comment-connecter-votre-compte-canva-via-mcp/",
-   "date": "2026-12-23T17:00:00+00:00",
-   "resume": "Envie de créer des designs Canva depuis votre terminal ? Suivez ce guide pour configurer le serveur MCP officiel avec Claude Code.",
-   "source": "itconnect",
-   "sujet": false
-  },
-  {
-   "titre": "Les vrais experts de Grammarly obtiennent réparation pour leurs doubles IA",
-   "lien": "https://next.ink/275453/les-vrais-experts-de-grammarly-obtiennent-reparation-pour-leurs-doubles-ia/",
-   "date": "2026-12-23T16:34:09+00:00",
-   "resume": "Grammarly, le correcteur grammatical et orthographique en ligne, a accepté un accord à l’amiable avec des auteurs spoliés par sa fonction de révision de textes par IA. L’entreprise va débourser jusqu’à 3,5 millions de…",
-   "source": "next",
-   "sujet": false
-  },
-  {
-   "titre": "Nvidia prépare une direction collégiale en cas de départ de Jensen Huang",
-   "lien": "https://www.lemondeinformatique.fr/it-direction/nvidia-prepare-une-direction-collegiale-en-cas-de-depart-de-jensen-huang",
-   "date": "2026-12-23T16:11:09+00:00",
-   "resume": "La démission temporaire de Jensen Huang en novembre a conduit Nvidia à revoir son plan de succession. Une équipe de dirigeants assurera la continuité des activités en cas de départ soudain de son cofondateur. Le…",
-   "source": "lmi",
-   "sujet": true
-  },
-  {
-   "titre": "Apollo Ambient - Houston vous tient compagnie au boulot",
-   "lien": "https://korben.info/apollo-ambient.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-12-23T15:05:14+00:00",
-   "resume": "Un fond sonore gratuit dans le navigateur, qui mêle musique générée en direct et vraies voix du centre de contrôle d'Apollo 11. Et les voix se coupent.",
-   "source": "korben",
-   "sujet": false
-  },
-  {
-   "titre": "Le Portugal passe en « mode alerte » face aux cyberattaques et pointe l’IA du doigt",
-   "lien": "https://next.ink/275365/le-portugal-passe-en-mode-alerte-face-aux-cyberattaques-et-pointe-lia-du-doigt/",
-   "date": "2026-12-23T15:04:12+00:00",
-   "resume": "La France n’est pas le seul pays européen à crouler sous les cyberattaques et les fuites de données. C’est le cas également du Portugal qui, ce 22 décembre, a décidé d’activer sa cellule nationale de crise en matière de…",
-   "source": "next",
-   "sujet": false
-  },
-  {
-   "titre": "☕️ Le rachat de Hugging Face sera examiné par Bruxelles à la demande de NVIDIA",
-   "lien": "https://next.ink/brief-article/le-rachat-de-hugging-face-sera-examine-par-bruxelles-a-la-demande-de-nvidia/",
-   "date": "2026-12-23T14:20:11+00:00",
-   "resume": "La Commission européenne va avoir son mot à dire sur l’acquisition de Hugging Face par NVIDIA. La transaction à 12,9 milliards de dollars annoncée en septembre n’atteint pas les seuils de notification fixés dans le…",
-   "source": "next",
-   "sujet": true
-  },
-  {
-   "titre": "En 2026, les datacenters IA redessinent la carte des câbles sous-marins",
-   "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/en-2026-les-datacenters-ia-redessinent-la-carte-des-cables-sous-marins",
-   "date": "2026-12-23T12:02:42+00:00",
-   "resume": "De l'Inde à l'Australie, les besoins en électricité et en connectivité des infrastructures de calcul orientent les investissements dans les réseaux sous-marins. Sur l'Atlantique, les fournisseurs d'infrastructures…",
-   "source": "lmi",
-   "sujet": true
-  },
-  {
-   "titre": "ElevenLabs lance ElevenAI, un assistant IA pour automatiser les comptes rendus de réunion",
-   "lien": "https://www.lemondeinformatique.fr/applications-developpement/elevenlabs-lance-elevenai-un-assistant-ia-pour-automatiser-les-comptes-rendus-de-reunion",
-   "date": "2026-12-23T10:12:49+00:00",
-   "resume": "L'éditeur spécialisé dans la synthèse vocale étend son offre aux usages bureautiques avec ElevenAI. Cette application pour Mac combine dictée vocale, transcription de réunions, génération de comptes rendus et…",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
-   "titre": "Mistral 5 Nano pour coder : notre comparatif maison face à Opus 5.5 et GPT-6.1 Terra",
-   "lien": "https://next.ink/275296/mistral-5-nano-pour-coder-notre-comparatif-maison-face-a-opus-5-5-et-gpt-6-1-terra/",
-   "date": "2026-12-23T09:44:08+00:00",
-   "resume": "Comment se place Mistral 5 Nano par rapport à Opus 5.5 et GPT-6.1 Terra, les deux grands modèles de langage du moment grand public ayant pignon sur rue ? Nous avons passé les trois modèles à notre moulinette maison pour…",
-   "source": "next",
-   "sujet": false
-  },
-  {
-   "titre": "Identité numérique européenne : le portefeuille EUDI attendu en France courant 2027",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/identite-numerique-europeenne-le-portefeuille-eudi-attendu-en-france-courant-2027",
-   "date": "2026-12-23T09:34:43+00:00",
-   "resume": "L'Union européenne impose aux États membres de proposer un portefeuille d'identité numérique d'ici au 24 décembre 2026. Si cette échéance approche, les particuliers français devront encore patienter jusqu'en 2027 pour…",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
-   "titre": "L’Allemagne adopte la conservation des adresses IP pendant trois mois",
-   "lien": "https://next.ink/274855/lallemagne-adopte-la-conservation-des-adresses-ip-pendant-trois-mois/",
-   "date": "2026-12-23T08:15:49+00:00",
-   "resume": "Le Parlement allemand a adopté vendredi l’obligation, pour les fournisseurs d’accès à Internet, de conserver les adresses IP de toutes les connexions de leurs clients, sans qu’un soupçon d’infraction préalable soit…",
-   "source": "next",
    "sujet": false
   },
   {
@@ -675,43 +731,11 @@
    "sujet": false
   },
   {
-   "titre": "ShinyHunters : deux Français inculpés aux États-Unis",
-   "lien": "https://www.zataz.com/shinyhunters-deux-francais-inculpes-aux-etats-unis/",
-   "date": "2026-12-21T21:46:33+00:00",
-   "resume": "ShinyHunters : deux Français inculpés aux États-Unis pour piratage, extorsion et exploitation de BreachForums.",
-   "source": "zataz",
-   "sujet": false
-  },
-  {
-   "titre": "Neuf mises en examen dans le piratage du Crédit Mutuel Arkéa",
-   "lien": "https://www.zataz.com/piratage-du-credit-mutuel-arkea-neuf-mises-en-examen/",
-   "date": "2026-12-21T16:25:33+00:00",
-   "resume": "Piratage du Crédit Mutuel Arkéa : neuf mises en examen. Des pirates d'à peine 20 ans, spécialistes de la crypto.",
-   "source": "zataz",
-   "sujet": false
-  },
-  {
-   "titre": "Carte de presse : une fuite menace les journalistes",
-   "lien": "https://www.zataz.com/carte-de-presse-une-fuite-menace-les-journalistes/",
-   "date": "2026-12-21T15:45:30+00:00",
-   "resume": "Fuite de données de la CCIJP : 156 242 personnes exposées et de nouveaux risques pour les journalistes français.",
-   "source": "zataz",
-   "sujet": false
-  },
-  {
    "titre": "Menace associée aux environnements agentiques offensifs et recommandations (21 décembre 2026)",
    "lien": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-011/",
    "date": "2026-12-21T00:00:00+00:00",
    "resume": "Les membres du Centre de Coordination des Crises Cyber (C4*) ont connaissance de plusieurs incidents de sécurité liés à l’utilisation par les attaquants d’outils exploitant le potentiel de l’intelligence artificielle…",
    "source": "certfr",
-   "sujet": false
-  },
-  {
-   "titre": "Faux iPhone 18 Pro Max : attention à l’arnaque",
-   "lien": "https://www.zataz.com/faux-iphone-18-pro-max-attention-a-larnaque/",
-   "date": "2026-12-20T09:28:51+00:00",
-   "resume": "ZATAZ détecte des ventes de faux iPhone 18 Pro Max. Découvrez les dangers et les recours possibles.",
-   "source": "zataz",
    "sujet": false
   },
   {
@@ -745,30 +769,6 @@
    "resume": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA…",
    "source": "nvidia",
    "sujet": true
-  },
-  {
-   "titre": "Evolution des publications vulnérabilités du CERT-FR (17 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-053/",
-   "date": "2026-12-17T00:00:00+00:00",
-   "resume": "Depuis plus de 26 ans, le CERT-FR publie sur son site des avis de sécurité, alertes et bulletins d’actualité destinés à informer des vulnérabilités affectant des logiciels utilisés par ses bénéficiaires. Le CERT-FR a…",
-   "source": "certfr",
-   "sujet": false
-  },
-  {
-   "titre": "Vulnérabilité dans Drupal (17 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1741/",
-   "date": "2026-12-17T00:00:00+00:00",
-   "resume": "Une vulnérabilité a été découverte dans Drupal. Elle permet à un attaquant de provoquer une atteinte à la confidentialité des données.",
-   "source": "certfr",
-   "sujet": false
-  },
-  {
-   "titre": "Vulnérabilité dans Keycloak (17 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1744/",
-   "date": "2026-12-17T00:00:00+00:00",
-   "resume": "Une vulnérabilité a été découverte dans Keycloak. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
-   "source": "certfr",
-   "sujet": false
   },
   {
    "titre": "What Should Companies Invest in When AI Models Keep Getting Better?",
