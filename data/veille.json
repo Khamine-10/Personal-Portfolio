@@ -1,5 +1,5 @@
 {
- "miseAJour": "2026-12-28T22:34:54+00:00",
+ "miseAJour": "2026-12-29T07:16:46+00:00",
  "sources": [
   {
    "id": "nvidia",
@@ -82,6 +82,30 @@
   }
  ],
  "articles": [
+  {
+   "titre": "Les données des joueurs PlayStation pourront servir à entraîner l’IA de Sony",
+   "lien": "https://next.ink/275863/les-donnees-des-joueurs-playstation-pourront-servir-a-entrainer-lia-de-sony/",
+   "date": "2026-12-29T07:07:00+00:00",
+   "resume": "Les joueurs PlayStation viennent d’apprendre, avec trois mois de retard, que Sony se réserve désormais le droit d’utiliser leurs données personnelles pour entraîner des modèles d’IA. Les joueurs PlayStation un peu…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "Liaison, espionnage et puces NVIDIA : la justice singapourienne poursuit Megaspeed",
+   "lien": "https://next.ink/275867/liaison-espionnage-et-puces-nvidia-la-justice-singapourienne-poursuit-megaspeed/",
+   "date": "2026-12-29T06:12:36+00:00",
+   "resume": "À Singapour, la justice poursuit Megaspeed pour son rôle présumé dans la revente frauduleuse de 576 serveurs NVIDIA. L’entreprise était autrefois dirigée par Alice Huang, dont la liaison avec Jensen Huang lui a provoqué…",
+   "source": "next",
+   "sujet": true
+  },
+  {
+   "titre": "Claude Desktop cachait un module capable de scanner votre PC, Anthropic le retire",
+   "lien": "https://www.it-connect.fr/claude-desktop-umber-finch-module-cache/",
+   "date": "2026-12-28T22:54:00+00:00",
+   "resume": "Umber Finch, un module chiffré de Claude Desktop, pouvait inspecter votre ordinateur. Anthropic l'a retiré de son application : voici ce que l'on sait.",
+   "source": "itconnect",
+   "sujet": false
+  },
   {
    "titre": "Vim : un simple fichier texte peut exécuter des commandes à votre insu (CVE-2026-160591)",
    "lien": "https://www.it-connect.fr/vim-faille-cve-2026-160591-fichier-texte/",
@@ -475,14 +499,6 @@
    "sujet": false
   },
   {
-   "titre": "Kali Linux 2026.4 : GNOME 51, cinq nouveaux outils… Découvrez les nouveautés !",
-   "lien": "https://www.it-connect.fr/kali-linux-2026-4-nouveautes/",
-   "date": "2026-12-26T22:00:00+00:00",
-   "resume": "Kali Linux 2026.4 est disponible avec GNOME 51, un menu des applications repensé et cinq nouveaux outils. Voici les nouveautés et la mise à jour à faire.",
-   "source": "itconnect",
-   "sujet": false
-  },
-  {
    "titre": "Flock : Petit Best-of Vol.1",
    "lien": "https://next.ink/274046/flock-petit-best-of-vol-1/",
    "date": "2026-12-26T12:37:00+00:00",
@@ -579,27 +595,11 @@
    "sujet": false
   },
   {
-   "titre": "Cyberattaques : au Canada comme en Europe, les autorités conseillent de garder du cash",
-   "lien": "https://next.ink/275647/cyberattaques-au-canada-comme-en-europe-les-autorites-conseillent-de-garder-du-liquide/",
-   "date": "2026-12-24T15:06:29+00:00",
-   "resume": "Le bon vieux billet de banque garde quelques avantages, à commencer par celui de ne pas avoir besoin d’être connecté à internet pour régler des achats. Face à la multiplication des cyberattaques, les autorités au Canada…",
-   "source": "next",
-   "sujet": false
-  },
-  {
    "titre": "Sam Altman propose une agence fédérale pour limiter les capacités des IA les plus avancées",
    "lien": "https://www.lemondeinformatique.fr/it-direction/sam-altman-propose-une-agence-federale-pour-limiter-les-capacites-des-ia-les-plus-avancees",
    "date": "2026-12-24T14:17:25+00:00",
    "resume": "Les laboratoires développant les modèles d'IA les plus avancés devraient démontrer leur capacité à en maîtriser les risques avant de franchir certains seuils de performance. Le directeur général d'OpenAI souhaite…",
    "source": "lmi",
-   "sujet": false
-  },
-  {
-   "titre": "La quantification à l’épreuve : on a testé 12 versions de Qwen4-35B-A3B, de BF16 à Q1",
-   "lien": "https://next.ink/275542/la-quantification-a-lepreuve-on-a-teste-12-versions-de-qwen4-35b-a3b-de-bf16-a-q1/",
-   "date": "2026-12-24T14:15:16+00:00",
-   "resume": "Quantifier un modèle réduit de manière importante l’espace occupé en mémoire et permet de tourner sur des cartes plus petites. Diviser la taille des poids par deux, quatre voire quasiment 10 a-t-elle une incidence forte…",
-   "source": "next",
    "sujet": false
   },
   {
