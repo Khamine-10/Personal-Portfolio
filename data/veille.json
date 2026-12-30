@@ -1,5 +1,5 @@
 {
- "miseAJour": "2026-12-29T20:03:22+00:00",
+ "miseAJour": "2026-12-30T06:40:32+00:00",
  "sources": [
   {
    "id": "nvidia",
@@ -82,6 +82,110 @@
   }
  ],
  "articles": [
+  {
+   "titre": "Squarefoot - Le Tamagotchi GPS qui survivra à votre canapé",
+   "lien": "https://korben.info/squarefoot-tamagotchi-explorer.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-12-30T06:09:02+00:00",
+   "resume": "Ce Tamagotchi GPS grandit quand vous explorez de nouveaux endroits. Et si vous restez au bureau ? D'après son code, il ne meurt pas, il attend.",
+   "source": "korben",
+   "sujet": false
+  },
+  {
+   "titre": "ARTEX : des agents IA testent en masse les mots de passe volés par des infostealers",
+   "lien": "https://www.it-connect.fr/artex-infostealers-mots-de-passe-voles/",
+   "date": "2026-12-30T06:00:00+00:00",
+   "resume": "Des agents IA ont reçu 181 899 identifiants à tester, en partie volés par des infostealers. Certains fonctionnaient encore : voici ce qu'il faut savoir.",
+   "source": "itconnect",
+   "sujet": false
+  },
+  {
+   "titre": "QEMU : cette faille permet de s’échapper d’une VM et menace Proxmox VE, KVM et les VPS (CVE-2026-137688)",
+   "lien": "https://www.it-connect.fr/qemu-cve-2026-137688-proxmox-evasion-vm/",
+   "date": "2026-12-30T05:00:00+00:00",
+   "resume": "Une faille dans QEMU (CVE-2026-137688) permet de sortir d'une VM pour viser l'hôte. Proxmox VE, serveurs KVM, VPS : voici ce qu'il faut savoir.",
+   "source": "itconnect",
+   "sujet": false
+  },
+  {
+   "titre": "Guerre des forums pirates : DarkForums pris pour cible",
+   "lien": "https://www.zataz.com/guerre-des-forums-pirates-darkforums-pris-pour-cible/",
+   "date": "2026-12-30T01:04:29+00:00",
+   "resume": "Guerre des forums pirates : DarkForums piraté, 165 723 comptes volés, rivalités et menaces numériques.",
+   "source": "zataz",
+   "sujet": false
+  },
+  {
+   "titre": "LEAKED.CX ferme après le vol de sa base de données",
+   "lien": "https://www.zataz.com/leaked-cx-ferme-apres-le-vol-de-sa-base-de-donnees/",
+   "date": "2026-12-30T00:27:21+00:00",
+   "resume": "LEAKED.CX ferme après une cyberattaque. Son administrateur hl3 confirme le vol intégral de la base de données.",
+   "source": "zataz",
+   "sujet": false
+  },
+  {
+   "titre": "TikTok Hunter, l’étrange chasse aux dollars",
+   "lien": "https://www.zataz.com/tiktok-hunter-letrange-chasse-aux-dollars/",
+   "date": "2026-12-30T00:19:01+00:00",
+   "resume": "TikTok Hunter promet des revenus grâce à l’IA et à l’automatisation. ZATAZ décrypte cette offre à 25€.",
+   "source": "zataz",
+   "sujet": false
+  },
+  {
+   "titre": "Crypto.com, 2,9 millions d’adresses électroniques à vendre",
+   "lien": "https://www.zataz.com/crypto-com-29-millions-dadresses-electroniques-a-vendre/",
+   "date": "2026-12-30T00:06:24+00:00",
+   "resume": "Une pirate propose 2,9 millions d’e-mails associés à Crypto.com pour alimenter des campagnes de phishing.",
+   "source": "zataz",
+   "sujet": false
+  },
+  {
+   "titre": "GTA 6 : un kit d’arnaque informatique vendu 200 dollars",
+   "lien": "https://www.zataz.com/gta-6-un-kit-darnaque-informatique-vendu-200-dollars/",
+   "date": "2026-12-29T23:45:18+00:00",
+   "resume": "GTA 6 attire les cybercriminels. Un pirate commercialise un kit de vol de comptes et de cryptos sur le dark web.",
+   "source": "zataz",
+   "sujet": false
+  },
+  {
+   "titre": "Voided : un pirate pirate des pirates et vol 14 435 comptes",
+   "lien": "https://www.zataz.com/voided/",
+   "date": "2026-12-29T23:35:51+00:00",
+   "resume": "Voided : un pirate pirate des pirates et revendique la fuite de 14 435 comptes et 14 079 messages privés volé au site... pirate !",
+   "source": "zataz",
+   "sujet": false
+  },
+  {
+   "titre": "PaperCut NG/MF : sept failles corrigées en urgence face à des attaques automatisées par IA",
+   "lien": "https://www.it-connect.fr/papercut-ng-mf-failles-cve-2026-160619-160620/",
+   "date": "2026-12-29T23:32:53+00:00",
+   "resume": "PaperCut NG et MF : les versions 26.0.8 et 25.0.15 corrigent sept failles, dont deux critiques, face à des attaques en cours. Voici ce qu'il faut savoir.",
+   "source": "itconnect",
+   "sujet": false
+  },
+  {
+   "titre": "BunkerBuster : une faille du noyau Linux rend accessibles des services bloqués par le pare-feu",
+   "lien": "https://www.it-connect.fr/bunkerbuster-cve-2026-157642-faille-noyau-linux/",
+   "date": "2026-12-29T22:00:00+00:00",
+   "resume": "BunkerBuster (CVE-2026-157642), une faille du noyau Linux, donne accès à des services bloqués par le pare-feu en IPv6. La solution : le patch du noyau.",
+   "source": "itconnect",
+   "sujet": false
+  },
+  {
+   "titre": "GLPI : la CISA alerte sur deux failles exploitées, dont une corrigée en 2020",
+   "lien": "https://www.it-connect.fr/glpi-failles-exploitees-cisa-cve-2026-52728/",
+   "date": "2026-12-29T20:48:00+00:00",
+   "resume": "La CISA alerte sur deux failles GLPI exploitées par des pirates, dont une dans le plugin GenericObject. Versions à installer : voici ce qu'il faut savoir.",
+   "source": "itconnect",
+   "sujet": false
+  },
+  {
+   "titre": "Google : du code des modèles d’IA Gemini 4 volé lors d’une intrusion à Noël",
+   "lien": "https://www.it-connect.fr/google-vol-code-gemini-4/",
+   "date": "2026-12-29T20:06:00+00:00",
+   "resume": "Un pirate a volé du code de Gemini 4 Hydrogen et Gemini 4 Carbon dans un environnement de test de Google, à Noël 2026. Voici ce que l'on sait.",
+   "source": "itconnect",
+   "sujet": false
+  },
   {
    "titre": "Windows 11 tourne sur un Athlon 64 de 2004 grâce à WinPOPBit, un outil open source",
    "lien": "https://www.it-connect.fr/winpopbit-windows-11-vieux-processeurs/",
@@ -315,22 +419,6 @@
    "sujet": false
   },
   {
-   "titre": "Grand Orient de France : le pirate présumé face aux juges",
-   "lien": "https://www.zataz.com/grand-orient-de-france-le-pirate-presume-face-aux-juges/",
-   "date": "2026-12-29T10:57:58+00:00",
-   "resume": "Piratage du Grand Orient de France : la DGSI interpelle un suspect de 22 ans, attendu devant la justice en janvier.",
-   "source": "zataz",
-   "sujet": false
-  },
-  {
-   "titre": "Cadastre piraté : 81 millions de lignes de données en vente",
-   "lien": "https://www.zataz.com/cadastre-pirate-81-millions-de-lignes-de-donnees-en-vente/",
-   "date": "2026-12-29T10:23:17+00:00",
-   "resume": "Cadastre piraté : un internaute revendique la vente de 81 millions de lignes cadastrales et de 524 902 comptes.",
-   "source": "zataz",
-   "sujet": false
-  },
-  {
    "titre": "Avec Codex Cloud, OpenAI permet de prototyper des applications iOS sans Xcode",
    "lien": "https://www.lemondeinformatique.fr/applications-developpement/avec-codex-cloud-openai-permet-de-prototyper-des-applications-ios-sans-xcode",
    "date": "2026-12-29T09:18:14+00:00",
@@ -475,35 +563,11 @@
    "sujet": false
   },
   {
-   "titre": "Avantages Jeunes : 1,8 million de fiches revendiquées",
-   "lien": "https://www.zataz.com/avantages-jeunes-18-million-de-fiches-revendiquees/",
-   "date": "2026-12-28T17:02:42+00:00",
-   "resume": "Avantages Jeunes : un pirate revendique 1,8 million de fiches contenant notamment des données de mineurs.",
-   "source": "zataz",
-   "sujet": false
-  },
-  {
    "titre": "Proxmox Backup Server (PBS) : le guide complet pour sauvegarder Proxmox VE",
    "lien": "https://www.it-connect.fr/tuto-proxmox-backup-server/",
    "date": "2026-12-28T17:00:00+00:00",
    "resume": "Tutoriel complet Proxmox Backup Server : installez PBS en LXC ou sur Debian, connectez Proxmox VE, chiffrez vos sauvegardes et testez la restauration.",
    "source": "itconnect",
-   "sujet": false
-  },
-  {
-   "titre": "Wasp : un nouveau groupe de rançonneurs entre en scène",
-   "lien": "https://www.zataz.com/wasp-un-nouveau-groupe-de-ranconneurs-entre-en-scene/",
-   "date": "2026-12-28T16:45:14+00:00",
-   "resume": "Wasp, nouveau groupe de rançonneurs, revendique 17 victimes, dont Lausanne, Waterloo et la société XEFI.",
-   "source": "zataz",
-   "sujet": false
-  },
-  {
-   "titre": "Coinbase piraté, 45 millions de données à vendre",
-   "lien": "https://www.zataz.com/coinbase-pirate-45-millions-de-donnees-a-vendre/",
-   "date": "2026-12-28T15:58:04+00:00",
-   "resume": "Coinbase piraté à Noël. ZATAZ découvre la vente de 109 millions de données revendiquées de Coinbase et Binance.",
-   "source": "zataz",
    "sujet": false
   },
   {
@@ -515,35 +579,11 @@
    "sujet": false
   },
   {
-   "titre": "Microsoft Teams : vous pouvez enfin choisir les extensions de fichiers à bloquer",
-   "lien": "https://www.it-connect.fr/microsoft-teams-extensions-fichiers-bloquees/",
-   "date": "2026-12-28T15:36:00+00:00",
-   "resume": "Microsoft Teams laisse enfin les administrateurs choisir les extensions de fichiers à bloquer dans les messages. Voici ce qu'il faut savoir avant d'y toucher.",
-   "source": "itconnect",
-   "sujet": false
-  },
-  {
-   "titre": "Cyberattaque : les aéroports de la Côte d’Azur touchés",
-   "lien": "https://www.zataz.com/cyberattaque-les-aeroports-de-la-cote-dazur-touches/",
-   "date": "2026-12-28T15:28:00+00:00",
-   "resume": "Cyberattaque contre Isoskèle : Aéroports de la Côte d’Azur confirme une violation de données personnelles de clients.",
-   "source": "zataz",
-   "sujet": false
-  },
-  {
    "titre": "XEFI visé par le groupe de hackers WASP, qui menace de publier des données",
    "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/xefi-vise-par-le-groupe-de-hackers-wasp-qui-menace-de-publier-des-donnees",
    "date": "2026-12-28T15:18:04+00:00",
    "resume": "Le prestataire informatique français XEFI fait l'objet d'une revendication de cyberattaque par un nouveau groupe cybercriminel baptisé WASP. La société XEFI Grand Lyon SAS figure sur son site de divulgation de données,…",
    "source": "lmi",
-   "sujet": false
-  },
-  {
-   "titre": "CachyOS Server Edition est disponible : des images prêtes à l’emploi pour Proxmox et le cloud",
-   "lien": "https://www.it-connect.fr/cachyos-server-edition-images-proxmox-cloud/",
-   "date": "2026-12-28T14:57:16+00:00",
-   "resume": "CachyOS Server Edition est disponible : images pour Proxmox VE, le cloud et les conteneurs, noyau dédié, pare-feu à activer. Voici une démo sur Proxmox VE.",
-   "source": "itconnect",
    "sujet": false
   },
   {
@@ -595,51 +635,11 @@
    "sujet": false
   },
   {
-   "titre": "Adminer : cette faille critique permet d’exécuter du code depuis la page de connexion",
-   "lien": "https://www.it-connect.fr/faille-critique-adminer-6-3-4/",
-   "date": "2026-12-28T10:00:00+00:00",
-   "resume": "Une faille critique d'Adminer permet d'exécuter du code sur un serveur web, sans mot de passe. PHP, Docker, Debian : voici comment vous protéger.",
-   "source": "itconnect",
-   "sujet": false
-  },
-  {
    "titre": "Windows 3.1 - Le code source a fuité",
    "lien": "https://korben.info/windows-3-1-code-source-fuite.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
    "date": "2026-12-28T08:44:53+00:00",
    "resume": "Un CD présenté comme le code source de Windows 3.1 pour OS/2 est en ligne. Des bidouilleurs l'ont déjà compilé, mais il reste sous copyright.",
    "source": "korben",
-   "sujet": false
-  },
-  {
-   "titre": "Odysseus - Retrouvez les colonnes du Finder sous Linux",
-   "lien": "https://korben.info/odysseus-gestionnaire-fichiers-linux.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-12-28T08:08:30+00:00",
-   "resume": "Odysseus combine l'allure de Nautilus, la vue en colonnes du Finder et un double panneau. Le projet est tout jeune : commencez par des copies.",
-   "source": "korben",
-   "sujet": false
-  },
-  {
-   "titre": "Calendrier de l’Avent 2026 : le récap’ des 24 outils open source à découvrir",
-   "lien": "https://www.it-connect.fr/calendrier-avent-2026-24-outils-open-source/",
-   "date": "2026-12-28T08:00:00+00:00",
-   "resume": "Sysadmin, cybersécurité, auto-hébergement : retrouvez les 24 outils open source présentés dans mon calendrier de l'Avent 2026, avec les liens utiles.",
-   "source": "itconnect",
-   "sujet": false
-  },
-  {
-   "titre": "Home Assistant Installer : l’outil officiel pour créer votre serveur domotique",
-   "lien": "https://www.it-connect.fr/home-assistant-installer-application-officielle/",
-   "date": "2026-12-28T06:15:00+00:00",
-   "resume": "Home Assistant Installer 1.0 est disponible pour Windows, macOS et Linux. Raspberry Pi, mini PC, VM sur Proxmox VE : voici l'essentiel à savoir.",
-   "source": "itconnect",
-   "sujet": false
-  },
-  {
-   "titre": "authentik (CVE-2026-160086) : des exploits circulent, avez-vous installé le correctif de novembre ?",
-   "lien": "https://www.it-connect.fr/faille-authentik-cve-2026-160086/",
-   "date": "2026-12-28T05:00:00+00:00",
-   "resume": "Une faille critique dans authentik (CVE-2026-160086) permet d'accéder à une application protégée, sans compte. Voici les versions à installer.",
-   "source": "itconnect",
    "sujet": false
   },
   {
