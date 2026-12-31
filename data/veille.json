@@ -1,5 +1,5 @@
 {
- "miseAJour": "2026-12-31T06:35:44+00:00",
+ "miseAJour": "2026-12-31T19:55:40+00:00",
  "sources": [
   {
    "id": "nvidia",
@@ -82,6 +82,222 @@
   }
  ],
  "articles": [
+  {
+   "titre": "GitHub Actions au ralenti ? GitHub corrigeait en urgence une faille de sécurité !",
+   "lien": "https://www.it-connect.fr/github-actions-faille-corrigee-perturbations/",
+   "date": "2026-12-31T19:35:54+00:00",
+   "resume": "GitHub Actions a tourné au ralenti le 30 décembre 2026 : une faille de sécurité était corrigée en urgence. Faut-il renouveler vos secrets ? Voici l'essentiel.",
+   "source": "itconnect",
+   "sujet": false
+  },
+  {
+   "titre": "Toute l’équipe de Next vous souhaite une excellente année 2027 !",
+   "lien": "https://next.ink/276099/toute-lequipe-de-next-vous-souhaite-une-excellente-annee-2027/",
+   "date": "2026-12-31T16:25:26+00:00",
+   "resume": "2026 se termine avec une apothéose de failles et fuites de données, une déferlante que Flock a mis en image. On pourrait se rassurer en espérant que 2027 se passe mieux, mais évitons les cyber-sujets qui fâchent.…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "Parcoursup : le site d’information piraté, 2 millions d’enregistrements publiés par 0xRuby",
+   "lien": "https://www.it-connect.fr/parcoursup-piratage-site-information-decembre-2026/",
+   "date": "2026-12-31T16:03:00+00:00",
+   "resume": "Le site d'information de Parcoursup a été piraté et 2 millions d'enregistrements sont en ligne. Candidats, comptes : voici ce que l'on sait.",
+   "source": "itconnect",
+   "sujet": false
+  },
+  {
+   "titre": "Les États-Unis interdisent les paris sur la guerre et la mort",
+   "lien": "https://next.ink/276487/les-etats-unis-interdisent-les-paris-sur-la-guerre-et-la-mort/",
+   "date": "2026-12-31T15:44:52+00:00",
+   "resume": "Il est désormais interdit aux marchés prédictifs américains de proposer des paris sur la guerre, le terrorisme ou la mort d’un individu. Une nouvelle loi dont Kalshi s’est empressé de tirer parti pour défendre son droit…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "TP-Link Omada : une faille critique permet d’exécuter du code à distance sur le contrôleur",
+   "lien": "https://www.it-connect.fr/tp-link-omada-controller-faille-cve-2026-126502/",
+   "date": "2026-12-31T15:24:39+00:00",
+   "resume": "TP-Link a corrigé six failles dans Omada Controller, dont la CVE-2026-126502 qui permet d'exécuter du code à distance. Voici les versions à installer.",
+   "source": "itconnect",
+   "sujet": false
+  },
+  {
+   "titre": "Sur Spotify, les « artistes » IA ont perdu des millions d’auditeurs",
+   "lien": "https://next.ink/276471/sur-spotify-les-artistes-ia-ont-perdu-des-millions-dauditeurs/",
+   "date": "2026-12-31T15:07:00+00:00",
+   "resume": "Les « artistes » IA ont perdu des millions d’auditeurs sur Spotify en l’espace de six mois. Si le public s’est peut-être lassé de ces productions, la plateforme de streaming a elle aussi fait le nécessaire pour qu’on…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "Les tops 2026 de Next !",
+   "lien": "https://next.ink/276164/les-tops-2026-de-next/",
+   "date": "2026-12-31T14:52:00+00:00",
+   "resume": "L’année touche à sa fin, l’heure est au bilan. On vous propose quelques « tops » des articles, commentaires et dossiers de l’année écoulée. Si vous ne savez pas quoi faire ce week-end voire dans les prochaines semaines,…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "IA vocale : 2027, l'année du passage à l'échelle dans les entreprises",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/ia-vocale-2027-l-annee-du-passage-a-l-echelle-dans-les-entreprises",
+   "date": "2026-12-31T14:45:00+00:00",
+   "resume": "En deux semaines, Google, Meta, OpenAI et Alibaba ont présenté de nouveaux modèles de conversation en temps réel. Plus de la moitié des multinationales interrogées par Avoxi et Metrigy utilisent déjà des agents vocaux,…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "PocketNT - De vrais logiciels Windows sur votre Android",
+   "lien": "https://korben.info/pocketnt-windows-11-android-sans-root.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-12-31T14:30:00+00:00",
+   "resume": "PocketNT lance LibreOffice, Firefox ou VS Code pour Windows sur Android, sans root. Voici ce qu'il faut comme téléphone, et ce qui coince encore.",
+   "source": "korben",
+   "sujet": false
+  },
+  {
+   "titre": "[Màj] Parcoursup et ANTS (encore) piratés : nous avons analysé les données publiées",
+   "lien": "https://next.ink/276421/parcoursup-encore-pirate-nous-avons-analyse-les-300-mo-de-donnees-publiees/",
+   "date": "2026-12-31T14:17:10+00:00",
+   "resume": "On pourrait penser que l’année touche à sa fin et que les derniers jours de décembre vont être calmes… perdu ! Les cyberattaques et fuites de données s’enchainent à toute vitesse. C’est désormais au tour de Parcoursup…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "WhatsApp bloquera dès janvier 2027 l'accès à sa messagerie sur les iPhone vulnérables",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/whatsapp-bloquera-des-janvier-2027-l-acces-a-sa-messagerie-sur-les-iphone-vulnerables",
+   "date": "2026-12-31T14:15:00+00:00",
+   "resume": "WhatsApp déconnecte déjà les utilisateurs dont les comptes présentent des signes de compromission. À partir de janvier 2027, l'accès à la messagerie de Meta dépendra également du niveau de sécurité d'iOS. Cette mesure…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "Sur Android, Gemini pourrait poursuivre les conversations hors ligne avec Gemma 4",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/sur-android-gemini-pourrait-poursuivre-les-conversations-hors-ligne-avec-gemma-4",
+   "date": "2026-12-31T13:45:00+00:00",
+   "resume": "Une analyse du code de l'application Google sur Android révèle des travaux sur un mode hors ligne de Gemini reposant sur une version téléchargeable de Gemma 4. La possibilité de passer d'un modèle local à un modèle…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "Faille de sécurité sur 239 modèles de PC portables Asus : le constructeur revoit ses consignes",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/faille-de-securite-sur-239-modeles-de-pc-portables-asus-le-constructeur-revoit-ses-consignes",
+   "date": "2026-12-31T13:15:00+00:00",
+   "resume": "Une vulnérabilité dans le pilote de pavé tactile de plusieurs générations de PC portables Asus permet une élévation de privilèges sous Windows. Après avoir préconisé l'abandon des machines concernées, le constructeur…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "En Corée, les employés des centres d’appel pourront raccrocher au nez des agents IA",
+   "lien": "https://next.ink/276406/en-coree-les-employes-des-centres-dappel-pourront-raccrocher-au-nez-des-agents-ia/",
+   "date": "2026-12-31T13:07:10+00:00",
+   "resume": "Les IA devront s’identifier comme telles, préciser qui elles représentent et le but de leurs appels. Elles ne pourront plus, a contrario, relancer plusieurs fois les centres d’appel au sujet d’un même problème, ni même…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "Cryptographie post-quantique : la NSA liste les algorithmes à remplacer en priorité",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cryptographie-post-quantique-la-nsa-liste-les-algorithmes-a-remplacer-en-priorite",
+   "date": "2026-12-31T12:45:00+00:00",
+   "resume": "Des découvertes mathématiques réalisées par des laboratoires américains d'intelligence artificielle conduisent Washington à accélérer la transition vers la cryptographie post-quantique. Les autorités fédérales…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "Cryptographie post-quantique : Thales anticipe trois à quatre ans de renouvellement des HSM",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cryptographie-post-quantique-thales-anticipe-trois-a-quatre-ans-de-renouvellement-des-hsm",
+   "date": "2026-12-31T12:01:20+00:00",
+   "resume": "Les établissements bancaires, les opérateurs de télécommunications et les gestionnaires d'infrastructures critiques vont renouveler progressivement leurs équipements cryptographiques, prévoit Thales. La prise en charge…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "SpaceX aurait utilisé Claude pour entraîner Grok",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/spacex-aurait-utilise-claude-pour-entrainer-grok",
+   "date": "2026-12-31T10:22:49+00:00",
+   "resume": "Pendant plus d'un an, les équipes d'Elon Musk auraient exploité Claude pour améliorer Grok, quitte à contourner les restrictions d'Anthropic, révèle le New York Times. Selon une source du quotidien, le concepteur de…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "IA générative : les nouveaux modèles perdent rapidement du terrain face à leurs successeurs",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/ia-generative-les-nouveaux-modeles-perdent-rapidement-du-terrain-face-a-leurs-successeurs",
+   "date": "2026-12-31T09:55:55+00:00",
+   "resume": "La durée de vie commerciale des modèles d'intelligence artificielle se raccourcit. Selon les données d'OpenRouter reprises dans son rapport State of AI 2026, 82 % des tokens consommés sur sa plateforme en octobre…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "[Màj] Impôts, PayFiP, Ensap… « par précaution » la DGFiP coupe plusieurs services en ligne",
+   "lien": "https://next.ink/276382/impots-payfip-ensap-la-dgfip-coupe-plusieurs-services-en-ligne/",
+   "date": "2026-12-31T09:26:00+00:00",
+   "resume": "Trois de plus pour la Direction générale des Finances publiques (DGFiP) : le site des impôts (particulier et professionnel), PayFiP et Ensap sont désormais inaccessibles, en plus du Cadastre qui n’est toujours pas de…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "IA en 2027 : le patron de Microsoft AI prédit une automatisation massive et redoute une perte de contrôle",
+   "lien": "https://www.lemondeinformatique.fr/it-direction/ia-en-2027-le-patron-de-microsoft-ai-predit-une-automatisation-massive-et-redoute-une-perte-de-controle",
+   "date": "2026-12-31T09:13:45+00:00",
+   "resume": "Deux jours après l'appel de Satya Nadella à mieux contrôler les agents IA, le patron de Microsoft AI livre quinze prédictions pour 2027. Mustafa Suleyman maintient que la majorité des tâches de bureau seront…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "UniFi OS : cette faille critique permet de contourner l’authentification (CVE-2026-162357)",
+   "lien": "https://www.it-connect.fr/unifi-os-faille-critique-cve-2026-162357/",
+   "date": "2026-12-31T09:00:00+00:00",
+   "resume": "Ubiquiti corrige dix failles dans UniFi OS, dont la CVE-2026-162357, une faille critique exploitable sans compte. Voici les versions à installer.",
+   "source": "itconnect",
+   "sujet": false
+  },
+  {
+   "titre": "Aux États-Unis, Snap va revoir en profondeur Snapchat pour échapper aux procès",
+   "lien": "https://next.ink/276308/aux-etats-unis-snap-va-revoir-en-profondeur-snapchat-pour-echapper-aux-proces/",
+   "date": "2026-12-31T08:33:57+00:00",
+   "resume": "Pour mettre fin à plusieurs poursuites aux États-Unis, Snap s’engage à débourser quelque 350 millions de dollars et surtout, à revoir en profondeur le fonctionnement de Snapchat pour les ados. Les messages seront un peu…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "Linux : une faille de glibc permet à un utilisateur local d'obtenir les privilèges root",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/linux-une-faille-de-glibc-permet-a-un-utilisateur-local-d-obtenir-les-privileges-root",
+   "date": "2026-12-31T08:07:28+00:00",
+   "resume": "Présent depuis plus d'un quart de siècle dans la bibliothèque GNU C, un défaut de filtrage d'une variable d'environnement expose plusieurs distributions Linux à une élévation de privilèges. Un chercheur de Wakefield a…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "FrostWire - Une IA aux commandes du client BitTorrent",
+   "lien": "https://korben.info/frostwire-bittorrent-agents-ia.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-12-31T08:00:00+00:00",
+   "resume": "FrostWire sort un client BitTorrent en ligne de commande, avec un guide pour agents IA. Des idées d'usage, un essai avec Debian et la consigne à ne pas oublier.",
+   "source": "korben",
+   "sujet": false
+  },
+  {
+   "titre": "Grok aurait beaucoup appris de Claude, à l’insu d’Anthropic",
+   "lien": "https://next.ink/276350/grok-aurait-beaucoup-appris-de-claude-a-linsu-danthropic/",
+   "date": "2026-12-31T07:49:00+00:00",
+   "resume": "Pris la main dans le sac à distiller les modèles d’Anthropic, SpaceX a fini par couper l’accès de Claude à ses ingénieurs. Dans la foulée, ceux de Tesla en ont aussi été privés. Les employés des entreprises d’Elon Musk…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "Après le piratage de Gemini, Reuters révèle des tentatives d'intrusion chez Anthropic",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/apres-le-piratage-de-gemini-reuters-revele-des-tentatives-d-intrusion-chez-anthropic",
+   "date": "2026-12-31T07:45:00+00:00",
+   "resume": "L'éditeur de Claude a déjoué plusieurs tentatives d'intrusion similaires à celles rapportées par Google, selon Reuters. Aucun indice de vol de code source, de poids de modèles ou de données clients n'a été relevé,…",
+   "source": "lmi",
+   "sujet": false
+  },
+  {
+   "titre": "☕️ Après Mistral et Google, Anthropic dans le viseur des pirates",
+   "lien": "https://next.ink/brief-article/apres-mistral-et-google-anthropic-dans-le-viseur-des-pirates/",
+   "date": "2026-12-31T07:10:04+00:00",
+   "resume": "Les entreprises de l’IA sont ciblées par des pirates qui cherchent à subtiliser leurs secrets et leurs données. Après Mistral en novembre, puis Google à Noël, Reuters nous apprend que les systèmes d’Anthropic ont…",
+   "source": "next",
+   "sujet": false
+  },
   {
    "titre": "Faille du touchpad ASUS : non, il ne faut pas abandonner 239 modèles de PC portables",
    "lien": "https://www.it-connect.fr/asus-faille-touchpad-cve-2026-137719/",
@@ -227,82 +443,10 @@
    "sujet": false
   },
   {
-   "titre": "☕️ Flock : Assemblée défacée",
-   "lien": "https://next.ink/brief-article/flock-assemblee-defacee/",
-   "date": "2026-12-30T13:37:15+00:00",
-   "resume": "Le site de l’Assemblée nationale s’est fait défacer, comme plein de services publics français. Il faut voir le verre à moitié plein : il y a bien pire !",
-   "source": "next",
-   "sujet": false
-  },
-  {
    "titre": "Cyberattaques : Canal+ et Monoprix rejoignent la liste des entreprises victimes de fuites de données",
    "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-canal-et-monoprix-rejoignent-la-liste-des-entreprises-victimes-de-fuites-de-donnees",
    "date": "2026-12-30T13:35:16+00:00",
    "resume": "Après E. Leclerc et Fnac-Darty, Canal+ et Monoprix signalent à leur tour des incidents de sécurité susceptibles d'avoir exposé les données personnelles de leurs clients. Pour le groupe audiovisuel, la compromission…",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
-   "titre": "Alexandr Wang, patron de l'IA de Meta, s'excuse après ses propos sur les humains et l'emploi",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/alexandr-wang-patron-de-l-ia-de-meta-s-excuse-apres-ses-propos-sur-les-humains-et-l-emploi",
-   "date": "2026-12-30T13:00:00+00:00",
-   "resume": "Dans une conversation privée révélée par le New York Times, Alexandr Wang dénigrait les capacités intellectuelles humaines et évoquait le remplacement des travailleurs par l'IA. Il a présenté ses excuses sur X pour le…",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
-   "titre": "Cybersécurité : Sébastien Lecornu revoit les priorités informatiques de l'État",
-   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-sebastien-lecornu-revoit-les-priorites-informatiques-de-l-etat",
-   "date": "2026-12-30T11:53:13+00:00",
-   "resume": "Les ministères devront consacrer au moins 5 % de leur budget numérique à la cybersécurité dès 2027. Sébastien Lecornu confirme la priorité accordée à la protection des systèmes existants et réclame une publication…",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
-   "titre": "Avec l’IA générative, une littérature scientifique envahie par les citations hallucinées",
-   "lien": "https://next.ink/276084/avec-lia-generative-une-litterature-scientifique-envahie-par-les-citations-hallucinees/",
-   "date": "2026-12-30T11:23:42+00:00",
-   "resume": "Alors que la recherche s’appuie sur les travaux préexistants, l’utilisation de l’IA générative crée parfois des citations de travaux qui n’ont jamais existé. Une étude portant sur 5,5 millions d’articles scientifiques…",
-   "source": "next",
-   "sujet": false
-  },
-  {
-   "titre": "AWS prive les entreprises de remises sur les réservations de GPU Rubin",
-   "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/aws-prive-les-entreprises-de-remises-sur-les-reservations-de-gpu-rubin",
-   "date": "2026-12-30T10:42:20+00:00",
-   "resume": "AWS exclut les nouvelles offres EC2 Capacity Blocks et SageMaker Flexible Training Plans de ses remises tarifaires générales négociées avec les entreprises. La mesure, qui concerne notamment les GPU Rubin de Nvidia,…",
-   "source": "lmi",
-   "sujet": true
-  },
-  {
-   "titre": "[MàJ] Comparatif géant d’une centaine d’IA pour coder en local : 29 petits modèles jusqu’à 5B",
-   "lien": "https://next.ink/268951/comparatif-geant-de-100-ia-pour-coder-en-local-on-debute-avec-les-modeles-jusqua-5b/",
-   "date": "2026-12-30T10:33:17+00:00",
-   "resume": "Next vous propose un comparatif géant d’une centaine de modèles d’IA génératives pour coder en local. Nous avons développé notre protocole maison, sur des exercices qui ne sont pas publiés sur Internet afin d’éviter la…",
-   "source": "next",
-   "sujet": false
-  },
-  {
-   "titre": "Qui finance le deuxième déploiement d’un logiciel ?",
-   "lien": "https://www.lemondeinformatique.fr/it-direction/qui-finance-le-deuxieme-deploiement-d-un-logiciel",
-   "date": "2026-12-30T10:16:19+00:00",
-   "resume": "Un pilote d’intelligence artificielle peut satisfaire son premier client et laisser son éditeur à court de trésorerie. Entre la démonstration et la vente à un deuxième industriel, les choix de la direction informatique…",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
-   "titre": "Des entreprises européennes misent sur Mistral pour réduire leur dépendance à l'IA américaine",
-   "lien": "https://www.lemondeinformatique.fr/it-direction/des-entreprises-europeennes-misent-sur-mistral-pour-reduire-leur-dependance-a-l-ia-americaine",
-   "date": "2026-12-30T10:03:49+00:00",
-   "resume": "La suspension temporaire de deux modèles d'Anthropic en juin a ravivé les préoccupations de plusieurs entreprises européennes quant à la continuité de leurs services d'IA générative. Certaines revoient leur architecture…",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
-   "titre": "Cyberattaque : l’Assemblée nationale et le portail des législatives victimes d’un défaçage",
-   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-l-assemblee-nationale-et-le-portail-des-legislatives-victimes-d-un-defacage",
-   "date": "2026-12-30T09:53:43+00:00",
-   "resume": "Les sites web de l’Assemblée nationale et des élections législatives ont été victimes d’une cyberattaque dans la nuit du 29 au 30 décembre. Les deux portails institutionnels ont été mis hors ligne après l’affichage d’un…",
    "source": "lmi",
    "sujet": false
   },
@@ -320,14 +464,6 @@
    "date": "2026-12-30T08:29:42+00:00",
    "resume": "Neo98 ouvre les programmes de Windows 98 au milieu des fenêtres de votre Mac, sans émuler un PC. Mais la version 0.2.43 refuse les CD français.",
    "source": "korben",
-   "sujet": false
-  },
-  {
-   "titre": "Une série d’arrestations décime les chefs présumés du groupe de pirates ShinyHunters",
-   "lien": "https://next.ink/275658/une-serie-darrestations-decime-les-chefs-presumes-du-groupe-de-pirates-shinyhunters/",
-   "date": "2026-12-30T08:09:00+00:00",
-   "resume": "La récente inculpation, aux USA, de deux Normands d’une vingtaine d’années, n’est qu’un énième épisode de la saga ShinyHunters, ce groupe de pirates apparu en France en 2019, et qui n’a cessé depuis de s’étendre à…",
-   "source": "next",
    "sujet": false
   },
   {
@@ -355,14 +491,6 @@
    "sujet": false
   },
   {
-   "titre": "Microsoft raconte comment les agents IA ont réécrit l’interface de Photos",
-   "lien": "https://next.ink/276049/microsoft-raconte-comment-les-agents-ia-ont-reecrit-linterface-de-photos/",
-   "date": "2026-12-30T07:01:54+00:00",
-   "resume": "Les agents IA ont écrit l’essentiel du code de la nouvelle interface de Photos dans Windows 11. Un gain de temps appréciable pour les développeurs de Microsoft, qui ont toutefois dû consacrer une bonne partie de l’année…",
-   "source": "next",
-   "sujet": false
-  },
-  {
    "titre": "Squarefoot - Le Tamagotchi GPS qui survivra à votre canapé",
    "lien": "https://korben.info/squarefoot-tamagotchi-explorer.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
    "date": "2026-12-30T06:09:02+00:00",
@@ -375,14 +503,6 @@
    "lien": "https://www.it-connect.fr/artex-infostealers-mots-de-passe-voles/",
    "date": "2026-12-30T06:00:00+00:00",
    "resume": "Des agents IA ont reçu 181 899 identifiants à tester, en partie volés par des infostealers. Certains fonctionnaient encore : voici ce qu'il faut savoir.",
-   "source": "itconnect",
-   "sujet": false
-  },
-  {
-   "titre": "QEMU : cette faille permet de s’échapper d’une VM et menace Proxmox VE, KVM et les VPS (CVE-2026-137688)",
-   "lien": "https://www.it-connect.fr/qemu-cve-2026-137688-proxmox-evasion-vm/",
-   "date": "2026-12-30T05:00:00+00:00",
-   "resume": "Une faille dans QEMU (CVE-2026-137688) permet de sortir d'une VM pour viser l'hôte. Proxmox VE, serveurs KVM, VPS : voici ce qu'il faut savoir.",
    "source": "itconnect",
    "sujet": false
   },
@@ -459,30 +579,6 @@
    "sujet": false
   },
   {
-   "titre": "PaperCut NG/MF : sept failles corrigées en urgence face à des attaques automatisées par IA",
-   "lien": "https://www.it-connect.fr/papercut-ng-mf-failles-cve-2026-160619-160620/",
-   "date": "2026-12-29T23:32:53+00:00",
-   "resume": "PaperCut NG et MF : les versions 26.0.8 et 25.0.15 corrigent sept failles, dont deux critiques, face à des attaques en cours. Voici ce qu'il faut savoir.",
-   "source": "itconnect",
-   "sujet": false
-  },
-  {
-   "titre": "BunkerBuster : une faille du noyau Linux rend accessibles des services bloqués par le pare-feu",
-   "lien": "https://www.it-connect.fr/bunkerbuster-cve-2026-157642-faille-noyau-linux/",
-   "date": "2026-12-29T22:00:00+00:00",
-   "resume": "BunkerBuster (CVE-2026-157642), une faille du noyau Linux, donne accès à des services bloqués par le pare-feu en IPv6. La solution : le patch du noyau.",
-   "source": "itconnect",
-   "sujet": false
-  },
-  {
-   "titre": "GLPI : la CISA alerte sur deux failles exploitées, dont une corrigée en 2020",
-   "lien": "https://www.it-connect.fr/glpi-failles-exploitees-cisa-cve-2026-52728/",
-   "date": "2026-12-29T20:48:00+00:00",
-   "resume": "La CISA alerte sur deux failles GLPI exploitées par des pirates, dont une dans le plugin GenericObject. Versions à installer : voici ce qu'il faut savoir.",
-   "source": "itconnect",
-   "sujet": false
-  },
-  {
    "titre": "Gemini : du code de Google dérobé lors d’une cyberattaque",
    "lien": "https://www.zataz.com/google-du-code-de-gemini-derobe-lors-dune-cyberattaque/",
    "date": "2026-12-29T18:39:22+00:00",
@@ -507,91 +603,11 @@
    "sujet": false
   },
   {
-   "titre": "Au 20e jour de grève chez OVH, de maigres avancées et des discussions au point mort",
-   "lien": "https://next.ink/275993/au-20e-jour-de-greve-chez-ovh-de-maigres-avancees-et-des-discussions-au-point-mort/",
-   "date": "2026-12-29T16:24:57+00:00",
-   "resume": "Les salariés grévistes du datacenter OVHcloud de Gravelines et leurs représentants syndicaux se donnent rendez-vous le 4 janvier pour décider des suites à donner au mouvement, entré mardi dans son 20e jour de grève.…",
-   "source": "next",
-   "sujet": true
-  },
-  {
-   "titre": "La mémoire vive chinoise devient un peu plus fréquentable aux États-Unis",
-   "lien": "https://next.ink/276022/la-memoire-vive-chinoise-devient-un-peu-plus-frequentable-aux-etats-unis/",
-   "date": "2026-12-29T16:11:31+00:00",
-   "resume": "En pleine pénurie de mémoire vive, les puces du chinois CXMT ont de quoi intéresser les constructeurs occidentaux, à commencer par Apple. Le Pentagone vient justement de retirer le fabricant de sa liste noire. La…",
-   "source": "next",
-   "sujet": false
-  },
-  {
-   "titre": "Google confirme le vol de code de deux modèles Gemini 4",
-   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/google-confirme-le-vol-de-code-de-deux-modeles-gemini-4",
-   "date": "2026-12-29T16:07:58+00:00",
-   "resume": "Un attaquant a compromis un environnement cloud de test de Google et exfiltré du code de Gemini 4 Hydrogen et Carbon. L’incident implique un élément d’authentification d’un salarié. Le fournisseur américain ne précise…",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
    "titre": "iPhone - Les réglages de l'État allemand à copier (ou pas)",
    "lien": "https://korben.info/iphone-bund-diensthandy.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
    "date": "2026-12-29T15:54:33+00:00",
    "resume": "L'État allemand confie des documents confidentiels à des iPhone du commerce, et la liste des réglages est publique. Voici ceux à reprendre et ceux à éviter.",
    "source": "korben",
-   "sujet": false
-  },
-  {
-   "titre": "Collecte de données dans Claude : Anthropic confirme une expérimentation sur iOS et Android",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/collecte-de-donnees-dans-claude-anthropic-confirme-une-experimentation-sur-ios-et-android",
-   "date": "2026-12-29T15:28:04+00:00",
-   "resume": "Après avoir désactivé un module d'inspection des postes de travail intégré à Claude Desktop, Anthropic reconnaît avoir mené une expérimentation similaire sur ses applications mobiles. Si les comptes Team et Enterprise…",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
-   "titre": "☕️ Google piraté : le code de Gemini 4 Hydrogen et de Gemini 4 Carbon a été récupéré",
-   "lien": "https://next.ink/brief-article/google-pirate-le-code-de-gemini-4-hydrogen-et-de-gemini-4-carbon-a-ete-recupere/",
-   "date": "2026-12-29T15:25:11+00:00",
-   "resume": "Google a annoncé ce mardi 29 décembre avoir subi une intrusion dans un environnement de test cloud hébergeant des modèles Gemini, les 24 et 25 décembre dernier. Selon l’entreprise, « l’attaquant a exploité une faille…",
-   "source": "next",
-   "sujet": false
-  },
-  {
-   "titre": "Reflection AI fait tourner Beam 1.0 sur quatre GPU Nvidia B300",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/reflection-ai-fait-tourner-beam-1-0-sur-quatre-gpu-nvidia-b300",
-   "date": "2026-12-29T15:15:50+00:00",
-   "resume": "Grâce à la quantification en FP8 et NVFP4, le modèle de 501 milliards de paramètres de Reflection AI conserve sa fenêtre de contexte d'un million de tokens sur quatre GPU Nvidia B300, contre huit en BF16. Les essais de…",
-   "source": "lmi",
-   "sujet": true
-  },
-  {
-   "titre": "Attaque de Cuba par les États-Unis : des soupçons de paris d’initiés sur Polymarket",
-   "lien": "https://next.ink/275938/attaque-de-cuba-par-les-etats-unis-des-soupcons-de-paris-dinities-sur-polymarket/",
-   "date": "2026-12-29T15:11:15+00:00",
-   "resume": "Sur Polymarket, des utilisateurs ont créé des comptes et parié sur « une frappe américaine contre Cuba d’ici le 31 décembre », empochant ainsi des gains de plusieurs dizaines de milliers de dollars, mais soulevant aussi…",
-   "source": "next",
-   "sujet": false
-  },
-  {
-   "titre": "Cyberattaques : Bercy et la Grande Loge de France victimes de vols de données",
-   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-bercy-et-la-grande-loge-de-francevictimes-de-vols-de-donnees",
-   "date": "2026-12-29T14:56:49+00:00",
-   "resume": "Deux organisations françaises ont confirmé des incidents de sécurité à la fin du mois de décembre. Le ministèrede l'Économie a annoncé une intrusion sur le site cadastre.gouv.fr, tandis que la Grande Loge de France a…",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
-   "titre": "Red Hat met Ansible Galaxy hors ligne après la compromission du registre",
-   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/red-hat-met-ansible-galaxy-hors-ligne-apres-la-compromission-du-registre",
-   "date": "2026-12-29T14:45:00+00:00",
-   "resume": "Selon les chercheurs de Lava, l'exploitation d'une faille zero-day dans le processus d'importation des collections Ansible a exposé des identifiants AWS et des jetons d'accès GitHub. Les entreprises sont invitées à…",
-   "source": "lmi",
-   "sujet": false
-  },
-  {
-   "titre": "☕️ Gmail fait une croix sur Gmailify et la récupération des courriels par POP",
-   "lien": "https://next.ink/brief-article/gmail-fait-une-croix-sur-gmailify-et-la-recuperation-des-courriels-par-pop/",
-   "date": "2026-12-29T14:15:46+00:00",
-   "resume": "La résolution de Gmail pour la nouvelle année : une cure de minceur. Deux fonctions vont en effet disparaitre en janvier, qui permettaient aux utilisateurs d’organiser et de recevoir les messages provenant d’autres…",
-   "source": "next",
    "sujet": false
   },
   {
@@ -651,22 +667,6 @@
    "sujet": false
   },
   {
-   "titre": "Unreal Tournament 99 revient dans le navigateur",
-   "lien": "https://korben.info/remake-unreal-tournament-99.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-12-29T07:43:16+00:00",
-   "resume": "Project Tournament refait UT99 gratuitement, jouable sur ordinateur dans Chrome ou Edge avec WebGPU. Dans les fichiers de la version navigateur, 31 cartes d'époque, mais ni Phobos ni Coret.",
-   "source": "korben",
-   "sujet": false
-  },
-  {
-   "titre": "Qu'est-ce que je fais en ce moment ?",
-   "lien": "https://korben.info/now/?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-12-29T07:38:27+00:00",
-   "resume": "Dernière mise à jour : 29 décembre 2026 Bookmarkez cette page pour ne pas manquer mon actualité personnelle. Salut tout le monde, Alors faut pas oublier que le vrai titre de cette page c'est quand même \"Qu'est-ce que je…",
-   "source": "korben",
-   "sujet": false
-  },
-  {
    "titre": "Vulnérabilité dans Forgejo (28 décembre 2026)",
    "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1754/",
    "date": "2026-12-28T00:00:00+00:00",
@@ -702,7 +702,7 @@
    "titre": "[Màj] Multiples vulnérabilités dans les produits Papercut (24 décembre 2026)",
    "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/",
    "date": "2026-12-24T00:00:00+00:00",
-   "resume": "**[Mise à jour du 29 décembre 2026]** Le 29 décembre 2026, PaperCut a annoncé la disponibilité des versions correctives. L'éditeur a publié un bulletin de sécurité dans lequel il mentionne les étapes pour effectuer la…",
+   "resume": "**[Mise à jour du 31 décembre 2026]** L'éditeur a effectué plusieurs mises à jour de son avis, notamment pour indiquer que : * la branche 24, pourtant encore activement maintenue, ne recevra pas de correctif pour les…",
    "source": "certfr",
    "sujet": false
   },
