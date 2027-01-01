@@ -1,5 +1,5 @@
 {
- "miseAJour": "2026-12-31T19:55:40+00:00",
+ "miseAJour": "2027-01-01T07:04:26+00:00",
  "sources": [
   {
    "id": "nvidia",
@@ -82,6 +82,14 @@
   }
  ],
  "articles": [
+  {
+   "titre": "Grok 5 débarque en bêta : l’IA d’Elon Musk peut-elle rivaliser avec Claude et GPT ?",
+   "lien": "https://www.it-connect.fr/grok-5-beta-ia-elon-musk/",
+   "date": "2026-12-31T23:00:28+00:00",
+   "resume": "SpaceX a dévoilé Grok 5 en bêta. Benchmarks, coût, tarifs de l'API, accès : que vaut l'IA d'Elon Musk face à Claude, GPT et Gemini ? Voici l'essentiel.",
+   "source": "itconnect",
+   "sujet": false
+  },
   {
    "titre": "GitHub Actions au ralenti ? GitHub corrigeait en urgence une faille de sécurité !",
    "lien": "https://www.it-connect.fr/github-actions-faille-corrigee-perturbations/",
@@ -496,14 +504,6 @@
    "date": "2026-12-30T06:09:02+00:00",
    "resume": "Ce Tamagotchi GPS grandit quand vous explorez de nouveaux endroits. Et si vous restez au bureau ? D'après son code, il ne meurt pas, il attend.",
    "source": "korben",
-   "sujet": false
-  },
-  {
-   "titre": "ARTEX : des agents IA testent en masse les mots de passe volés par des infostealers",
-   "lien": "https://www.it-connect.fr/artex-infostealers-mots-de-passe-voles/",
-   "date": "2026-12-30T06:00:00+00:00",
-   "resume": "Des agents IA ont reçu 181 899 identifiants à tester, en partie volés par des infostealers. Certains fonctionnaient encore : voici ce qu'il faut savoir.",
-   "source": "itconnect",
    "sujet": false
   },
   {
