@@ -1,5 +1,5 @@
 {
- "miseAJour": "2027-01-01T19:56:26+00:00",
+ "miseAJour": "2027-01-02T06:35:01+00:00",
  "sources": [
   {
    "id": "nvidia",
@@ -82,6 +82,38 @@
   }
  ],
  "articles": [
+  {
+   "titre": "Ladybird sur Windows : ce navigateur open source n’utilise ni le moteur de Chrome, ni celui de Firefox",
+   "lien": "https://www.it-connect.fr/ladybird-navigateur-windows-alpha/",
+   "date": "2027-01-02T06:30:00+00:00",
+   "resume": "Ladybird, le navigateur open source doté de son propre moteur, arrive sur Windows en alpha. Extensions, limites, installation : voici l'essentiel à savoir.",
+   "source": "itconnect",
+   "sujet": false
+  },
+  {
+   "titre": "Cyberattaque chez Foxit : des documents eSign téléchargés et des secrets Entra ID exposés",
+   "lien": "https://www.it-connect.fr/foxit-cyberattaque-esign-secrets-entra-id/",
+   "date": "2027-01-02T06:00:00+00:00",
+   "resume": "Cyberattaque chez Foxit : des documents eSign ont été téléchargés et des secrets Entra ID exposés. Voici les actions à mener pour vous protéger.",
+   "source": "itconnect",
+   "sujet": false
+  },
+  {
+   "titre": "Vos conversations avec Claude n’étaient pas si privées : leurs titres partaient chez un prestataire",
+   "lien": "https://www.it-connect.fr/claude-titres-conversations-sift-anthropic/",
+   "date": "2027-01-01T23:15:00+00:00",
+   "resume": "Anthropic a transmis à Sift les titres des conversations Claude de juin 2024 à décembre 2026. Données, services concernés : voici ce qu'il faut savoir.",
+   "source": "itconnect",
+   "sujet": false
+  },
+  {
+   "titre": "Caisse d’Épargne, Banque Populaire : des IBAN de pros potentiellement exposés suite à une cyberattaque",
+   "lien": "https://www.it-connect.fr/caisse-epargne-banque-populaire-ipaidthat-iban/",
+   "date": "2027-01-01T22:13:44+00:00",
+   "resume": "La Caisse d'Épargne et Banque Populaire alertent leurs clients pros : des IBAN ont pu être exposés chez iPaidThat. Risques, réflexes : voici l'essentiel.",
+   "source": "itconnect",
+   "sujet": false
+  },
   {
    "titre": "d0wnp0ur : ce kit de piratage cible les iPhone sous iOS 27 pour voler les cookies",
    "lien": "https://www.it-connect.fr/d0wnp0ur-kit-exploitation-ios-27-iphone/",
@@ -355,30 +387,6 @@
    "sujet": false
   },
   {
-   "titre": "Des milliers d’iPhone infectés : le malware P7 cache ses serveurs dans les logos de Nike et Facebook",
-   "lien": "https://www.it-connect.fr/malware-p7-iphone-logos-nike-facebook/",
-   "date": "2026-12-30T21:39:00+00:00",
-   "resume": "Des milliers d'iPhone sont infectés, y compris en France. Le malware P7 cache ses serveurs dans les logos de Nike et Facebook : voici comment vous protéger.",
-   "source": "itconnect",
-   "sujet": false
-  },
-  {
-   "titre": "La fondation Apache piratée à cause d’une démo en ligne avec un accès administrateur",
-   "lien": "https://www.it-connect.fr/fondation-apache-piratage-demo-syncope-cve-2026-149407/",
-   "date": "2026-12-30T20:57:00+00:00",
-   "resume": "Un pirate est entré dans l'infrastructure de la fondation Apache via une démo publique de Syncope avec un accès administrateur. Voici l'essentiel à savoir.",
-   "source": "itconnect",
-   "sujet": false
-  },
-  {
-   "titre": "Windows 11 : un technicien du support Microsoft aurait utilisé un crack pour activer le PC d’un client",
-   "lien": "https://www.it-connect.fr/support-microsoft-crack-windows-11-massgrave/",
-   "date": "2026-12-30T20:02:39+00:00",
-   "resume": "Le support de Microsoft a-t-il utilisé un crack ? Un client affirme que son Windows 11 Pro a été activé avec MAS, l'outil de Massgrave. Voici ce que l'on sait.",
-   "source": "itconnect",
-   "sujet": false
-  },
-  {
    "titre": "Des milliers d'iPhone infectés : six mois de journaux réseau à examiner",
    "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/des-milliers-d-iphone-infectes-six-mois-de-journaux-reseau-a-examiner",
    "date": "2026-12-30T16:51:11+00:00",
@@ -432,14 +440,6 @@
    "date": "2026-12-30T14:23:34+00:00",
    "resume": "Avec la table SOCHealth, Microsoft étend la supervision des actions de réponse aux incidents, y compris celles déclenchées par des agents IA. Disponible en préversion, cette fonctionnalité permet aux équipes de sécurité…",
    "source": "lmi",
-   "sujet": false
-  },
-  {
-   "titre": "Assemblée nationale : le site piraté, 35 millions d’enregistrements seraient en vente",
-   "lien": "https://www.it-connect.fr/assemblee-nationale-piratage-0xruby/",
-   "date": "2026-12-30T14:12:24+00:00",
-   "resume": "Le site de l'Assemblée nationale a été piraté et 0xRuby affirme avoir volé 35 millions d'enregistrements. Voici ce que l'on sait sur cette cyberattaque.",
-   "source": "itconnect",
    "sujet": false
   },
   {
