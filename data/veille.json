@@ -1,5 +1,5 @@
 {
- "miseAJour": "2027-01-02T06:35:01+00:00",
+ "miseAJour": "2027-01-02T18:29:26+00:00",
  "sources": [
   {
    "id": "nvidia",
@@ -82,6 +82,38 @@
   }
  ],
  "articles": [
+  {
+   "titre": "Michelin confirme un incident de cybersécurité et isole une partie de ses systèmes",
+   "lien": "https://www.it-connect.fr/michelin-incident-cybersecurite/",
+   "date": "2027-01-02T18:03:00+00:00",
+   "resume": "Michelin a isolé une partie de ses systèmes après un incident de cybersécurité détecté fin décembre 2026. Données, usines, services : voici ce que l'on sait.",
+   "source": "itconnect",
+   "sujet": false
+  },
+  {
+   "titre": "PlayStation : Sony peut entraîner son IA avec vos données, et aucun réglage ne permet de refuser",
+   "lien": "https://www.it-connect.fr/playstation-donnees-joueurs-entrainement-ia/",
+   "date": "2027-01-02T14:39:08+00:00",
+   "resume": "PlayStation : Sony s'autorise à entraîner son IA avec vos données personnelles, sans réglage pour refuser. Voici comment vous y opposer grâce au RGPD.",
+   "source": "itconnect",
+   "sujet": false
+  },
+  {
+   "titre": "Flock : Petit Best-of Vol.2",
+   "lien": "https://next.ink/274069/flock-petit-best-of-vol-2/",
+   "date": "2027-01-02T12:37:00+00:00",
+   "resume": "Et voici la seconde session de rétrospective pour cette année 2026, car il en fallait bien deux. Deux BD sont offertes directement sous vos yeux, pour les autres, il faudra jouer du clic sur les images titres…",
+   "source": "next",
+   "sujet": false
+  },
+  {
+   "titre": "Ma sélection 100% meufs pour votre veille tech 2027",
+   "lien": "https://korben.info/meufs-tech-a-suivre-2027.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2027-01-02T08:43:38+00:00",
+   "resume": "Électronique, Linux, code, sécurité, IA, espace... Voici 47 meufs de la tech chez qui j'apprends toujours quelque chose, avec un contenu pour commencer.",
+   "source": "korben",
+   "sujet": false
+  },
   {
    "titre": "Ladybird sur Windows : ce navigateur open source n’utilise ni le moteur de Chrome, ni celui de Firefox",
    "lien": "https://www.it-connect.fr/ladybird-navigateur-windows-alpha/",
@@ -371,22 +403,6 @@
    "sujet": false
   },
   {
-   "titre": "Chiffrement : la NSA nomme les algorithmes fragilisés par l’IA, dont P-256 et Ed25519",
-   "lien": "https://www.it-connect.fr/nsa-algorithmes-fragilises-p-256-ed25519/",
-   "date": "2026-12-31T02:24:41+00:00",
-   "resume": "La NSA publie la liste des algorithmes fragilisés par l'IA, dont P-256 et Ed25519. Le NIST fixe leur fin à 2027 : voici ce qu'il faut savoir.",
-   "source": "itconnect",
-   "sujet": false
-  },
-  {
-   "titre": "VMware vCenter : une faille corrigée mi-décembre est désormais exploitée (CVE-2026-149566)",
-   "lien": "https://www.it-connect.fr/vmware-vcenter-cve-2026-149566-faille-exploitee/",
-   "date": "2026-12-30T22:39:00+00:00",
-   "resume": "Corrigée à la mi-décembre 2026 par Broadcom, la CVE-2026-149566 de VMware vCenter est désormais exploitée, d'après la CISA. Êtes-vous déjà protégé ?",
-   "source": "itconnect",
-   "sujet": false
-  },
-  {
    "titre": "Des milliers d'iPhone infectés : six mois de journaux réseau à examiner",
    "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/des-milliers-d-iphone-infectes-six-mois-de-journaux-reseau-a-examiner",
    "date": "2026-12-30T16:51:11+00:00",
@@ -440,14 +456,6 @@
    "date": "2026-12-30T14:23:34+00:00",
    "resume": "Avec la table SOCHealth, Microsoft étend la supervision des actions de réponse aux incidents, y compris celles déclenchées par des agents IA. Disponible en préversion, cette fonctionnalité permet aux équipes de sécurité…",
    "source": "lmi",
-   "sujet": false
-  },
-  {
-   "titre": "☕️ [Màj] Le pirate du site de l’Assemblée nationale met en vente 1,69 Go de données",
-   "lien": "https://next.ink/brief-article/le-site-de-lassemblee-nationale-en-maintenance-apres-un-piratage/",
-   "date": "2026-12-30T14:09:52+00:00",
-   "resume": "Mise à jour du 30 décembre à 15h00. Le pirate 0xRuby a mis en vente ce qu’il affirme avoir récupéré sur le site de l’Assemblée nationale (via un dump des bases de données). Le total représenterait 35 millions de lignes…",
-   "source": "next",
    "sujet": false
   },
   {
@@ -655,14 +663,6 @@
    "lien": "https://korben.info/airpods-pro-3-bug-stockage-iphone.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
    "date": "2026-12-29T08:23:05+00:00",
    "resume": "Des iPhone entassent des copies du firmware des AirPods Pro 3 dans leurs « Données système ». Voici comment voir si le vôtre est touché, et ce que coûte la parade.",
-   "source": "korben",
-   "sujet": false
-  },
-  {
-   "titre": "J'ai testé Tinydroid, le Wine des applis Android",
-   "lien": "https://korben.info/tinydroid-applis-android-50-mo.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "date": "2026-12-29T08:04:52+00:00",
-   "resume": "Tinydroid lance des applis Android 11 sous Windows et Linux sans émuler un téléphone. Sur six applis libres essayées, quatre ont pris moins de 40 Mo de RAM, hors navigateur.",
    "source": "korben",
    "sujet": false
   },
